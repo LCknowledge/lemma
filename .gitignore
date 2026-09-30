@@ -1,0 +1,14 @@
+# Secrets
+.env
+.env.*
+
+# Python (corpus/tools)
+__pycache__/
+*.pyc
+.venv*/
+venv/
+
+# OS and Windows download markers
+*:Zone.Identifier
+.DS_Store
+Thumbs.db

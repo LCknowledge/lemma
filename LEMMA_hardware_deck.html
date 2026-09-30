@@ -1,0 +1,472 @@
+<!--
+  LEMMA COOPERATIVE: hardware R&D deck
+  Audience: Montana early-stage hardware fund ($5M). Ask: the full $5M.
+  Length: 5 minutes, 10 slides, ~30s each.
+  Speaker: Lemma Cooperative. Per 15 Aug [31:36], do NOT go deep on entity
+  structure. They care about the technical hardware.
+
+  SOURCE: submissions/fellowships/fasr2026/Physical_Anchors_Brief_Jeffay.md
+  Every technical claim traces to that brief and its cited sources.
+
+  PRESENT: open in Chrome, press F11. Arrow keys / space to advance.
+  PRINT:   Ctrl-P, Landscape, margins None, Background graphics ON.
+  EDIT:    brand tokens in :root. Diagrams are inline SVG, fully editable.
+
+  HOUSE STYLE: no em dashes, American English. Checked before delivery.
+-->
+<title>Lemma Cooperative: Hardware R&D</title>
+
+<style>
+  @page { size: 13.333in 7.5in; margin: 0; }
+
+  :root {
+    --bg:       #0A0E12;
+    --bg-2:     #111820;
+    --ink:      #E8F4F8;
+    --ink-soft: #8FA3AD;
+    --cyan:     #22D3EE;
+    --cyan-dim: #0E7490;
+    --warn:     #F59E0B;
+    --rule:     #1E2A34;
+
+    --font: "Helvetica Neue", Helvetica, Arial, system-ui, sans-serif;
+    --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #333; font-family: var(--font); }
+
+  .slide {
+    width: 13.333in; height: 7.5in;
+    background: var(--bg); color: var(--ink);
+    padding: 0.62in 0.8in 0.5in;
+    display: flex; flex-direction: column;
+    overflow: hidden; position: relative;
+    page-break-after: always; break-after: page;
+    transform-origin: top left;
+  }
+  .slide + .slide { margin-top: 24px; }
+
+  .eyebrow {
+    font-size: 11pt; letter-spacing: 0.24em; text-transform: uppercase;
+    color: var(--cyan); font-weight: 700; margin-bottom: 0.16in;
+  }
+  h1 { font-size: 54pt; font-weight: 700; letter-spacing: -0.03em; line-height: 1.02; margin: 0 0 0.18in; }
+  h2 { font-size: 30pt; font-weight: 700; letter-spacing: -0.02em; line-height: 1.12; margin: 0 0 0.2in; }
+  h3 { font-size: 15pt; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
+       color: var(--cyan); margin: 0 0 0.1in; }
+  p  { font-size: 15pt; line-height: 1.45; margin: 0 0 0.12in; color: var(--ink-soft); }
+  p.lead { font-size: 19pt; color: var(--ink); line-height: 1.35; }
+  b, strong { color: var(--ink); font-weight: 700; }
+  .mono { font-family: var(--mono); }
+  .cy { color: var(--cyan); }
+  .wa { color: var(--warn); }
+
+  .brand {
+    position: absolute; bottom: 0.4in; right: 0.8in;
+    font-size: 11pt; font-weight: 700; color: var(--ink-soft); letter-spacing: -0.01em;
+  }
+  .pageno {
+    position: absolute; bottom: 0.4in; left: 0.8in;
+    font-size: 10pt; color: #3A4A56; font-family: var(--mono);
+  }
+
+  .body { flex: 1; display: flex; flex-direction: column; justify-content: center; }
+  .cols2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5in; }
+  .cols3 { display: grid; grid-template-columns: repeat(3,1fr); gap: 0.34in; }
+
+  .card { background: var(--bg-2); border-left: 3pt solid var(--cyan-dim); padding: 0.2in 0.24in; }
+  .card.hot { border-left-color: var(--warn); }
+  .card h4 { font-size: 13pt; margin: 0 0 0.07in; color: var(--ink); font-weight: 700; }
+  .card p  { font-size: 12.5pt; margin: 0; line-height: 1.36; }
+
+  ul { margin: 0; padding: 0; list-style: none; }
+  li { font-size: 14.5pt; line-height: 1.4; color: var(--ink-soft);
+       padding-left: 0.28in; position: relative; margin-bottom: 0.11in; }
+  li::before { content: ""; position: absolute; left: 0; top: 0.1in;
+               width: 0.1in; height: 0.1in; background: var(--cyan); border-radius: 50%; }
+  li b { color: var(--ink); }
+
+  table { width: 100%; border-collapse: collapse; }
+  th { font-size: 11pt; letter-spacing: 0.1em; text-transform: uppercase; color: var(--cyan);
+       text-align: left; padding: 0 0.16in 0.09in 0; border-bottom: 1.5pt solid var(--rule); font-weight: 700; }
+  td { font-size: 13.5pt; line-height: 1.35; color: var(--ink-soft);
+       padding: 0.12in 0.16in 0.12in 0; border-bottom: 1pt solid var(--rule); vertical-align: top; }
+  td b { color: var(--ink); }
+  td.pos { color: var(--cyan); font-weight: 700; font-family: var(--mono); width: 0.5in; }
+
+  figure { margin: 0; }
+  figure svg { width: 100%; height: auto; display: block; }
+  figcaption { font-size: 12pt; color: var(--ink-soft); margin-top: 0.14in; line-height: 1.4; }
+
+  .stat { display: flex; gap: 0.7in; margin: 0.16in 0; }
+  .stat .n { font-size: 46pt; font-weight: 700; letter-spacing: -0.03em; line-height: 1; color: var(--cyan); }
+  .stat .l { font-size: 12pt; color: var(--ink-soft); margin-top: 0.06in; max-width: 3in; line-height: 1.32; }
+
+  .floor { border: 1.5pt solid var(--rule); border-left: 4pt solid var(--warn);
+           padding: 0.18in 0.22in; margin-top: 0.2in; }
+  .floor p { font-size: 12.5pt; margin: 0; }
+
+  @media screen { body { padding: 24px; } .slide { box-shadow: 0 8px 40px rgba(0,0,0,.6); } }
+  @media print  { body { background: #fff; padding: 0; }
+                  .slide { margin: 0 !important; box-shadow: none; transform: none !important; } }
+</style>
+
+<!-- ============ 1. COVER ============ -->
+<section class="slide" style="justify-content:center;">
+  <div class="body" style="justify-content:center;">
+    <div class="eyebrow">Lemma Cooperative &middot; forming</div>
+    <h1>Two processes<span class="cy">.</span><br>One physical event.</h1>
+    <p class="lead" style="max-width:9in;">Today a sensor measures and a separate module signs, and the space between them is
+    where every attack lives. This is a research program in collapsing that space into the sensor itself, starting with photo and video.</p>
+    <p style="font-size:15pt;max-width:9in;">We are asking this fund to back the prototyping phase.</p>
+    <div style="margin-top:0.4in;font-size:14pt;color:var(--ink-soft);">
+      Jeremy Jeffay &middot; Karin Ferguson &nbsp;|&nbsp; <span class="mono cy">jeremy.indelible@proton.me</span>
+    </div>
+  </div>
+  <div class="brand">LEMMA</div>
+</section>
+
+<!-- ============ 2. THE PROBLEM ============ -->
+<section class="slide">
+  <div class="eyebrow">The problem</div>
+  <h2>Every provenance system in production attests the pipeline.<br>None attests the moment light became data.</h2>
+  <div class="body">
+    <p class="lead" style="margin-bottom:0.24in;">Point a genuine, unmodified, fully attested camera at a high quality screen
+    showing synthetic media. Then watch every existing defense pass it.</p>
+    <div class="cols2" style="gap:0.34in;">
+      <div>
+        <div class="card"><h4>C2PA passes</h4><p>The manifest is authentically signed and the capture genuinely occurred.</p></div>
+        <div class="card" style="margin-top:0.14in;"><h4>Secure-element attestation passes</h4><p>The enclave is genuine and unmodified.</p></div>
+      </div>
+      <div>
+        <div class="card"><h4>Sensor fingerprinting passes</h4><p>The fingerprint really is that sensor's.</p></div>
+        <div class="card" style="margin-top:0.14in;"><h4>Onboard entropy passes</h4><p>The randomness was genuinely fresh.</p></div>
+      </div>
+    </div>
+    <div class="floor" style="border-left-color:var(--cyan);">
+      <p><b class="cy">You cannot fake a physical response you were never physically present to produce.</b>
+      That sentence is the whole research program. Everything else is engineering.</p>
+    </div>
+  </div>
+  <div class="pageno">02</div><div class="brand">LEMMA</div>
+</section>
+
+<!-- ============ 3. PASSIVE IS ALREADY BROKEN ============ -->
+<section class="slide">
+  <div class="eyebrow">Why the current approach will not hold</div>
+  <h2>The most mature passive defense has already been defeated.</h2>
+  <div class="body">
+    <div class="stat">
+      <div>
+        <div class="n">85.5%</div>
+        <div class="l">average compromise rate of PRNU transfer attacks, validated against the commercial forensic tool Amped Authenticate</div>
+      </div>
+      <div>
+        <div class="n">0.0024%</div>
+        <div class="l">false acceptance rate PRNU was trusted at, before transfer attacks existed</div>
+      </div>
+    </div>
+    <p class="lead" style="margin-top:0.2in;max-width:10.5in;">Photo-Response Non-Uniformity is the classic sensor fingerprint. Attackers now inject
+    one device's noise pattern into images from another source, or into fully AI-generated images, and pass forensic source verification.</p>
+    <div class="floor" style="border-left-color:var(--cyan);">
+      <p><b class="cy">The generalization is the useful part.</b> Anything merely present in an output can be transplanted into
+      a forgery once a model can learn it. A passive fingerprint is a signal, and signals can be copied. A challenge-response cannot,
+      because the response must be produced <i>after</i> an unpredictable challenge is issued.</p>
+    </div>
+    <p style="font-size:11pt;margin-top:0.16in;">Sources: Fridrich et al., <i>Digital Image Forensics Using Sensor Noise</i>;
+    <i>Spoofing Camera Source Attribution via PRNU Transfer Attacks</i> (Springer, 2025/26); PRNU-Bench (arXiv 2509.17581).</p>
+  </div>
+  <div class="pageno">03</div><div class="brand">LEMMA</div>
+</section>
+
+<!-- ============ 4. THE CORE VISUAL ============ -->
+<section class="slide">
+  <div class="eyebrow">What we are actually building</div>
+  <h2>We are moving two processes into one.</h2>
+  <div class="body">
+    <figure>
+      <svg viewBox="0 0 1560 560" role="img"
+           aria-label="Two pipelines compared. Today: photons strike the sensor, which emits pixel values as an intermediate representation, which a separate signing module reads and signs, producing a file. The gap between the sensor and the signing module is the injection point. In the target architecture the sensor is itself the cryptographic primitive, so measurement and cryptographic response are a single physical event and no intermediate representation exists to inject into.">
+        <defs>
+          <marker id="a1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M 0 0 L 10 5 L 0 10 z" fill="#8FA3AD"/>
+          </marker>
+          <marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M 0 0 L 10 5 L 0 10 z" fill="#22D3EE"/>
+          </marker>
+        </defs>
+        <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+
+          <!-- ============ ROW 1: TODAY ============ -->
+          <text x="0" y="26" font-size="21" font-weight="700" fill="#F59E0B" letter-spacing="2">TODAY &middot; POSITIONS 1 AND 2</text>
+
+          <!-- photons -->
+          <text x="0" y="112" font-size="19" fill="#8FA3AD">photons</text>
+          <line x1="0" y1="130" x2="150" y2="130" stroke="#8FA3AD" stroke-width="2.5" marker-end="url(#a1)"/>
+
+          <!-- sensor -->
+          <rect x="170" y="78" width="230" height="104" rx="5" fill="none" stroke="#8FA3AD" stroke-width="2.5"/>
+          <text x="285" y="122" text-anchor="middle" font-size="24" font-weight="700" fill="#E8F4F8">SENSOR</text>
+          <text x="285" y="152" text-anchor="middle" font-size="17" fill="#8FA3AD">transduction</text>
+
+          <!-- THE GAP -->
+          <rect x="425" y="60" width="300" height="140" rx="5" fill="#2A1C08" stroke="#F59E0B" stroke-width="3" stroke-dasharray="9 6"/>
+          <text x="575" y="104" text-anchor="middle" font-size="21" font-weight="700" fill="#F59E0B">THE GAP</text>
+          <text x="575" y="134" text-anchor="middle" font-size="16" fill="#F59E0B">pixel values exist as an</text>
+          <text x="575" y="156" text-anchor="middle" font-size="16" fill="#F59E0B">intermediate representation</text>
+          <text x="575" y="182" text-anchor="middle" font-size="16" font-weight="700" fill="#F59E0B">inject here</text>
+
+          <line x1="400" y1="130" x2="420" y2="130" stroke="#F59E0B" stroke-width="2.5"/>
+          <line x1="725" y1="130" x2="770" y2="130" stroke="#F59E0B" stroke-width="2.5" marker-end="url(#a1)"/>
+
+          <!-- signing module -->
+          <rect x="790" y="78" width="250" height="104" rx="5" fill="none" stroke="#8FA3AD" stroke-width="2.5"/>
+          <text x="915" y="122" text-anchor="middle" font-size="22" font-weight="700" fill="#E8F4F8">SIGNING</text>
+          <text x="915" y="152" text-anchor="middle" font-size="17" fill="#8FA3AD">a separate module</text>
+
+          <line x1="1040" y1="130" x2="1090" y2="130" stroke="#8FA3AD" stroke-width="2.5" marker-end="url(#a1)"/>
+
+          <!-- file -->
+          <rect x="1110" y="78" width="200" height="104" rx="5" fill="none" stroke="#8FA3AD" stroke-width="2.5"/>
+          <text x="1210" y="137" text-anchor="middle" font-size="22" font-weight="700" fill="#E8F4F8">FILE</text>
+
+          <line x1="1310" y1="130" x2="1360" y2="130" stroke="#8FA3AD" stroke-width="2.5" marker-end="url(#a1)"/>
+          <text x="1380" y="137" font-size="19" fill="#8FA3AD">use</text>
+
+          <!-- divider -->
+          <line x1="0" y1="290" x2="1560" y2="290" stroke="#1E2A34" stroke-width="2"/>
+
+          <!-- ============ ROW 2: TARGET ============ -->
+          <text x="0" y="348" font-size="21" font-weight="700" fill="#22D3EE" letter-spacing="2">THE TARGET &middot; POSITION 3</text>
+
+          <text x="0" y="434" font-size="19" fill="#8FA3AD">photons</text>
+          <line x1="0" y1="452" x2="150" y2="452" stroke="#22D3EE" stroke-width="2.5" marker-end="url(#a2)"/>
+
+          <!-- fused sensor -->
+          <rect x="170" y="396" width="620" height="116" rx="5" fill="#08222A" stroke="#22D3EE" stroke-width="3.5"/>
+          <text x="480" y="442" text-anchor="middle" font-size="24" font-weight="700" fill="#22D3EE">SENSOR IS THE CRYPTOGRAPHIC PRIMITIVE</text>
+          <text x="480" y="474" text-anchor="middle" font-size="17" fill="#22D3EE">measurement and cryptographic response are one physical event</text>
+
+          <!-- collapsed gap marker -->
+          <line x1="800" y1="386" x2="800" y2="522" stroke="#22D3EE" stroke-width="3"/>
+          <text x="812" y="424" font-size="16" font-weight="700" fill="#22D3EE">gap = 0</text>
+          <text x="812" y="448" font-size="15" fill="#8FA3AD">nothing to inject into</text>
+
+          <line x1="800" y1="452" x2="860" y2="452" stroke="#22D3EE" stroke-width="2.5" marker-end="url(#a2)"/>
+
+          <rect x="880" y="396" width="200" height="116" rx="5" fill="none" stroke="#22D3EE" stroke-width="2.5"/>
+          <text x="980" y="461" text-anchor="middle" font-size="22" font-weight="700" fill="#E8F4F8">FILE</text>
+
+          <line x1="1080" y1="452" x2="1130" y2="452" stroke="#22D3EE" stroke-width="2.5" marker-end="url(#a2)"/>
+          <text x="1150" y="459" font-size="19" fill="#8FA3AD">use</text>
+        </g>
+      </svg>
+      <figcaption>At position 1 or 2 an adversary attacks a digital gap. At position 3 there is no digital gap to attack,
+      so an adversary must present a physical lie to a physical sensor. That relocation is the point of the whole architecture.</figcaption>
+    </figure>
+  </div>
+  <div class="pageno">04</div><div class="brand">LEMMA</div>
+</section>
+
+<!-- ============ 5. THE SPECTRUM ============ -->
+<section class="slide">
+  <div class="eyebrow">Where a trust root can sit</div>
+  <h2>Three positions. Only one closes the gap.</h2>
+  <div class="body">
+    <table>
+      <tr><th style="width:0.5in;"></th><th style="width:3in;">Position</th><th style="width:3.2in;">What signs</th><th>The gap it leaves</th></tr>
+      <tr>
+        <td class="pos">1</td>
+        <td><b>Application above the OS</b></td>
+        <td>A secure element signs whatever bytes are handed to it</td>
+        <td>Injection-vulnerable by construction. Attests the key and the device, never that the values originated at the sensor.
+        <b class="wa">Where the field is today.</b></td>
+      </tr>
+      <tr>
+        <td class="pos">2</td>
+        <td><b>In-sensor or ISP signing</b></td>
+        <td>A crypto module physically closer to the photons</td>
+        <td>Stronger, but the module <i>reads</i> a sensor, so an intermediate representation exists. Anything with a representation has an injection point.</td>
+      </tr>
+      <tr style="background:#08222A;">
+        <td class="pos">3</td>
+        <td><b class="cy">Sensor as the cryptographic primitive</b></td>
+        <td><b class="cy">The measurement and the cryptographic response are one physical event</b></td>
+        <td><b class="cy">No intermediate representation exists to inject into.</b> The design target of this program.</td>
+      </tr>
+    </table>
+    <p style="margin-top:0.22in;font-size:14pt;">The founding demonstration is Ma, Gao, Kavehei and Ranasinghe (2017), whose load-bearing
+    property is that for a PUF sensor, cryptographic processes and sensing are inseparable. The PUF <b>is</b> the sensor: a physical phenomenon
+    modulates challenge-response behavior directly, so the response jointly encodes device identity and the measurement.</p>
+  </div>
+  <div class="pageno">05</div><div class="brand">LEMMA</div>
+</section>
+
+<!-- ============ 6. THE THREE COMPONENTS ============ -->
+<section class="slide">
+  <div class="eyebrow">What a valid physical anchor requires</div>
+  <h2>Three necessary components. The third is the one nobody has imported.</h2>
+  <div class="body">
+    <p class="lead" style="margin-bottom:0.26in;max-width:11in;">A capture carries a valid physical anchor if and only if producing a passing
+    response required the prover to be <b>physically present at the scene, at a time it could not have anticipated.</b></p>
+    <div class="cols3">
+      <div class="card">
+        <h4><span class="cy mono">01</span> &nbsp;Unpredictable challenge</h4>
+        <p style="margin:0.08in 0 0;">Physical entropy or a public randomness beacon.<br><br>
+        Answers <b>when</b>. Makes pre-computation impossible.</p>
+      </div>
+      <div class="card">
+        <h4><span class="cy mono">02</span> &nbsp;Physical interaction</h4>
+        <p style="margin:0.08in 0 0;">An active probe: structured light, time-of-flight, polarization, spectral, acoustic.<br><br>
+        Answers <b>was matter actually there</b>. Makes the scene physically participate.</p>
+      </div>
+      <div class="card hot">
+        <h4 style="color:var(--warn);"><span class="mono">03</span> &nbsp;Bounded response window</h4>
+        <p style="margin:0.08in 0 0;">Distance-bounding timing logic, borrowed from cryptography.<br><br>
+        Answers <b>was it synthesized after the fact</b>. A generative model cannot render a physically correct response inside the light-speed budget.</p>
+      </div>
+    </div>
+    <div class="floor">
+      <p><b class="wa">Component 3 appears not to have been imported into content authenticity from the cryptographic literature</b>,
+      and it is what makes the other two adversarially meaningful. Distance bounding is the existing rigorous treatment of
+      "you cannot fake this without being there." Reading it across from proving a device's proximity to proving a scene's presence
+      is the conceptual move this program proposes.</p>
+    </div>
+  </div>
+  <div class="pageno">06</div><div class="brand">LEMMA</div>
+</section>
+
+<!-- ============ 7. THE OPEN QUESTION ============ -->
+<section class="slide">
+  <div class="eyebrow">The decisive question, stated plainly</div>
+  <h2>We do not know yet whether position 3 is reachable for a camera.</h2>
+  <div class="body">
+    <div class="card" style="border-left-color:var(--cyan);padding:0.26in 0.3in;">
+      <p style="font-size:19pt;color:var(--ink);line-height:1.36;margin:0;">Does sensor-level authentication extend from <b class="cy">sensor identity</b>,
+      meaning this device produced a measurement, to <b class="cy">measurement integrity</b>, meaning these exact pixel values are the ones the photons produced?</p>
+    </div>
+    <div class="cols2" style="margin-top:0.24in;gap:0.4in;">
+      <div>
+        <h3>Why it is open</h3>
+        <ul>
+          <li>PUF sensors are demonstrated on <b>scalar</b> transducers, where one voltage carries both the measurement and the response.</li>
+          <li>A camera is millions of photodiodes producing a high-dimensional array.</li>
+          <li>The one cryptographic sensor we have traced is <b>a simple voltage transducer</b>. Good precedent, not our sensor type, and there are not many voltage transducers in phones or cameras.</li>
+          <li>CMOS image-sensor PUFs do exist in the literature. <b>Reading that work is the first thing this money buys.</b></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Why we say so out loud</h3>
+        <p style="font-size:14.5pt;">If it binds pixel values, position 3 holds and the injection gap closes.</p>
+        <p style="font-size:14.5pt;">If it binds only device identity, the architecture falls back to position 2 and the gap reopens.</p>
+        <div class="floor" style="margin-top:0.16in;border-left-color:var(--cyan);">
+          <p><b class="cy">A negative answer is a genuinely valuable result.</b> It would tell the field that in-sensor signing is the
+          practical ceiling, and that effort should go into constraining the representation gap rather than eliminating it.
+          We are funding an answer, not a foregone conclusion.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="pageno">07</div><div class="brand">LEMMA</div>
+</section>
+
+<!-- ============ 8. EXPERIMENTAL PATH ============ -->
+<section class="slide">
+  <div class="eyebrow">How we spend the money</div>
+  <h2>Validate cheaply on commodity hardware. Build silicon only if the answer justifies it.</h2>
+  <div class="body">
+    <table>
+      <tr><th style="width:0.5in;"></th><th style="width:3.4in;">Path</th><th style="width:4.4in;">What it tests</th><th>Feasibility</th></tr>
+      <tr><td class="pos">1</td><td><b>Structured screen illumination</b><br><span style="font-size:12pt;">Use the phone's own display as a coded light source</span></td>
+        <td>Can commodity hardware issue an unpredictable optical challenge and detect a flat or screen response?</td><td><b class="cy">Highest.</b> No custom hardware</td></tr>
+      <tr><td class="pos">2</td><td><b>Beacon-bound challenge</b><br><span style="font-size:12pt;">Derive the probe pattern from a public randomness beacon</span></td>
+        <td>Can the challenge itself be made trustless and third-party auditable?</td><td><b class="cy">High.</b> Beacon is live and free</td></tr>
+      <tr><td class="pos">3</td><td><b>Response-time bounding</b></td>
+        <td>Can a correct physical response be synthesized inside the latency budget? The falsifiable question.</td><td>Medium. Highest risk, highest value</td></tr>
+      <tr style="background:#08222A;"><td class="pos">6</td><td><b class="cy">CMOS image-sensor PUF characterization</b></td>
+        <td><b class="cy">The decisive question above. Identity only, or measurement integrity?</b></td><td>Literature first, then bench. <b class="cy">Gates everything</b></td></tr>
+      <tr><td class="pos">7</td><td><b>Sensor-integrated probe and response</b></td>
+        <td>Can the probe, the measurement and the cryptographic response be one physical unit?</td><td>The end state. Contingent on 6</td></tr>
+    </table>
+    <p style="margin-top:0.2in;font-size:14.5pt;"><b>First experiment: paths 1, 2 and 3 combined.</b> A phone screen issues a beacon-derived
+    illumination challenge and the response is timed. Buildable on commodity hardware, tests the novel claim directly, and
+    <b>fails informatively.</b> Path 6 runs in parallel as literature work, because it decides whether the hardware end state is reachable at all.</p>
+  </div>
+  <div class="pageno">08</div><div class="brand">LEMMA</div>
+</section>
+
+<!-- ============ 9. THE ROADMAP BEYOND ============ -->
+<section class="slide">
+  <div class="eyebrow">Beyond the image sensor</div>
+  <h2>Hardware piece after hardware piece, working from soil to air to water to space.</h2>
+  <div class="body">
+    <p class="lead" style="max-width:11in;margin-bottom:0.3in;">The image sensor is first because photo and video is where the fraud is
+    already happening and where a licensee market already exists. The primitive does not stop there.</p>
+    <div class="cols3">
+      <div class="card"><h4>Photo and video image sensors</h4><p><b class="cy">Phase one. Where this fund's money goes.</b>
+      Licensed to camera and device manufacturers for mobile and laptop form factors.</p></div>
+      <div class="card" style="border-left-color:var(--rule);"><h4>Environmental and agricultural</h4><p>Soil, water and air measurement,
+      where a reading's origin currently rests entirely on institutional trust.</p></div>
+      <div class="card" style="border-left-color:var(--rule);"><h4>Aerial, orbital and industrial</h4><p>Drone and satellite imaging,
+      and any sensor whose output feeds a decision nobody can independently re-derive.</p></div>
+    </div>
+    <div class="floor" style="border-left-color:var(--cyan);margin-top:0.3in;">
+      <p>The same question recurs at every one of them, and it is the reason this is a research organization rather than a product company:
+      <b class="cy">govern the boundary where the physical meets the digital, or observe it afterward and infer.</b>
+      Inference after the fact loses to a capable adversary every time, for the same reason each time.</p>
+    </div>
+  </div>
+  <div class="pageno">09</div><div class="brand">LEMMA</div>
+</section>
+
+<!-- ============ 10. THE ASK ============ -->
+<section class="slide">
+  <div class="eyebrow">The ask</div>
+  <h2>$5,000,000 to answer the question and build the sensor.</h2>
+  <div class="body">
+    <div class="cols2" style="gap:0.5in;">
+      <div>
+        <h3>What it funds</h3>
+        <ul>
+          <li><b>The literature answer first.</b> Characterize whether CMOS image-sensor PUFs bind measurement or only identity. This gates every dollar after it.</li>
+          <li><b>The commodity-hardware experiments.</b> Paths 1, 2 and 3, which need no fab and fail informatively.</li>
+          <li><b>Bench characterization</b>, contingent on the literature answer.</li>
+          <li><b>Silicon</b>, only if the answer justifies it.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>What you are funding</h3>
+        <p style="font-size:14.5pt;">Lemma is the research organization. It creates the technology and makes it useful, then supports
+        other ventures to operationalize it. <b>It does not take the risk of operationalization itself.</b></p>
+        <p style="font-size:14.5pt;">Research worthy of IP is held by the cooperative with open licensing allowances, then licensed to
+        ventures. That is foundational revenue for Lemma and it keeps the cooperative insulated from any single product's fate.</p>
+        <div class="floor" style="border-left-color:var(--cyan);">
+          <p>The first venture licensing this work already exists and is shipping:
+          <b class="cy">indelible.Imagery</b>, running today at position 1 while this program builds position 3.</p>
+        </div>
+      </div>
+    </div>
+    <div style="margin-top:0.34in;padding-top:0.22in;border-top:2pt solid var(--rule);font-size:15pt;color:var(--ink-soft);">
+      Jeremy Jeffay &middot; Karin Ferguson &nbsp;&nbsp;|&nbsp;&nbsp;
+      <span class="mono cy">jeremy.indelible@proton.me &middot; kferguson.indelible@proton.me</span> &nbsp;&nbsp;|&nbsp;&nbsp;
+      Lemma Cooperative, forming
+    </div>
+  </div>
+  <div class="pageno">10</div><div class="brand">LEMMA</div>
+</section>
+
+<script>
+  (function () {
+    var slides = document.querySelectorAll('.slide');
+    function fit() {
+      if (window.matchMedia('print').matches) return;
+      var w = 13.333 * 96, s = Math.min((window.innerWidth - 48) / w, 1);
+      slides.forEach(function (el) {
+        el.style.transform = 'scale(' + s + ')';
+        el.style.marginBottom = (7.5 * 96 * s - 7.5 * 96 + 24) + 'px';
+      });
+    }
+    fit(); window.addEventListener('resize', fit);
+  })();
+</script>

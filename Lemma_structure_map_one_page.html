@@ -1,0 +1,240 @@
+<!--
+  Lemma: the structure, one page.
+
+  BUILT 30 Aug 2026 by S4 for the MSU and Bozeman day, 3 September.
+  Part of the one-page set. Print system matches
+  indelible-imagery/SWC_indelible_Imagery_exec_summary.html so the set reads
+  as one set.
+
+  SOURCE: professionalDocs/entityDesign/Lemma_Structure_Map.md (canonical),
+          messaging/Translation_Lexicon.md, coordination/SPRINT_STATUS.md.
+
+  REGISTER: declarative. Here is the map, this does this, this does that, do
+  you have any questions. The prior structure document failed by offering the
+  architecture as possibilities. Nothing here is offered as a possibility
+  except the four items explicitly marked open with counsel.
+
+  ONE PAGE MEANS ONE PAGE. Do not add a section without removing one.
+
+  PRINT: Chrome, Letter portrait, margins None, Background graphics ON.
+  HOUSE STYLE: no em dashes, American English.
+-->
+<title>Lemma: The Structure</title>
+
+<style>
+  @page { size: 8.5in 11in; margin: 0; }
+  :root {
+    --paper:#FFFFFF; --ink:#0D1418; --soft:#4A5A64;
+    --cyan:#0E7490; --cyanBg:#ECFCFF; --mag:#8B3A8B; --rule:#DCE6EA; --grey:#948B80;
+    --font:"Helvetica Neue",Helvetica,Arial,system-ui,sans-serif;
+    --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  }
+  * { box-sizing:border-box; }
+  html,body { margin:0; padding:0; background:#6b6b6b; font-family:var(--font); }
+  .page { width:8.5in; height:11in; background:var(--paper); color:var(--ink);
+          padding:0.40in 0.5in 0.20in; display:flex; flex-direction:column;
+          overflow:hidden; transform-origin:top left; }
+
+  .mast { display:flex; justify-content:space-between; align-items:flex-end;
+          border-bottom:2.5pt solid var(--ink); padding-bottom:0.09in; }
+  .mast .brand { font-size:21pt; font-weight:700; letter-spacing:-0.03em; line-height:1; }
+  .mast .brand .cy { color:var(--cyan); }
+  .mast .right { text-align:right; }
+  .mast .tag { font-size:9.5pt; font-weight:600; line-height:1.25; }
+  .mast .sub { font-size:7.5pt; color:var(--soft); line-height:1.3; margin-top:0.02in; }
+
+  .strapline { display:flex; justify-content:space-between; align-items:baseline; padding:0.04in 0 0.03in; }
+  .strapline .es { font-size:8.5pt; font-weight:700; letter-spacing:0.2em; color:var(--cyan); }
+  .strapline .ev { font-size:8pt; color:var(--soft); }
+
+  .mapwrap { border-top:2pt solid var(--cyan); background:var(--cyanBg);
+             padding:0.07in 0.12in 0.035in; margin-bottom:0.09in; }
+  svg { display:block; width:100%; height:auto; }
+  .cap { font-size:6.8pt; color:var(--soft); line-height:1.3; margin-top:0.04in;
+         display:flex; justify-content:space-between; }
+  .cap b { color:var(--ink); }
+
+  .cols { flex:1; display:grid; grid-template-columns:1.06fr 1fr; gap:0.28in; }
+  h2 { font-size:8.5pt; font-weight:700; letter-spacing:0.13em; text-transform:uppercase;
+       color:var(--cyan); margin:0 0 0.06in; padding-bottom:0.04in; border-bottom:1pt solid var(--rule); }
+  .blk { margin-bottom:0.12in; }
+  p { font-size:8.5pt; line-height:1.4; margin:0 0 0.06in; }
+  .soft { color:var(--soft); }
+  b { font-weight:700; }
+
+  ol.read { margin:0; padding:0; list-style:none; counter-reset:n; }
+  ol.read li { font-size:8.5pt; line-height:1.38; padding-left:0.24in; position:relative;
+               margin-bottom:0.062in; counter-increment:n; }
+  ol.read li::before { content:counter(n); position:absolute; left:0; top:0.005in;
+                       font-family:var(--mono); font-size:7pt; font-weight:700; color:var(--cyan); }
+
+  .rows .r { display:flex; gap:0.13in; padding:0.045in 0; border-bottom:0.75pt solid var(--rule); }
+  .rows .r:last-child { border-bottom:none; }
+  .rows .k { font-size:7.2pt; font-weight:700; letter-spacing:0.06em; text-transform:uppercase;
+             color:var(--grey); width:0.86in; flex:none; line-height:1.3; padding-top:0.012in; }
+  .rows .v { font-size:8.2pt; line-height:1.34; }
+
+  .pull { border-left:3pt solid var(--mag); padding:0.055in 0 0.055in 0.12in;
+          font-size:8.2pt; line-height:1.36; margin:0.06in 0 0.02in; }
+
+  .open li { font-size:8pt; line-height:1.34; margin-bottom:0.045in; }
+  ul.open { margin:0; padding-left:0.16in; }
+
+  .foot { background:var(--ink); color:#EAF6F9; padding:0.12in 0.18in;
+          display:flex; justify-content:space-between; align-items:center; margin-top:0.03in; }
+  .foot .cta { font-size:8.6pt; font-weight:600; line-height:1.3; }
+  .foot .url { font-family:var(--mono); font-size:8pt; color:#5FD8EE; }
+  .legalline { font-size:6.2pt; color:var(--grey); text-align:right; margin-top:0.04in; line-height:1.3; }
+
+  @media screen { body { padding:20px; display:flex; justify-content:center; }
+                  .shell { box-shadow:0 8px 40px rgba(0,0,0,.5); } }
+  @media print  { body { background:#fff; padding:0; display:block; }
+                  .shell { box-shadow:none; width:auto !important; height:auto !important; }
+                  .page { transform:none !important; } }
+</style>
+
+<div class="shell"><div class="page">
+
+  <div class="mast">
+    <div class="brand">Lemma<span class="cy">.</span></div>
+    <div class="right">
+      <div class="tag">A locked core. Free ventures. One standard nobody can capture.</div>
+      <div class="sub">Working understanding, deliberately settled. Revisable with counsel.</div>
+    </div>
+  </div>
+
+  <div class="strapline">
+    <div class="es">THE STRUCTURE</div>
+    <div class="ev">August 2026 &middot; for counsel, advisors and partners</div>
+  </div>
+
+  <div class="mapwrap">
+    <svg viewBox="0 0 1000 392" role="img" aria-label="Lemma structure: aligned organizations feed the cooperative, which feeds three ventures; indelible. sits beside it and certifies all of them plus any outside implementer.">
+      <defs>
+        <marker id="ah" markerWidth="9" markerHeight="9" refX="7.2" refY="3.4" orient="auto">
+          <path d="M0,0 L7.2,3.4 L0,6.8 z" fill="#0E7490"/>
+        </marker>
+        <marker id="ahd" markerWidth="9" markerHeight="9" refX="7.2" refY="3.4" orient="auto">
+          <path d="M0,0 L7.2,3.4 L0,6.8 z" fill="#8B3A8B"/>
+        </marker>
+      </defs>
+
+      <!-- certification routing, drawn first so boxes sit on top -->
+      <path d="M700,214 L660,214 L660,22 L145,22" fill="none" stroke="#8B3A8B" stroke-width="2" stroke-dasharray="6 5"/>
+      <path d="M660,22 L860,22" fill="none" stroke="#8B3A8B" stroke-width="2" stroke-dasharray="6 5"/>
+      <path d="M145,22 L145,38" fill="none" stroke="#8B3A8B" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#ahd)"/>
+      <path d="M330,22 L330,38" fill="none" stroke="#8B3A8B" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#ahd)"/>
+      <path d="M515,22 L515,38" fill="none" stroke="#8B3A8B" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#ahd)"/>
+      <path d="M860,22 L860,38" fill="none" stroke="#8B3A8B" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#ahd)"/>
+
+      <!-- supply arrows -->
+      <path d="M330,296 L330,258" fill="none" stroke="#0E7490" stroke-width="2.6" marker-end="url(#ah)"/>
+      <path d="M145,172 L145,128" fill="none" stroke="#0E7490" stroke-width="2.6" marker-end="url(#ah)"/>
+      <path d="M330,172 L330,128" fill="none" stroke="#0E7490" stroke-width="2.6" marker-end="url(#ah)"/>
+      <path d="M515,172 L515,128" fill="none" stroke="#0E7490" stroke-width="2.6" marker-end="url(#ah)"/>
+
+      <!-- ventures -->
+      <g font-family="Helvetica Neue,Helvetica,Arial,sans-serif">
+        <rect x="60" y="40" width="170" height="88" rx="4" fill="#fff" stroke="#0E7490" stroke-width="2"/>
+        <text x="145" y="66" text-anchor="middle" font-size="16" font-weight="700">indelible<tspan fill="#0E7490">.</tspan>Imagery</text>
+        <text x="145" y="88" text-anchor="middle" font-size="13" fill="#4A5A64">deepfake prevention</text>
+        <text x="145" y="107" text-anchor="middle" font-size="13" fill="#4A5A64">photo and video</text>
+
+        <rect x="245" y="40" width="170" height="88" rx="4" fill="#fff" stroke="#0E7490" stroke-width="2"/>
+        <text x="330" y="66" text-anchor="middle" font-size="16" font-weight="700">indelible<tspan fill="#0E7490">.</tspan>Systems</text>
+        <text x="330" y="88" text-anchor="middle" font-size="13" fill="#4A5A64">AI constraint and</text>
+        <text x="330" y="107" text-anchor="middle" font-size="13" fill="#4A5A64">verification</text>
+
+        <rect x="430" y="40" width="170" height="88" rx="4" fill="#fff" stroke="#0E7490" stroke-width="2"/>
+        <text x="515" y="66" text-anchor="middle" font-size="16" font-weight="700">omniSplat</text>
+        <text x="515" y="88" text-anchor="middle" font-size="13" fill="#4A5A64">spatial</text>
+
+        <rect x="760" y="40" width="200" height="88" rx="4" fill="#fff" stroke="#8B3A8B" stroke-width="2" stroke-dasharray="7 4"/>
+        <text x="860" y="72" text-anchor="middle" font-size="14" font-weight="700" fill="#8B3A8B">Any implementer</text>
+        <text x="860" y="94" text-anchor="middle" font-size="13" fill="#4A5A64">meeting the standard</text>
+
+        <!-- Lemma -->
+        <rect x="60" y="172" width="540" height="86" rx="4" fill="#0D1418" stroke="#0D1418" stroke-width="2"/>
+        <text x="82" y="203" font-size="19" font-weight="700" fill="#fff">LEMMA COOPERATIVE</text>
+        <text x="322" y="203" font-size="12" fill="#9FB4BD">(forming)</text>
+        <text x="82" y="227" font-size="13" fill="#EAF6F9">constitutional standards &#183; community &amp; capital pool</text>
+        <text x="82" y="246" font-size="13" fill="#EAF6F9">licensable patent commons &#183; <tspan font-weight="700" fill="#5FD8EE">cannot be sold</tspan></text>
+
+        <!-- indelible. -->
+        <rect x="700" y="172" width="260" height="86" rx="4" fill="#fff" stroke="#8B3A8B" stroke-width="2.5"/>
+        <text x="830" y="204" text-anchor="middle" font-size="19" font-weight="700">indelible<tspan fill="#0E7490">.</tspan></text>
+        <text x="830" y="226" text-anchor="middle" font-size="12.5" fill="#4A5A64">the standard and certification mark</text>
+        <text x="830" y="245" text-anchor="middle" font-size="12.5" font-weight="700" fill="#8B3A8B">a standards council</text>
+
+        <!-- aligned orgs -->
+        <rect x="60" y="296" width="540" height="76" rx="4" fill="#fff" stroke="#0D1418" stroke-width="2"/>
+        <text x="330" y="325" text-anchor="middle" font-size="15" font-weight="700">Aligned companies, contributors, communities</text>
+        <text x="330" y="349" text-anchor="middle" font-size="13" fill="#4A5A64">Lemma is built out of these, not above them</text>
+
+        <!-- edge labels -->
+        <text x="344" y="281" font-size="11.5" fill="#0E7490" font-weight="700">membership capital, participation</text>
+        <text x="529" y="153" font-size="11.5" fill="#0E7490" font-weight="700">research, standards, licensed patents</text>
+        <text x="672" y="16" font-size="11.5" fill="#8B3A8B" font-weight="700">certifies, and cannot refuse anyone who qualifies</text>
+        <text x="830" y="277" text-anchor="middle" font-size="11.5" fill="#8B3A8B" font-weight="700">sits beside Lemma. No arrow between them.</text>
+      </g>
+    </svg>
+    <div class="cap">
+      <span>Read it bottom to top. <b>It is a basin, not a hierarchy.</b> Things feed in, things grow out.</span>
+      <span>Solid: supply. Dashed: certification.</span>
+    </div>
+  </div>
+
+  <div class="cols">
+    <div>
+      <div class="blk">
+        <h2>What each does</h2>
+        <ol class="read">
+          <li><b>Aligned organizations join Lemma</b> and are what Lemma is made of. You cannot have a cooperative with nobody in it.</li>
+          <li><b>Lemma holds the standards, the community &amp; capital pool, and the patent commons.</b> It cannot be sold. It creates technology, makes it useful, and supports ventures to operationalize it. It takes no operationalization risk itself.</li>
+          <li><b>The ventures carry the mark</b> and are separately fundable on their own terms. They may be extractive. They may be sold. They may be publicly traded. <b>The lock protects the core, not every venture.</b></li>
+          <li><b>indelible. certifies</b> the ventures and any outside implementer on identical terms, and never applies the mark to its own goods. That is what keeps it clean under certification-mark law.</li>
+        </ol>
+      </div>
+      <div class="blk">
+        <h2>Why it cannot be captured</h2>
+        <p>A certification mark is cancellable if its holder discriminately refuses to certify anyone meeting the standard. <b>15 U.S.C. &sect;1064(5), ground D.</b> That is normally filed as a legal risk. It is the mechanism that makes the structure trustworthy.</p>
+        <div class="pull">You do not get fined. <b>You self-destruct.</b> It is no longer a standard. So you can stand on it while it is functioning, because if it stops functioning, that failure is public.</div>
+        <p class="soft" style="margin-top:0.05in">This has to be written into the contracts, not left as an intention.</p>
+      </div>
+    </div>
+
+    <div>
+      <div class="blk">
+        <h2>How it holds and how it earns</h2>
+        <div class="rows">
+          <div class="r"><div class="k">Core primitive</div><div class="v"><b>Commons. No exclusionary patent.</b> Everyone building with that sensor should use it. We cannot bottleneck the planet.</div></div>
+          <div class="r"><div class="k">Branch products</div><div class="v"><b>Patented, then licensed</b>, held by Lemma with open licensing allowances. Foundational revenue, insulated from operationalization risk.</div></div>
+          <div class="r"><div class="k">Certification</div><div class="v">Recurring, audited on a monthly or yearly term. Automation is what makes it scale.</div></div>
+          <div class="r"><div class="k">Capital</div><div class="v"><b>A capped multiple paid as a royalty on revenue, then the right expires.</b> Not a loan. No equity, no votes, no drag-along.</div></div>
+          <div class="r"><div class="k">Adoption</div><div class="v">Push from universities, pull from the market, compressing the resistance in between.</div></div>
+        </div>
+        <p style="margin-top:0.07in"><b>The whole thing in one line:</b> you sell your product, but you do not sell the standard. This is capitalism, with the mission lock underneath it.</p>
+      </div>
+
+      <div class="blk">
+        <h2>Open, and these are the questions for counsel</h2>
+        <ul class="open">
+          <li><b>Does any existing framework carry both a locked core and free ventures?</b> We need to know where each candidate fails, not only which fits best. If none fits, that failure analysis is the specification. This gates everything else.</li>
+          <li>Can the mark sit with indelible. as a council that never applies it to its own goods? Our worked answer is yes, and no third entity is required. Test it rather than restate it.</li>
+          <li>Which governance model, and how does the standard resist capture by majority vote?</li>
+          <li>Securities treatment of capped-return instruments, by jurisdiction.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="foot">
+    <div class="cta">We are not asking anyone to take this on faith.<br>Ask the hardest question you have about it.</div>
+    <div class="url">lemma &middot; indelible.Imagery &middot; indelible.Systems &middot; omniSplat</div>
+  </div>
+  <div class="legalline">
+    Working understanding, settled so the team can field questions now, and explicitly revisable with counsel. Formation is not complete and the structure is still being chosen.<br>
+    Quotes are from recorded working sessions. Attribution between speakers is unverified, so confirm before quoting externally. Not legal advice.
+  </div>
+
+</div></div>

@@ -1,0 +1,201 @@
+<!--
+  LEMMA COOPERATIVE: one-page executive summary for the hardware proposal
+  Companion to LEMMA_hardware_deck.html. Audience: Montana early-stage
+  hardware fund. Ask: $5,000,000.
+
+  ONE PAGE MAX, per brief. PRINT: Chrome, Letter portrait, margins None,
+  Background graphics ON.
+
+  SOURCE: submissions/fellowships/fasr2026/Physical_Anchors_Brief_Jeffay.md
+  HOUSE STYLE: no em dashes, American English.
+-->
+<title>Lemma Cooperative: Hardware Proposal Summary</title>
+
+<style>
+  @page { size: 8.5in 11in; margin: 0; }
+
+  :root {
+    --paper:  #FFFFFF;
+    --ink:    #0D1418;
+    --soft:   #4A5A64;
+    --cyan:   #0E7490;
+    --cyan-b: #ECFCFF;
+    --warn:   #B45309;
+    --rule:   #DCE6EA;
+    --font: "Helvetica Neue", Helvetica, Arial, system-ui, sans-serif;
+    --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin:0; padding:0; background:#6b6b6b; font-family: var(--font); }
+
+  .page { width:8.5in; height:11in; background:var(--paper); color:var(--ink);
+          padding:0.5in 0.55in 0.4in; display:flex; flex-direction:column;
+          overflow:hidden; transform-origin:top left; }
+
+  .mast { border-bottom:2.5pt solid var(--ink); padding-bottom:0.1in;
+          display:flex; justify-content:space-between; align-items:flex-end; }
+  .mast .b { font-size:23pt; font-weight:700; letter-spacing:-0.03em; line-height:1; }
+  .mast .r { text-align:right; font-size:8pt; color:var(--soft); line-height:1.35; }
+  .strap { display:flex; justify-content:space-between; align-items:baseline; padding:0.07in 0 0.11in; }
+  .strap .l { font-size:8.5pt; font-weight:700; letter-spacing:0.2em; color:var(--cyan); }
+  .strap .r { font-size:8pt; color:var(--soft); }
+
+  h1 { font-size:15pt; font-weight:700; line-height:1.25; margin:0 0 0.1in; letter-spacing:-0.015em; }
+  h2 { font-size:8.5pt; font-weight:700; letter-spacing:0.13em; text-transform:uppercase; color:var(--cyan);
+       margin:0 0 0.06in; padding-bottom:0.035in; border-bottom:1pt solid var(--rule); }
+  p  { font-size:8.7pt; line-height:1.44; margin:0 0 0.07in; }
+  .soft { color:var(--soft); }
+  b { font-weight:700; }
+  .mono { font-family:var(--mono); }
+
+  .strip { display:grid; grid-template-columns:repeat(3,1fr); gap:0.16in;
+           background:var(--cyan-b); border-top:2pt solid var(--cyan);
+           padding:0.12in 0.16in; margin-bottom:0.14in; }
+  .strip .n { font-size:16pt; font-weight:700; letter-spacing:-0.03em; line-height:1; color:var(--cyan); }
+  .strip .l { font-size:6.8pt; line-height:1.3; color:var(--soft); margin-top:0.03in; }
+
+  .blk { margin-bottom:0.14in; }
+  .cols { display:grid; grid-template-columns:1fr 1fr; gap:0.28in; }
+
+  table { width:100%; border-collapse:collapse; }
+  th { font-size:7pt; letter-spacing:0.1em; text-transform:uppercase; color:var(--cyan);
+       text-align:left; padding:0 0.1in 0.04in 0; border-bottom:1pt solid var(--rule); }
+  td { font-size:8.2pt; line-height:1.34; padding:0.055in 0.1in 0.055in 0;
+       border-bottom:0.75pt solid var(--rule); vertical-align:top; color:var(--soft); }
+  td b { color:var(--ink); }
+  td.p { font-family:var(--mono); font-weight:700; color:var(--cyan); width:0.28in; }
+
+  .q { background:var(--cyan-b); border-left:4pt solid var(--cyan); padding:0.13in 0.16in; margin:0.06in 0 0.1in; }
+  .q p { font-size:9.6pt; margin:0; line-height:1.36; font-weight:600; }
+
+  .floor { border:1pt solid var(--rule); border-left:3.5pt solid var(--warn);
+           padding:0.11in 0.14in; margin-top:0.08in; }
+  .floor p { font-size:7.8pt; margin:0; line-height:1.36; color:var(--soft); }
+  .floor b { color:var(--ink); }
+
+  ul { margin:0; padding:0; list-style:none; }
+  li { font-size:8.4pt; line-height:1.35; padding-left:0.15in; position:relative; margin-bottom:0.05in; color:var(--soft); }
+  li::before { content:""; position:absolute; left:0.02in; top:0.055in; width:0.06in; height:0.06in;
+               background:var(--cyan); border-radius:50%; }
+  li b { color:var(--ink); }
+
+  .foot { margin-top:auto; background:var(--ink); color:#EAF6F9; padding:0.13in 0.18in;
+          display:flex; justify-content:space-between; align-items:center; }
+  .foot .a { font-size:15pt; font-weight:700; letter-spacing:-0.02em; }
+  .foot .b2 { font-size:8.2pt; text-align:right; line-height:1.4; }
+
+  @media screen { body { padding:20px; display:flex; justify-content:center; }
+                  .shell { box-shadow:0 8px 40px rgba(0,0,0,.5); } }
+  @media print  { body { background:#fff; padding:0; display:block; }
+                  .shell { box-shadow:none; width:auto !important; height:auto !important; }
+                  .page { transform:none !important; } }
+</style>
+
+<div class="shell"><div class="page">
+
+  <div class="mast">
+    <div class="b">Lemma Cooperative</div>
+    <div class="r">Cryptographic sensor research &middot; forming as a cooperative<br>
+      Jeremy Jeffay &middot; Karin Ferguson &middot; <span class="mono">jeremy.indelible@proton.me</span></div>
+  </div>
+  <div class="strap">
+    <span class="l">HARDWARE R&amp;D PROPOSAL</span>
+    <span class="r">Physical anchors for authentic capture &middot; image sensors first &middot; August 2026</span>
+  </div>
+
+  <h1>Every content-provenance system in production attests the pipeline. None attests the moment
+  light strikes a sensor and becomes data. This program asks whether that gap can be closed in the sensor itself.</h1>
+
+  <div class="strip">
+    <div><div class="n">85.5%</div><div class="l">compromise rate of the most mature passive defense, against a commercial forensic tool</div></div>
+    <div><div class="n">3 of 3</div><div class="l">necessary components identified; the third has never been imported into this field</div></div>
+    <div><div class="n">$5M</div><div class="l">ask, staged so the cheapest experiment answers the most expensive question first</div></div>
+  </div>
+
+  <div class="cols">
+    <div>
+      <div class="blk">
+        <h2>The gap</h2>
+        <p>Point a genuine, unmodified, fully attested camera at a high quality screen showing synthetic media.
+        Content credentials pass. Secure-element attestation passes. Sensor fingerprinting passes. Onboard entropy passes.
+        Every existing defense attests the <b>pipeline</b> rather than the <b>scene</b>.</p>
+        <p class="soft">The most mature passive defense, sensor noise fingerprinting, has already been defeated: transfer attacks
+        inject one device's fingerprint into images from another source, including fully synthetic ones, at an <b>85.5% average
+        compromise rate</b> validated against a commercial forensic tool. The generalization is the useful part.
+        <b>Anything merely present in an output can be transplanted into a forgery once a model can learn it.</b></p>
+      </div>
+
+      <div class="blk">
+        <h2>Where a trust root can sit</h2>
+        <table>
+          <tr><th></th><th style="width:1.35in;">Position</th><th>The gap it leaves</th></tr>
+          <tr><td class="p">1</td><td><b>App above the OS</b></td>
+            <td>Injection-vulnerable by construction. Attests the key and device, never the sensor origin. <b>Where the field is today.</b></td></tr>
+          <tr><td class="p">2</td><td><b>In-sensor or ISP signing</b></td>
+            <td>The module <i>reads</i> a sensor, so an intermediate representation exists, and anything with a representation has an injection point.</td></tr>
+          <tr><td class="p">3</td><td><b style="color:var(--cyan);">Sensor as the primitive</b></td>
+            <td><b style="color:var(--cyan);">Measurement and cryptographic response are one physical event. No representation exists to inject into.</b></td></tr>
+        </table>
+        <p class="soft" style="margin-top:0.07in;">At position 1 or 2 an adversary attacks a digital gap. At position 3 there is no digital
+        gap to attack, so an adversary must present a physical lie to a physical sensor. <b>We are moving two processes into one.</b></p>
+      </div>
+    </div>
+
+    <div>
+      <div class="blk">
+        <h2>What makes an anchor valid</h2>
+        <p>A capture carries a valid physical anchor if and only if producing a passing response required the prover to be
+        <b>physically present at the scene, at a time it could not have anticipated.</b></p>
+        <ul>
+          <li><b>Unpredictable challenge.</b> Physical entropy or a public randomness beacon. Answers <i>when</i>, and makes pre-computation impossible.</li>
+          <li><b>Physical interaction.</b> An active probe: structured light, time-of-flight, polarization, spectral. Makes the scene physically participate.</li>
+          <li><b>Bounded response window.</b> Distance-bounding timing logic. A generative model cannot render a physically correct response inside the light-speed budget.</li>
+        </ul>
+        <p class="soft" style="margin-top:0.06in;">The third component appears not to have been imported into content authenticity from the
+        cryptographic literature, and it is what makes the other two adversarially meaningful.</p>
+      </div>
+
+      <div class="blk">
+        <h2>The question this money answers</h2>
+        <div class="q"><p>Does sensor-level authentication extend from <i>sensor identity</i>, meaning this device produced a measurement,
+        to <i>measurement integrity</i>, meaning these exact pixel values are the ones the photons produced?</p></div>
+        <p class="soft">PUF sensors are demonstrated on <b>scalar</b> transducers, where one voltage carries both the measurement and the
+        cryptographic response. A camera is millions of photodiodes producing a high-dimensional array. The one cryptographic sensor we have
+        traced is a simple voltage transducer: good precedent, not our sensor type.</p>
+        <div class="floor">
+          <p><b>A negative answer is a genuinely valuable result.</b> It would tell the field that in-sensor signing is the practical ceiling,
+          and that effort should go into constraining the representation gap rather than eliminating it. We are funding an answer, not a
+          foregone conclusion, and we will publish either way.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="blk">
+    <h2>How the money is staged</h2>
+    <p class="soft"><b>Literature characterization first</b>, establishing whether CMOS image-sensor PUFs bind measurement or only identity.
+    That answer gates every dollar after it. <b>Then commodity-hardware experiments</b>, a phone display issuing a beacon-derived illumination
+    challenge with the response timed, which needs no fabrication and fails informatively. <b>Then bench characterization</b>, and
+    <b>silicon only if the answer justifies it.</b> Validate or invalidate cheaply, then build hardware.</p>
+    <p class="soft">Lemma creates the technology and makes it useful, then supports other ventures to operationalize it, rather than taking
+    the operational risk itself. Research worthy of IP is held by the cooperative with open licensing allowances and licensed onward, which
+    is foundational revenue for Lemma and keeps it insulated from any single product's fate. The first venture licensing this work is already
+    shipping: <b>indelible.Imagery</b>, running today at position 1 while this program builds toward position 3.
+    Beyond imaging, the same primitive runs hardware piece after hardware piece, from soil to air to water to space.</p>
+  </div>
+
+  <div class="foot">
+    <div class="a">$5,000,000</div>
+    <div class="b2">Staged across literature, commodity-hardware validation, bench characterization, and silicon.<br>
+      Lemma Cooperative &middot; <span class="mono">jeremy.indelible@proton.me</span></div>
+  </div>
+
+</div></div>
+
+<script>
+  (function(){var s=document.querySelector('.shell'),p=document.querySelector('.page');
+  function f(){if(window.matchMedia('print').matches)return;var d=96,w=8.5*d,h=11*d;
+  var k=Math.min((window.innerWidth-60)/w,(window.innerHeight-60)/h);
+  p.style.transform='scale('+k+')';s.style.width=(w*k)+'px';s.style.height=(h*k)+'px';}
+  f();window.addEventListener('resize',f);})();
+</script>
