@@ -32,6 +32,12 @@ Lemma's agent organization was opened, with one seat. **Nothing was recorded her
 
 ---
 
+### Thursday 1 October, later: template 1.2, the commit cadence
+
+*   **Template 1.2 propagated by S0 of `indelible.`, at C.I.C. direction.** `AGENTS.md` and General Shared Knowledge now carry the commit cadence: **ask before every commit and push, and version only at the end of the day or at a major operational milestone.** The inherited `.gitignore` line becomes `*Zone.Identifier`, which Windows git also matches. `INHERITANCE.md` records 1.2.
+
+---
+
 ## Current state and handoff
 
 **This document is the append-only record.** Current state lives in [`SPRINT_STATUS.md`](SPRINT_STATUS.md), and S0's handoff in [`tasks/S0_coordination_hub.md`](tasks/S0_coordination_hub.md).
