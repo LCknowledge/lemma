@@ -58,7 +58,7 @@
 
 *   **Remote: none yet.** Lemma gets its own GitHub account first (C.I.C., 30 September 2026), and the repository will be private. **Branch:** `main`.
 *   **Standing rule:** agents propose diffs, the C.I.C. reviews, commits happen on approval.
-*   ⚠ **Run git from Windows, never from inside WSL.**
+*   ⚠ **Git runs from Windows or WSL** (C.I.C., 1 October 2026, template 1.1). `.gitattributes` is committed and no text is stored with CRLF. **Pushing from Windows needs an `LCknowledge` key and host alias there; today only WSL has them.**
 
 ---
 

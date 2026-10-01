@@ -26,6 +26,12 @@ Lemma's agent organization was opened, with one seat. **Nothing was recorded her
 
 ---
 
+### Thursday 1 October: template 1.1, the git rule
+
+*   **Template 1.1 propagated by S0 of `indelible.`, at C.I.C. direction.** The git rule in `AGENTS.md` and in General Shared Knowledge now allows git from Windows or from WSL in a repository whose committed `.gitattributes` carries the template's line-ending rule (C.I.C., 1 October 2026). `INHERITANCE.md` records 1.1, and the Git state line in `SPRINT_STATUS.md` states this repository's own line-ending status. **Nothing else changed, and nothing is committed.**
+
+---
+
 ## Current state and handoff
 
 **This document is the append-only record.** Current state lives in [`SPRINT_STATUS.md`](SPRINT_STATUS.md), and S0's handoff in [`tasks/S0_coordination_hub.md`](tasks/S0_coordination_hub.md).
