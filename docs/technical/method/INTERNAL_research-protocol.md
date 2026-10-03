@@ -70,7 +70,7 @@ When a set of sources are **supporting citations** that reinforce one already-es
 ## 6. Synthesis and graduation
 
 - **Synthesis** (`syntheses/SYNTHESIS-NN-<slug>.md`): when a walk closes, write the topical lens that turns nodes into a **positioning**, what indelible is, where it fits, its contribution, its boundaries, and its next moves. Register it in the README's synthesis registry.
-- **Graduation:** when a conclusion hardens, promote it into the canon (`canon/DESIGN_HARDENING.md` for enforced invariants, `canon/RESEARCH_FRONTIERS.md` for indelible's own open research problems). Research feeds the canon; it does not live in the corpus forever. **Do not graduate without C.I.C. sign-off.**
+- **Graduation:** when a conclusion hardens, promote it into the canon (`canon/DESIGN_HARDENING.md` for enforced invariants, `canon/RESEARCH_FRONTIERS.md` for indelible's own open research problems). Research feeds the canon; it does not live in the corpus forever. **Do not graduate without Steward sign-off.**
 
 ## 7. Scale and stability
 

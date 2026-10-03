@@ -8,9 +8,9 @@
 
 ## RESUME HERE
 
-**Opened 30 September 2026** from template 1.0, by S0 of `indelible.Imagery` at C.I.C. direction. **No Lemma agent has yet held this seat.** ⚠ **S0 of `indelible.Imagery` did this as a structural act, on the C.I.C.'s direct instruction, and wrote no Lemma content**: every statement about Lemma here is a C.I.C. ruling already on record.
+**Opened 30 September 2026** from template 1.0, by S0 of `indelible.Imagery` at the Steward's direction. **No Lemma agent has yet held this seat.** ⚠ **S0 of `indelible.Imagery` did this as a structural act, on the Steward's direct instruction, and wrote no Lemma content**: every statement about Lemma here is a Steward ruling already on record.
 
-> **NEXT:** the C.I.C. decides Lemma's seats and opens its GitHub account. **The corpus is untouched by this opening**; its protocol and queue are in `corpus/`.
+> **NEXT:** the Steward decides Lemma's seats and opens its GitHub account. **The corpus is untouched by this opening**; its protocol and queue are in `corpus/`.
 
 ---
 
@@ -24,7 +24,7 @@
 4. **A week document rolls at the end of its last day.** Never earlier.
 5. **Moving a file: copy, compare byte for byte, commit at the destination, compare again, and only then remove the original.**
 6. **Declare the breadth of a mechanical edit before running it.**
-7. **Back up before revising a file the C.I.C. may also be editing, and check it has not changed immediately before installing.**
+7. **Back up before revising a file the Steward may also be editing, and check it has not changed immediately before installing.**
 8. **Check what is ABSENT, not only what is present.** Every audit that found something real asked what was missing.
 
 ---

@@ -23,7 +23,7 @@ Venture material cites the corpus by the APA 7th citation copied from `docs/tech
 
 ## Agents
 
-**Lemma's agent organization was opened on 30 September 2026 with one seat, S0**, from the family template. Which further seats it needs is the C.I.C.'s to decide. Until Lemma's own agents are working, the single interface from the `indelible.` ventures is the S7 Lemma Liaison seat in `indelible.Imagery`.
+**Lemma's agent organization was opened on 30 September 2026 with one seat, S0**, from the family template. Which further seats it needs is the Steward's to decide. Until Lemma's own agents are working, the single interface from the `indelible.` ventures is the S7 Lemma Liaison seat in `indelible.Imagery`.
 
 ## Working in this repository
 

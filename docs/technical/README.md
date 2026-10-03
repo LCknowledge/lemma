@@ -50,4 +50,4 @@
 
 ### Also in `canon/`
 
-`CONTRIBUTION_PARADIGM_v1.md`: a working outline from 18 September 2026 on how contribution is recorded, **a spark to keep workshopping, not a design.** ⚠ **It does not fit canon cleanly**: its version suffix breaks canon's no-`_v1` rule, and a working outline is not "what we believe today". **Placed here on 30 September because canon was its home in `indelible-blob`; its class and name are the C.I.C.'s call.**
+`CONTRIBUTION_PARADIGM_v1.md`: a working outline from 18 September 2026 on how contribution is recorded, **a spark to keep workshopping, not a design.** ⚠ **It does not fit canon cleanly**: its version suffix breaks canon's no-`_v1` rule, and a working outline is not "what we believe today". **Placed here on 30 September because canon was its home in `indelible-blob`; its class and name are the Steward's call.**

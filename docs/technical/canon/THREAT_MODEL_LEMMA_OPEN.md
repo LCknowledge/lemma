@@ -2,7 +2,7 @@
 
 > ⚠ **SCAFFOLD, NOT A THREAT MODEL.** **1G built the grounding; the threat model itself is 1D Security and Quality's deliverable.** **Nothing here rates a risk or recommends a control.**
 > **Inherits:** [`THREAT_MODEL_GROUNDING.md`](THREAT_MODEL_GROUNDING.md), the shared adversary base A1 to A6. **Read that first; it is not repeated here.**
-> **Author:** 1G, 12 September 2026, at C.I.C. direction. **Owner: 1D.**
+> **Author:** 1G, 12 September 2026, at the Steward's direction. **Owner: 1D.**
 > **Status:** canon, always current.
 
 ---
@@ -31,6 +31,6 @@
 
 ## Open questions 1D will need answered
 
-1. **PC-39: does the covert-adversary model fit an insurance claimant?** ⛔ **Not a reading task. C.I.C., 1D and eventually L0.**
+1. **PC-39: does the covert-adversary model fit an insurance claimant?** ⛔ **Not a reading task. Steward, 1D and eventually L0.**
 2. **Is there a construction that needs no enrolled registrar AND senses something?** **The two properties have never been held together in anything this corpus has read.**
 3. ⭐ **What is provable with only a monotonic counter?** **Cheap to ask, never asked, and the answer bounds how much of the sensor-roots direction is even necessary.**

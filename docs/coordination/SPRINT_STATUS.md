@@ -22,22 +22,18 @@
 
 ---
 
-## Claim law, binding on every agent
+## Claim law
 
-**Lemma has no claim law of its own yet.** Whether the `indelible.` shared standard binds Lemma is awaiting the C.I.C.; **S0 of `indelible.Imagery` has proposed that it does not**, since a cooperative's rules are its own to write. **What binds here today:**
+**Claim law lives in [`../foundation/CLAIM_LAW.md`](../foundation/CLAIM_LAW.md)**, moved there on 1 October 2026. Read it in full at step 1 of every sync. **Proposed rules awaiting the Steward are listed here until ruled**, then move there.
 
-*   **The honesty floor and comprehension before intrigue**, which the method carries into every repository.
-*   **The corpus protocol in `docs/technical/corpus/README.md`**, which governs every node, every citation and ratification. **Only a `ratified` entry may appear in an external artifact.**
-*   **The fabrication register, `docs/technical/ledger/FABRICATIONS.md`.** Every agent writes there; no agent edits another's entry.
-*   **The boundary:** nothing written here speaks for any `indelible.` venture, and no venture speaks for Lemma.
-*   **House style:** no em dashes, American English, APA 7th citations. **Captured quotations stay verbatim, always**, including their punctuation.
+*None proposed.*
 
 ---
 
 ## Priorities
 
-1.  **Lemma's own agent organization.** It starts with S0 here. **Which seats it needs, including the Research Corpus Liaison named in `README.md`, is the C.I.C.'s to decide.**
-2.  **Its own GitHub account, then this repository's remote** (C.I.C., 30 September 2026).
+1.  **Lemma's own agent organization.** It starts with S0 here. **Which seats it needs, including the Research Corpus Liaison named in `README.md`, is the Steward's to decide.**
+2.  **Its own GitHub account, then this repository's remote** (Steward, 30 September 2026).
 3.  **The corpus work queue is unchanged** and lives in `docs/technical/corpus/TRACKER_competitive-landscape.md`.
 
 ---
@@ -56,9 +52,9 @@
 
 ## Git state
 
-*   **Remote: none yet.** Lemma gets its own GitHub account first (C.I.C., 30 September 2026), and the repository will be private. **Branch:** `main`.
-*   **Standing rule:** agents propose diffs, the C.I.C. reviews, commits happen on approval.
-*   ⚠ **Git runs from Windows or WSL** (C.I.C., 1 October 2026, template 1.1). `.gitattributes` is committed and no text is stored with CRLF. **Pushing from Windows needs an `LCknowledge` key and host alias there; today only WSL has them.**
+*   **Remote: none yet.** Lemma gets its own GitHub account first (Steward, 30 September 2026), and the repository will be private. **Branch:** `main`.
+*   **Standing rule:** agents propose diffs, the Steward reviews, commits happen on approval.
+*   ⚠ **Git runs from Windows or WSL** (Steward, 1 October 2026, template 1.1). `.gitattributes` is committed and no text is stored with CRLF. **Pushing from Windows needs an `LCknowledge` key and host alias there; today only WSL has them.**
 
 ---
 

@@ -38,6 +38,12 @@ Lemma's agent organization was opened, with one seat. **Nothing was recorded her
 
 ---
 
+### Thursday 1 October, late: template 1.3, the Steward and claim law
+
+*   **Template 1.3 propagated by S0 of `indelible.`, at the Steward's direction.** **"Steward" replaces "C.I.C."** for the human who sets the mission, rules on proposals and approves every commit and deploy: the acronym meant nothing to anyone but its author, and read to others as "commander in chief". **Live documents use the new word; records keep the words they were written in, so earlier entries in this document still say "C.I.C."** **Claim law moved out of the sprint file into `docs/foundation/CLAIM_LAW.md`** and joined step 1 of the sync system, because a standing rule does not belong in the active workspace. `INHERITANCE.md` records 1.3. **Nothing committed.**
+
+---
+
 ## Current state and handoff
 
 **This document is the append-only record.** Current state lives in [`SPRINT_STATUS.md`](SPRINT_STATUS.md), and S0's handoff in [`tasks/S0_coordination_hub.md`](tasks/S0_coordination_hub.md).

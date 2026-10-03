@@ -1,6 +1,6 @@
 # The Contribution Paradigm
 
-### v1 working outline · 18 September 2026 · drafted by 1G at C.I.C. direction
+### v1 working outline · 18 September 2026 · drafted by 1G at the Steward's direction
 
 > **Status: a spark to keep workshopping, not a design and not a proposal.** It came out of a side conversation about a time-tracking spreadsheet and turned into something with more in it than the spreadsheet. **Nothing here is decided, costed, or reviewed by counsel.** How contribution converts to ownership is an L2 and L5 question.
 >
@@ -89,7 +89,7 @@ Three failures follow from the conflation, and all three are already visible:
 3. **Does peer-allocated credit survive contact with a group that has power differences in it?** Honest answer: unknown, and it is the stream most likely to encode existing hierarchy.
 4. **What is the contest mechanism, concretely?** Who hears it, on what timeline, and what can it overturn.
 5. **Does utilization tracking of a commons become surveillance of licensees?** The tension is real and unresolved.
-6. **Is any of this in scope for Lemma, or is it purely internal tooling?** S7 and the C.I.C.
+6. **Is any of this in scope for Lemma, or is it purely internal tooling?** S7 and the Steward.
 
 ---
 

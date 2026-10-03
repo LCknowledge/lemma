@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Repository** | `Lemma Cooperative` |
-| **Template version taken** | 1.2, updated 1 October 2026 |
+| **Template version taken** | 1.3, updated 1 October 2026 |
 | **Taken on** | 30 September 2026 |
 | **Canonical template** | `../indelible/template/` |
 
@@ -21,6 +21,7 @@
 | `docs/foundation/METHOD_TO_THE_MADNESS.md` | **Inherited in full** |
 | `docs/foundation/AGENT_PLAYBOOKS.md` | **Inherited:** the Sync System and General Shared Knowledge sections. **Owned:** Local Knowledge, Roster and every role section |
 | `docs/foundation/GUIDING_PRINCIPLES.md` | Owned |
+| `docs/foundation/CLAIM_LAW.md` | Owned |
 | `docs/foundation/INHERITANCE.md` | Owned |
 | `docs/coordination/` | Owned, all of it |
 | `docs/technical/README.md` | **Inherited:** the four classes and Adding something new. **Owned:** the registry tables |
@@ -28,4 +29,4 @@
 | `docs/archive/README.md` | Inherited |
 | `docs/archive/` contents | Owned |
 
-**Local exceptions, stated rather than hidden:** **`docs/technical/` also holds `corpus/`, the family's research corpus**, which no other repository holds. **Lemma takes the method** (C.I.C., 30 September 2026). Whether the `indelible.` shared standard binds it is awaiting the C.I.C. **`LICENSE` is not yet installed; the holder is the C.I.C.'s decision**, and the corpus quotes other people's work, which Lemma cannot license.
+**Local exceptions, stated rather than hidden:** **`docs/technical/` also holds `corpus/`, the family's research corpus**, which no other repository holds. **Lemma takes the method** (Steward, 30 September 2026). Whether the `indelible.` shared standard binds it is awaiting the Steward **`LICENSE` is not yet installed; the holder is the Steward's decision**, and the corpus quotes other people's work, which Lemma cannot license.
