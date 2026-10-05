@@ -11,7 +11,7 @@ date_published: 2026-04-16
 date_captured: 2026-09-11
 epistemic_status: "**primary, read via a rendering browser after the site returned HTTP 403 to a direct fetcher**; **no user agent spoofed and no bot challenge completed.** **Read directly: the six stated limitations of invisible watermarking, the account of how SynthID works, the histogram-equalization demonstration, the full Gemini detection-failure exchange, the summary of Denny's reversal findings, and the malicious-intent scenarios.** ⚠ **The page was read to a 14,000 character limit and the closing section on Google's other motives is TRUNCATED mid-sentence.** Nothing here rests on it. ⚠⚠ **CRITICAL SOURCING CAVEAT: Alosh Denny's code and claims were NOT independently examined by 1G.** **Everything about the reversal is Krawetz reporting on someone else's work**, including his own correction of its accuracy from 90 percent to roughly 70 percent. **The primary artifact, Denny's release, has not been opened and is queued.** ⚠ **Krawetz sells a competing design and runs FotoForensics, which features in the account.**"
 relevance: "the watermarking tier is the thing carriers and courts are most likely to encounter, and this is the most recent and most damaging public analysis of the leading implementation. It also surfaces a structural incompatibility between watermarking and content-hash anchoring that our canon does not address."
-parents: [krawetz-vida-dns-attestation, google-deepmind-synthid]
+parents: [krawetz-vida-dns-attestation, synthid-deepmind]
 children: [denny-synthid-reversal-code, krawetz-watermarking-paradox-1042, adobe-trustmark-false-positives]
 cite_authors: Krawetz, N.
 cite_year: 2026

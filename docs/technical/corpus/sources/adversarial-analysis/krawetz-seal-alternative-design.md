@@ -1,7 +1,7 @@
 ---
 node: krawetz-seal-alternative-design
 cluster: adversarial-analysis
-themes: [capture-provenance, anchor-vs-reach, decentralized-substrate, trust-in-function-not-org, indelible-positioning, threat-models]
+themes: [capture-provenance, anchor-vs-reach, decentralized-substrate, trust-in-function-not-org, threat-models]
 status: analyzed
 title: "SEAL: Secure Evidence Attribution Label (Neal Krawetz / Hacker Factor)"
 author: "Neal Krawetz (Hacker Factor)"

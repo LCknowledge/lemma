@@ -1,7 +1,7 @@
 ---
 node: decentralized-compute-integrity-by-reputation
 cluster: network-ecosystems
-themes: [network-ecosystems, indelible-systems, indelible-infrastructure, adversary-models, verifiable-computation]
+themes: [decentralized-substrate, threat-models, verifiable-computation]
 status: analyzed
 title: "Akash, Render, Bittensor and the ASI Alliance: four decentralized compute and AI networks whose integrity model is REPUTATION AND STAKE rather than verification of computation, and an empirical paper showing Bittensor's rewards track stake rather than quality"
 author: "Elizabeth Lui and Jiahao Sun (Bittensor analysis); Artificial Superintelligence Alliance; Render Network; Akash Network"

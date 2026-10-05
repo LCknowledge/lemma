@@ -1,7 +1,7 @@
 ---
 node: verisk-customer-facing-collateral
 cluster: competitive-landscape
-themes: [insurance-economics, market-demand, capture-provenance, indelible-positioning, anchor-vs-reach, threat-models]
+themes: [insurance-economics, market-demand, capture-provenance, anchor-vs-reach, threat-models]
 status: analyzed
 title: "What Verisk tells its own customers: four Digital Media Forensics documents, 2023 to 2026"
 author: Verisk Analytics, Anti-Fraud Solutions Group

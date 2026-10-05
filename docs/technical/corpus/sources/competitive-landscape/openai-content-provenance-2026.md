@@ -1,7 +1,7 @@
 ---
 node: openai-content-provenance-2026
 cluster: competitive-landscape
-themes: [capture-provenance, applied-stack, model-supply-chain, indelible-positioning, regulatory]
+themes: [capture-provenance, applied-stack, model-supply-chain, regulatory]
 status: analyzed
 title: "Advancing content provenance for a safer, more transparent AI ecosystem"
 author: OpenAI

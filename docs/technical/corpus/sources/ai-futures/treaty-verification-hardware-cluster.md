@@ -1,7 +1,7 @@
 ---
 node: treaty-verification-hardware-cluster
 cluster: ai-futures
-themes: [verification-rnd, hardware-tee, attested-computation, indelible-positioning, threat-models]
+themes: [verification-rnd, hardware-tee, attested-computation, threat-models]
 status: analyzed
 title: "Treaty-Verification Hardware Cluster (Scher & Thiergart; Oxford Martin AIGI / Harack; hardware-enabled mechanisms)"
 author: (batched) Aaron Scher & Lisa Thiergart; Ben Harack, Robert Trager et al. (Oxford Martin AI Governance Initiative / HAIGL)

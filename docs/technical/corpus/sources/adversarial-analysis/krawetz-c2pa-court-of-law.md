@@ -1,7 +1,7 @@
 ---
 node: krawetz-c2pa-court-of-law
 cluster: adversarial-analysis
-themes: [capture-provenance, anchor-vs-reach, threat-models, regulatory, indelible-positioning, insurance-economics]
+themes: [capture-provenance, anchor-vs-reach, threat-models, regulatory, insurance-economics]
 status: analyzed
 title: "C2PA in a Court of Law (Neal Krawetz, Hacker Factor, October 2025)"
 author: "Neal Krawetz (Hacker Factor)"

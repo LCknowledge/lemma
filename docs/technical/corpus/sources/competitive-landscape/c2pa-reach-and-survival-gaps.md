@@ -1,7 +1,7 @@
 ---
 node: c2pa-reach-and-survival-gaps
 cluster: competitive-landscape
-themes: [capture-provenance, applied-stack, threat-models, indelible-positioning, anchor-vs-reach]
+themes: [capture-provenance, applied-stack, threat-models, anchor-vs-reach]
 status: analyzed
 title: "Where device C2PA does not reach, and where it does not survive"
 author: "Multiple: platform-behavior reporting, C2PA device trackers, Wikipedia Content Credentials, contentauth GitHub"

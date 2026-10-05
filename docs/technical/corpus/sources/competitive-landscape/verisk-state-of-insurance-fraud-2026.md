@@ -1,7 +1,7 @@
 ---
 node: verisk-state-of-insurance-fraud-2026
 cluster: competitive-landscape
-themes: [insurance-economics, market-demand, capture-provenance, indelible-positioning, regulatory]
+themes: [insurance-economics, market-demand, capture-provenance, regulatory]
 status: analyzed
 title: "Verisk State of Insurance Fraud Study, March 2026"
 author: Verisk Analytics (Verisk Anti-Fraud Analytics)

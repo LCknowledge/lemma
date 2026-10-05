@@ -1,7 +1,7 @@
 ---
 node: sdg-alignment
 cluster: governance
-themes: [public-goods-governance, indelible-positioning, epistemic-infrastructure]
+themes: [public-goods-governance, epistemic-infrastructure]
 status: analyzed
 title: "SDG alignment: an honest mapping of what indelible touches, what it could grow into, and what it does not"
 author: "UN Sustainable Development Goals (source); mapping is ours"

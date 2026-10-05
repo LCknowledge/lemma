@@ -1,7 +1,7 @@
 ---
 node: privacy-ledgers-monero-midnight
 cluster: network-ecosystems
-themes: [network-ecosystems, privacy, anchor-vs-reach, indelible-imagery, lemma-open-research]
+themes: [decentralized-substrate, privacy, anchor-vs-reach]
 status: analyzed
 title: "Monero stealth addresses and Midnight's dual-state ledger: the write-side exposure in blocker 42 has a deployed, decade-old answer, and the read-side exposure in blocker 24 does not. They are two different problems and only one of them is solved"
 author: "Monero Project; Midnight Foundation"

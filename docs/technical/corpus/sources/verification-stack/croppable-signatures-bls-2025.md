@@ -1,7 +1,7 @@
 ---
 node: croppable-signatures-bls-2025
 cluster: verification-stack
-themes: [verifiable-computation, design-inputs, anchor-vs-reach, indelible-imagery]
+themes: [verifiable-computation, anchor-vs-reach]
 status: analyzed
 title: "Perazzo et al., JPEGs Just Got Snipped: Croppable Signatures Against Deepfake Images (arXiv 2512.01845): a homomorphic BLS signature that survives cropping and breaks on everything else, O(1) in size, with no trust in whoever crops"
 author: "Pericle Perazzo, Massimiliano Mattei, Giuseppe Anastasi, Marco Avvenuti, Gianluca Dini, Giuseppe Lettieri, Carlo Vallati"

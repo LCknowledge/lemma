@@ -1,7 +1,7 @@
 ---
 node: c2pa-capture-signing-landscape-2026
 cluster: competitive-landscape
-themes: [capture-provenance, applied-stack, hardware-tee, sensor-root-of-trust, indelible-positioning]
+themes: [capture-provenance, applied-stack, hardware-tee, sensor-root-of-trust]
 status: captured
 title: "C2PA capture-time signing in shipping hardware, 2026"
 author: "Multiple: C2PA Viewer, Lumethic, AttestTrail, SoftwareSeni, DIY Photography, Wikipedia (Content Credentials)"

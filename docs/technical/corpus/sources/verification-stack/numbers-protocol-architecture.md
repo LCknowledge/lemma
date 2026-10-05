@@ -1,7 +1,7 @@
 ---
 node: numbers-protocol-architecture
 cluster: verification-stack
-themes: [capture-provenance, indelible-positioning, decentralized-substrate, public-goods-governance, anchor-vs-reach, trust-in-function-not-org]
+themes: [capture-provenance, decentralized-substrate, public-goods-governance, anchor-vs-reach, trust-in-function-not-org]
 status: analyzed
 title: "Numbers Protocol, full architecture teardown and the 2026 agent-provenance repositioning"
 author: Numbers Protocol

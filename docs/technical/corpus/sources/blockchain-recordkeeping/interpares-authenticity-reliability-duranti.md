@@ -1,7 +1,7 @@
 ---
 node: interpares-authenticity-reliability-duranti
 cluster: blockchain-recordkeeping
-themes: [archival-science, anchor-vs-reach, claim-law, vocabulary, indelible-positioning]
+themes: [archival-science, anchor-vs-reach]
 status: analyzed
 title: "Duranti and the InterPARES Project: archival science has had our honesty floor as a named pair of properties for decades. AUTHENTICITY is the trustworthiness of a record AS A RECORD; RELIABILITY is its trustworthiness AS A STATEMENT OF FACT"
 author: "Luciana Duranti, Project Director, InterPARES Project (University of British Columbia)"

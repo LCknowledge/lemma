@@ -1,7 +1,7 @@
 ---
 node: vronicle-tee-video-provenance
 cluster: adversarial-analysis
-themes: [capture-provenance, hardware-tee, threat-models, attested-computation, anchor-vs-reach, indelible-positioning]
+themes: [capture-provenance, hardware-tee, threat-models, attested-computation, anchor-vs-reach]
 status: analyzed
 title: "Vronicle: A System for Producing Videos with Verifiable Provenance"
 author: "Yuxin (Myles) Liu, Yoshimichi Nakatsuka, Ardalan Amiri Sani, Sharad Agarwal, Gene Tsudik"

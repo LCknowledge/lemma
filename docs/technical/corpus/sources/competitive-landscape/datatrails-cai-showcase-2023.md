@@ -1,7 +1,7 @@
 ---
 node: datatrails-cai-showcase-2023
 cluster: competitive-landscape
-themes: [capture-provenance, anchor-vs-reach, decentralized-substrate, trust-in-function-not-org, indelible-positioning, threat-models, applied-stack]
+themes: [capture-provenance, anchor-vs-reach, decentralized-substrate, trust-in-function-not-org, threat-models, applied-stack]
 status: analyzed
 title: "CAI Community Showcase: DataTrails, BNB Chain, Leica Camera AG (28 November 2023)"
 author: "Colleen Boothby (host, CAI); John Gater (DataTrails); Tomas Vora (BNB Chain); Niko Kaiser (Leica Camera AG)"

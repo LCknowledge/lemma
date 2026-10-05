@@ -1,7 +1,7 @@
 ---
 node: starling-lab
 cluster: verification-stack
-themes: [capture-provenance, mission-kin, indelible-positioning]
+themes: [capture-provenance, mission-kin]
 status: analyzed
 title: "Starling Lab for Data Integrity, Capture / Store / Verify"
 author: Starling Lab (Stanford EE + USC Shoah Foundation)

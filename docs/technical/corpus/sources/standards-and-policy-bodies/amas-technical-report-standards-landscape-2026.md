@@ -1,7 +1,7 @@
 ---
 node: amas-technical-report-standards-landscape-2026
 cluster: standards-and-policy-bodies
-themes: [standards-bodies, regulatory, competitive-landscape, anchor-vs-reach, indelible-positioning]
+themes: [standards-bodies, regulatory, competitive-landscape, anchor-vs-reach]
 status: analyzed
 title: "IEC, ISO and ITU, Technical Report on AI and Multimedia Authenticity Standards, Edition 2 (2026): the official map of the whole landscape contains ZERO references to hardware, attestation, sensors, devices or capture time, and relegates ledgers to a supporting technology"
 author: "Secretariats of IEC, ISO and ITU, under the World Standards Cooperation (AI and Multimedia Authenticity Standards Collaboration)"

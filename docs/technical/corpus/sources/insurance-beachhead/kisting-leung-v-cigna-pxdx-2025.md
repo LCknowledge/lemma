@@ -1,7 +1,7 @@
 ---
 node: kisting-leung-v-cigna-pxdx-2025
 cluster: insurance-beachhead
-themes: [insurance-economics, regulatory, anchor-vs-reach, indelible-positioning]
+themes: [insurance-economics, regulatory, anchor-vs-reach]
 status: analyzed
 title: "Kisting-Leung v. Cigna: the PxDx algorithm order, and a statutory requirement that a human professional makes the denial"
 author: "United States District Court, Eastern District of California (Drozd, J.)"

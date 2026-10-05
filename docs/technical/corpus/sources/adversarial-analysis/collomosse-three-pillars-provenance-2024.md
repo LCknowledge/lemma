@@ -1,7 +1,7 @@
 ---
 node: collomosse-three-pillars-provenance-2024
 cluster: adversarial-analysis
-themes: [capture-provenance, anchor-vs-reach, decentralized-substrate, indelible-positioning, threat-models]
+themes: [capture-provenance, anchor-vs-reach, decentralized-substrate, threat-models]
 status: analyzed
 title: "Collomosse and Parsons, the three pillars of provenance (IEEE CG&A, 2024): C2PA's own answer to metadata stripping, and the ledger Adobe already built"
 author: John Collomosse (Adobe Research and University of Surrey), Andy Parsons (Content Authenticity Initiative, Adobe Inc.)

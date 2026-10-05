@@ -1,7 +1,7 @@
 ---
 node: verisk-deepfakes-white-paper-2026
 cluster: competitive-landscape
-themes: [insurance-economics, market-demand, capture-provenance, indelible-positioning, anchor-vs-reach, threat-models, regulatory]
+themes: [insurance-economics, market-demand, capture-provenance, anchor-vs-reach, threat-models, regulatory]
 status: analyzed
 title: "Deepfakes: A Growing Threat to Digital Media Integrity for Insurers (Verisk white paper)"
 author: "Verisk Analytics, Anti-Fraud Analytics; quoting Doug Townsend, Director, Product Owner"

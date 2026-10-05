@@ -1,7 +1,7 @@
 ---
 node: aumann-lindell-covert-adversaries-2007
 cluster: sensor-roots
-themes: [formal-models, adversary-models, deterrence, insurance-economics, sensor-roots]
+themes: [formal-models, threat-models, insurance-economics, sensor-root-of-trust]
 status: analyzed
 title: "Aumann and Lindell, Security Against Covert Adversaries (2007): deterrence IS formalized, as a tunable factor epsilon, and the model explicitly does NOT assume the adversary is unwilling to be caught, which changes the premise of PC-39"
 author: "Yonatan Aumann, Yehuda Lindell"

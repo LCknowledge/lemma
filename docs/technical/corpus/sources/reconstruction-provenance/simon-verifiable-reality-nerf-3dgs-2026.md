@@ -1,7 +1,7 @@
 ---
 node: simon-verifiable-reality-nerf-3dgs-2026
 cluster: reconstruction-provenance
-themes: [capture-provenance, anchor-vs-reach, indelible-positioning, decentralized-substrate]
+themes: [capture-provenance, anchor-vs-reach, decentralized-substrate]
 status: analyzed
 title: "Simon et al., Verifiable Reality (Starling Lab, 2026): provenance for 3D reconstruction solved at the SOURCE-IMAGE level, and the authors name the unsolved part themselves. Documenting the PIPELINE between source and model in a verifiable manifest is open, and neither NeRF nor Gaussian Splatting has an advantage in it"
 author: "Basile Simon and Mike Caronna (Starling Lab for Data Integrity, Stanford and USC); Maciej Żemojcin; Paweł Szarzyński; Artem Ivanenko"
@@ -12,7 +12,7 @@ date_captured: 2026-09-21
 epistemic_status: "**Obtained from Starling Lab's own site and extracted locally with `pdftotext -enc UTF-8 -layout`, seven pages, 2,287 words, read end to end.** **Every quotation below verified present in the extracted text.** ⚠ **It is a short technical report rather than a peer-reviewed paper: no venue, no DOI, no reference list of the kind a journal would require.** **Treat its engineering findings as a lab's own account of its own prototypes.** ⚠ **The date is taken from the publication path, `/2026/02/`, because the document carries no date on its face.** ⛔ **NOT read: the two screen recordings it references, the companion piece by Basile Simon on authenticity in NeRF and 3DGS, and the ISCN and AVALANCHE integrations it names.** **Captured as its own node on 21 September 2026 after being appended to [[starling-lab]] by mistake: it is a separate work by named authors and an org-site node cannot carry its citation.**"
 relevance: "The nearest thing in this corpus to a worked precedent for `indelible.Infrastructure`. It is the spatial venture's problem statement and a partial solution, from the lab furthest into it, with the remaining gap stated by the authors rather than inferred by us."
 parents: [starling-lab]
-children: []
+children: [simon-exploring-authenticity-nerf-3dgs-2025]
 cite_authors: "Simon, B., Caronna, M., Żemojcin, M., Szarzyński, P., & Ivanenko, A."
 cite_year: 2026
 cite_title: "Verifiable reality: Contrasting approaches to photorealistic VR using NeRF streaming and Gaussian splatting technologies"
@@ -60,4 +60,4 @@ cite_provenance: external
 - **[[starling-lab]]**, the parent. **This paper was appended there in error on 21 September before being given its own node.**
 - **`NARRATIVE.md` §2.6 and §2.6b**, the derivative and aggregation problems, of which this is the three-dimensional case.
 - **[[gaussian-splatting-watermarking-position-2026]]** and **[[forensic-photogrammetry-admissibility]]**, the two nodes already in this cluster.
-- ⛔ **Unread and owed: the companion piece by Basile Simon on authenticity in NeRF and 3DGS; the ISCN integration; the two screen recordings.**
+- **The companion piece by Basile Simon on authenticity in NeRF and 3DGS is now read: [[simon-exploring-authenticity-nerf-3dgs-2025]] (3 October 2026).** ⛔ Still unread and owed: the ISCN integration; the two screen recordings.

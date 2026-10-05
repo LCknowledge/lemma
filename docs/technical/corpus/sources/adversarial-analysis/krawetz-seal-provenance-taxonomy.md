@@ -1,7 +1,7 @@
 ---
 node: krawetz-seal-provenance-taxonomy
 cluster: adversarial-analysis
-themes: [anchor-vs-reach, capture-provenance, applied-stack, trust-in-function-not-org, indelible-positioning]
+themes: [anchor-vs-reach, capture-provenance, applied-stack, trust-in-function-not-org]
 status: analyzed
 title: "From VIDA to SEAL, SEAL and JavaScript, and Vulnerability Reporting (Krawetz, 2024 to 2026): the SEAL project thread, a five-way taxonomy of provenance methods that files us in the same category as C2PA, and his definition of a notary system which is almost word for word our own claim"
 author: "Neal Krawetz (Hacker Factor)"

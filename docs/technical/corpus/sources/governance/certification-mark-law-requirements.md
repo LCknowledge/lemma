@@ -1,7 +1,7 @@
 ---
 node: certification-mark-law-requirements
 cluster: governance
-themes: [governance, certification-mark, veracity, organizational-form, regulatory]
+themes: [public-goods-governance, certification-mark, organizational-form, regulatory]
 status: analyzed
 title: "Certification mark law (USPTO and TMEP 1306): the owner MAY NOT use its own mark, must certify everyone who meets the standard, and loses the mark if it fails to control it. The first validates our 7 September separation; the second and third are constraints nobody has costed"
 author: "United States Patent and Trademark Office (TMEP 1306.01(a) and certification mark application guidance)"

@@ -1,7 +1,7 @@
 ---
 node: c2pa-conformance-registry-2026
 cluster: competitive-landscape
-themes: [capture-provenance, hardware-tee, indelible-positioning, trust-in-function-not-org, regulatory, threat-models, applied-stack]
+themes: [capture-provenance, hardware-tee, trust-in-function-not-org, regulatory, threat-models, applied-stack]
 status: analyzed
 title: "C2PA Conformance Explorer: the live Conforming Products List, CA Trust List and TSA Trust List"
 author: "Coalition for Content Provenance and Authenticity"

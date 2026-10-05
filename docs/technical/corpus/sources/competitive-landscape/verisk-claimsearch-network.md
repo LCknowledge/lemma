@@ -1,7 +1,7 @@
 ---
 node: verisk-claimsearch-network
 cluster: competitive-landscape
-themes: [market-demand, insurance-economics, indelible-positioning, anchor-vs-reach, applied-stack, trust-in-function-not-org, threat-models]
+themes: [market-demand, insurance-economics, anchor-vs-reach, applied-stack, trust-in-function-not-org, threat-models]
 status: analyzed
 title: "Verisk ClaimSearch: the contributory claims network Digital Media Forensics runs inside"
 author: "Verisk Analytics"

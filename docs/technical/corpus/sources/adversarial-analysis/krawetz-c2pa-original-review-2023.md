@@ -1,7 +1,7 @@
 ---
 node: krawetz-c2pa-original-review-2023
 cluster: adversarial-analysis
-themes: [capture-provenance, threat-models, trust-in-function-not-org, indelible-positioning, anchor-vs-reach, hardware-tee, sensor-root-of-trust, unforgeability-vs-surveillance, regulatory, public-goods-governance]
+themes: [capture-provenance, threat-models, trust-in-function-not-org, anchor-vs-reach, hardware-tee, sensor-root-of-trust, unforgeability-vs-surveillance, regulatory, public-goods-governance]
 status: analyzed
 title: "C2PA's Butterfly Effect (The Hacker Factor Blog)"
 author: "Dr. Neal Krawetz, Hacker Factor"

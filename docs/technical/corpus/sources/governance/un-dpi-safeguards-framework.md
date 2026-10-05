@@ -1,7 +1,7 @@
 ---
 node: un-dpi-safeguards-framework
 cluster: governance
-themes: [public-goods-governance, epistemic-infrastructure, indelible-positioning, regulatory]
+themes: [public-goods-governance, epistemic-infrastructure, regulatory]
 status: analyzed
 title: "The Universal DPI Safeguards Framework (UN OSET + UNDP)"
 author: "DPI Safeguards initiative: UN Office of the Secretary-General's Envoy on Technology (OSET) + UNDP"

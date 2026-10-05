@@ -11,7 +11,7 @@ date_published: 2026-06-01
 date_captured: 2026-09-11
 epistemic_status: "**primary, normative, IETF Standards Track, published, read from the authoritative rfc-editor.org plain text** (76,117 bytes, 9,450 words). **Read directly: the abstract and status, the full table of contents, Section 4 defining transparency, Section 7.1 on validation, Section 8 privacy considerations, and Section 9.2 and 9.3 on accuracy of statements and issuer participation.** ⚠ **NOT read line by line: Section 2's software-supply-chain use cases, Section 5's architecture detail, Section 6's signed-statement encoding and examples, Section 9.4 to 9.7, and the IANA registrations.** ⚠ **RFC 9942, which defines the Verifiable Data Structure abstraction this document builds on, was NOT read**, and it is the document that would settle whether a ledger-anchored Merkle proof can be a registered VDS."
 relevance: "the strongest non-sensor candidate in the queue, because a standardized inclusion receipt that verifies offline may let a carrier verify us without integrating with us. Reading it confirms that property exists and finds the trust anchor underneath it, which changes what we may claim."
-parents: [datatrails-scitt-lineage]
+parents: [datatrails-cai-showcase-2023]
 children: [rfc9942-verifiable-data-structures, rfc9162-certificate-transparency]
 cite_authors: Birkholz, H., Delignat-Lavaud, A., Fournet, C., Deshpande, Y., & Lasker, S.
 cite_year: 2026

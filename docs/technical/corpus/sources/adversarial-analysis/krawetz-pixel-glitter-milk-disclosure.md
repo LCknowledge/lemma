@@ -1,7 +1,7 @@
 ---
 node: krawetz-pixel-glitter-milk-disclosure
 cluster: adversarial-analysis
-themes: [capture-provenance, hardware-tee, threat-models, anchor-vs-reach, indelible-positioning, sensor-root-of-trust]
+themes: [capture-provenance, hardware-tee, threat-models, anchor-vs-reach, sensor-root-of-trust]
 status: analyzed
 title: "C2PA and Pixel Glitter Milk (Neal Krawetz, Hacker Factor, August 2026)"
 author: "Neal Krawetz (Hacker Factor)"

@@ -1,7 +1,7 @@
 ---
 node: truepic-nist-ai-100-4-response
 cluster: competitive-landscape
-themes: [capture-provenance, hardware-tee, regulatory, indelible-positioning, trust-in-function-not-org, public-goods-governance]
+themes: [capture-provenance, hardware-tee, regulatory, trust-in-function-not-org, public-goods-governance]
 status: analyzed
 title: "Truepic response to NIST AI 100-4, Reducing Risks Posed by Synthetic Content (public comment, 2024)"
 author: "Mounir Ibrahim, Chief Communications Officer and Head of Public Affairs, Truepic"

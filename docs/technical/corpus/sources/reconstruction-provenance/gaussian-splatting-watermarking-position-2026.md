@@ -1,7 +1,7 @@
 ---
 node: gaussian-splatting-watermarking-position-2026
 cluster: reconstruction-provenance
-themes: [reconstruction-provenance, anchor-vs-reach, adversary-models, standards-bodies, lemma-open-research]
+themes: [reconstruction-provenance, anchor-vs-reach, threat-models, standards-bodies]
 status: analyzed
 title: "Deng, Nakra and Wu, Position: 3D Gaussian Splatting Watermarking Should Be Scenario-Driven and Threat-Model Explicit (arXiv 2602.02602, Feb 2026): the 3D provenance field is an INTELLECTUAL PROPERTY field, with authenticity and provenance appearing zero times"
 author: "Yangfan Deng, Anirudh Nakra, Min Wu (University of Maryland, College Park)"

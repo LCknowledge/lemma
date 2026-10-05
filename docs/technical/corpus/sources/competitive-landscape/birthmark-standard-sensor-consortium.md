@@ -1,7 +1,7 @@
 ---
 node: birthmark-standard-sensor-consortium
 cluster: competitive-landscape
-themes: [capture-provenance, sensor-root-of-trust, decentralized-substrate, unforgeability-vs-surveillance, indelible-positioning, threat-models, verification-rnd, hardware-tee]
+themes: [capture-provenance, sensor-root-of-trust, decentralized-substrate, unforgeability-vs-surveillance, threat-models, verification-rnd, hardware-tee]
 status: analyzed
 title: "The Birthmark Standard: Privacy-Preserving Photo Authentication via Hardware Roots of Trust and Consortium Blockchain (Technical Specification and Security Analysis, v1.1)"
 author: "Sam Ryan, The Birthmark Standard Foundation (contact@birthmarkstandard.org)"

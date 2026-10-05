@@ -1,7 +1,7 @@
 ---
 node: durable-content-credentials
 cluster: competitive-landscape
-themes: [capture-provenance, anchor-vs-reach, indelible-positioning, trust-in-function-not-org, unforgeability-vs-surveillance, applied-stack, verification-rnd, model-supply-chain]
+themes: [capture-provenance, anchor-vs-reach, trust-in-function-not-org, unforgeability-vs-surveillance, applied-stack, verification-rnd, model-supply-chain]
 status: analyzed
 title: "Durable Content Credentials: C2PA's answer to metadata stripping, via watermarking, fingerprinting and a manifest database"
 author: "Content Authenticity Initiative / Adobe (open-source documentation); John Collomosse et al."

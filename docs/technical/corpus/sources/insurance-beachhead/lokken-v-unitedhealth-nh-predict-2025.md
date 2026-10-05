@@ -1,7 +1,7 @@
 ---
 node: lokken-v-unitedhealth-nh-predict-2025
 cluster: insurance-beachhead
-themes: [insurance-economics, regulatory, anchor-vs-reach, indelible-positioning]
+themes: [insurance-economics, regulatory, anchor-vs-reach]
 status: analyzed
 title: "Estate of Gene B. Lokken v. UnitedHealth Group: the court's own opinion on the motion to dismiss, and what actually survives in an AI claim-denial case"
 author: "United States District Court, District of Minnesota (Tunheim, J.)"

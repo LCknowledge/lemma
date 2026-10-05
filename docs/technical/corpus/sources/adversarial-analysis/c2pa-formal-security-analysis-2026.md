@@ -1,7 +1,7 @@
 ---
 node: c2pa-formal-security-analysis-2026
 cluster: adversarial-analysis
-themes: [capture-provenance, threat-models, verification-rnd, indelible-positioning, anchor-vs-reach, regulatory, trust-in-function-not-org]
+themes: [capture-provenance, threat-models, verification-rnd, anchor-vs-reach, regulatory, trust-in-function-not-org]
 status: analyzed
 title: "Verifying Provenance of Digital Media: Why the C2PA Specifications Fall Short"
 author: "Enis Golaszewski, Neal Krawetz, Alan T. Sherman, Edward Zieglar, Sai K. Matukumalli, Roberto Yus, Carson L. Kegley, Michael Barthel, William Bowman, Bharg Barot, Kaur Kullman"

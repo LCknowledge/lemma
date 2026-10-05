@@ -1,7 +1,7 @@
 ---
 node: verisk-fraud-discovery-2026
 cluster: insurance-beachhead
-themes: [insurance-economics, market-demand, indelible-positioning, anchor-vs-reach, applied-stack, threat-models]
+themes: [insurance-economics, market-demand, anchor-vs-reach, applied-stack, threat-models]
 status: analyzed
 title: "Verisk Fraud Discovery: the incumbent's newest platform, launched 8 September 2026, and what is not in it"
 author: "Verisk Analytics, Inc."

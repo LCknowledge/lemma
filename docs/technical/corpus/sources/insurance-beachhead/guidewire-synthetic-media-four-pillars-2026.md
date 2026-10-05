@@ -1,7 +1,7 @@
 ---
 node: guidewire-synthetic-media-four-pillars-2026
 cluster: insurance-beachhead
-themes: [insurance-economics, market-demand, capture-provenance, indelible-positioning, applied-stack, anchor-vs-reach, regulatory, threat-models]
+themes: [insurance-economics, market-demand, capture-provenance, applied-stack, anchor-vs-reach, regulatory, threat-models]
 status: analyzed
 title: "Guidewire, 'Combating AI-Generated Media Fraud in Insurance Claims': the core-systems vendor tells carriers to require credentialed submissions"
 author: "Michael T. Anderson, Global Industry Advisory Lead, Claims, Guidewire"

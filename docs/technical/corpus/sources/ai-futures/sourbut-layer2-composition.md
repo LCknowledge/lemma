@@ -1,7 +1,7 @@
 ---
 node: sourbut-layer2-composition
 cluster: ai-futures
-themes: [epistemic-infrastructure, indelible-positioning, capture-provenance]
+themes: [epistemic-infrastructure, capture-provenance]
 status: analyzed
 title: "The Composition Layer, Nanopublications, Audrey Tang, Sarah Constantin (Sourbut's Layer 2a/UX references)"
 author: (batched) Nanopublications community; Audrey Tang; Sarah Constantin

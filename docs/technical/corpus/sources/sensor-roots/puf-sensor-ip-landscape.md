@@ -1,7 +1,7 @@
 ---
 node: puf-sensor-ip-landscape
 cluster: sensor-roots
-themes: [sensor-root-of-trust, regulatory, indelible-positioning]
+themes: [sensor-root-of-trust, regulatory]
 status: analyzed
 title: "PUF Sensor IP Landscape, US11652649B2 'Sensor secured by physical unclonable function'"
 author: Inventor Bill Aronson; assignee Cera Licensing Ltd

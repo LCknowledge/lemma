@@ -10,7 +10,7 @@
 
 **Opened 30 September 2026** from template 1.0, by S0 of `indelible.Imagery` at the Steward's direction. **No Lemma agent has yet held this seat.** ⚠ **S0 of `indelible.Imagery` did this as a structural act, on the Steward's direct instruction, and wrote no Lemma content**: every statement about Lemma here is a Steward ruling already on record.
 
-> **NEXT:** the Steward decides Lemma's seats and opens its GitHub account. **The corpus is untouched by this opening**; its protocol and queue are in `corpus/`.
+> **NEXT (after the roll of 4 October 2026).** (1) **Roll `WEEK_OF_OCTOBER_5.md` at the end of Sunday 11 October.** (2) **October's month-end, end of Saturday 31 October:** write `MONTH_OF_OCTOBER_2026.md`, file October's weeklies (the week of 28 September counts toward October) into `archive/weekly/2026-10/` with a provenance README, and run the first §4b review, including inheritance against the template version in `INHERITANCE.md`. **Seats:** S0 and R1 (R1 opened 3 October); GitHub is `LCknowledge/lemma`, pushed 30 September.
 
 ---
 
@@ -32,3 +32,12 @@
 ## Sessions
 
 *(Newest first. Each session records what was asked, what was done, and what was deliberately not done.)*
+
+### 4 October 2026, the first weekly roll
+
+**Asked:** the Steward, at the close of R1's session 9, asked for the day's full wind-down including the end-of-week archival, as S0.
+
+**Done:** `WEEK_OF_SEPTEMBER_28.md` closed (header, a week-in-brief overview, a roll entry) and copied to `archive/weekly/`, compared byte for byte; `WEEK_OF_OCTOBER_5.md` opened from the template; `SPRINT_STATUS.md` reviewed, priority 1 rewritten to current state (it had accumulated a week of history and carried one stale flag, a ratification hold on `laflamme-unitree-go2-rce-cves-2026` that R1 cleared later the same day), archival state and cadence updated, and stamped current; this resume block replaced (it still listed seats and a GitHub account that already exist).
+
+**Steward ruling on rule 5:** one commit for the roll; the original week document was removed, after a second byte-for-byte comparison, in the same commit as the archive copy, rather than in a separate commit. **Deliberately not done:** no September monthly, since this repository holds no September weeklies and the straddling week belongs to October.
+

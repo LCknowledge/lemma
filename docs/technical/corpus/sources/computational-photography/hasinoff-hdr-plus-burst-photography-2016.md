@@ -1,7 +1,7 @@
 ---
 node: hasinoff-hdr-plus-burst-photography-2016
 cluster: computational-photography
-themes: [computational-photography, anchor-vs-reach, sensor-roots, capture-freshness, indelible-imagery]
+themes: [computational-photography, anchor-vs-reach, sensor-root-of-trust, capture-provenance]
 status: analyzed
 title: "Hasinoff et al., Burst photography for HDR and low-light imaging on mobile cameras (SIGGRAPH Asia 2016): the photograph is a merge of up to eight exposures onto an algorithmically chosen reference frame, and under zero shutter lag that frame can predate the shutter press"
 author: "Samuel W. Hasinoff, Dillon Sharlet, Ryan Geiss, Andrew Adams, Jonathan T. Barron, Florian Kainz, Jiawen Chen, Marc Levoy (Google)"

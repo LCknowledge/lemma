@@ -1,7 +1,7 @@
 ---
 node: pasawg-umbc-working-group
 cluster: adversarial-analysis
-themes: [capture-provenance, threat-models, trust-in-function-not-org, epistemic-infrastructure, indelible-positioning]
+themes: [capture-provenance, threat-models, trust-in-function-not-org, epistemic-infrastructure]
 status: analyzed
 title: "Provenance and Authenticity Standards Assessment Working Group (PASAWG), UMBC Cyber Defense Lab"
 author: "Cyber Defense Lab, University of Maryland Baltimore County"

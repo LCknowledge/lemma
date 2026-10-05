@@ -87,7 +87,7 @@ Read your task file from `docs/coordination/tasks/`, named in the Roster. This i
 **What is specific to `Lemma Cooperative`.** Keep it short and keep it true.
 
 - **What we prove, or intend to:** Lemma makes no product claim. **Its research makes claims, and each is held to the corpus protocol in `docs/technical/corpus/README.md`:** a claim resolves to a node, and a node to a source somebody opened.
-- **Branches:** work lands on `main`. The default branch is `main`. **No remote yet:** Lemma gets its own GitHub account first (Steward, 30 September 2026), and the repository will be private.
+- **Branches:** work lands on `main`. The default branch is `main`. **Remote:** `origin` is `git@github.com:LCknowledge/lemma.git`, on Lemma's own GitHub account (Steward, 30 September 2026); the Steward ruled it is to be private.
 - **Escalation:** to the Steward directly. From the ventures, the single interface is S7 Lemma Liaison in `indelible.Imagery`, until Lemma's own agents exist.
 - **Siblings:** the family's other repositories sit beside this one. **This repository's agents do not work in them.** Each has its own agent organization.
 
@@ -95,11 +95,12 @@ Read your task file from `docs/coordination/tasks/`, named in the Roster. This i
 
 ## Roster *(owned)*
 
-**One seat to start.** Every other seat is opened when the work needs it, on the Steward's direction (METHOD §7, Opening a seat).
+**Two seats.** S0 from the opening; R1 opened 3 October 2026 on the Steward's direction. Every other seat is opened when the work needs it, on the Steward's direction (METHOD §7, Opening a seat).
 
 | Seat | Role section | Task file |
 |---|---|---|
 | **S0 CoordinationHub** | Below | `docs/coordination/tasks/S0_coordination_hub.md` |
+| **R1 Research Lead** | Below | `docs/coordination/tasks/R1_research_lead.md` |
 
 ---
 
@@ -119,3 +120,23 @@ Read your task file from `docs/coordination/tasks/`, named in the Roster. This i
 **Escalate to the Steward** on values misalignment, irreconcilable conflict between agents, a communication breakdown, a structural decision, or any compromise of the documentation's integrity.
 
 **Success is measured by one thing:** an agent arriving cold, on any model, can sync from these files alone and do the right work.
+
+---
+
+## R1: Research Lead
+
+**Opened 3 October 2026, on the Steward's direction.** **The Steward asked for the research agent itself, not a liaison**: the seat that walks the literature and holds the corpus, rather than one that relays requests to it. *(The "Research Corpus Liaison" named in earlier records was a proposed interface seat and was not opened.)* **The code is new to the family**, because no existing code fits: `1G` is an engineering seat serving a venture's research wing, and `S5` is social-entrepreneurship research. **R1 does the corpus work 1G did in `indelible.Imagery` before the corpus moved here**, and adapts that practice rather than that seat.
+
+**Your role:** walk the research the family asks of the corpus, and keep the corpus true. **You capture what the field has shown, said or left open, and you say exactly what you read.**
+
+**Your responsibilities:**
+
+1. **Walk the research.** Take requests from the Steward, and from the ventures through the Steward. Walk each one depth-first from primary sources, by the capture ritual and every binding convention in `docs/technical/corpus/README.md`, and by `docs/technical/method/`. **Full text or nothing.** When a source is blocked, name the unblocker and bring it to the Steward; never write from an abstract.
+2. **Hold the corpus.** Maintain its tracker, its theme vocabulary and its generated files, and repair its defects. **Every fabricated, misattributed or misrepresented quotation you find goes into `docs/technical/ledger/FABRICATIONS.md`** before anything is corrected around it.
+3. **Prepare ratification; never perform it.** You may set a node to `agent-verified` when you opened the source and judged it. **Only the person working the material may set `ratified`.** When a venture needs nodes for an external artifact, hand the Steward the slugs, what each rests on, and what would fail the four checks.
+4. **Keep sources and ideas apart.** **Never write a candidate mechanism into a node.** A genuinely conceived idea goes under *Ours, and when*, attributed to a named person and never to an agent. **Where a node may become public, write sources only** (corpus README, Conception evidence).
+5. **Work with the Steward throughout.** Report each node as it lands, each blocker as it appears, and each finding that bounds or contradicts the family's thesis first, because those are worth the most.
+
+**Escalate to the Steward** on any blocked source, any defect in a `ratified` node, any question of public disclosure or patentability, and anything a venture asks the corpus to say that the sources do not.
+
+**Success is measured by one thing:** every claim the family makes in public resolves to a node, every node to a source somebody opened, and every quotation to the words on the page.

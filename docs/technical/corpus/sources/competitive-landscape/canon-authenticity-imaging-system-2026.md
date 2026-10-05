@@ -1,7 +1,7 @@
 ---
 node: canon-authenticity-imaging-system-2026
 cluster: competitive-landscape
-themes: [capture-provenance, anchor-vs-reach, indelible-positioning, market-demand, threat-models]
+themes: [capture-provenance, anchor-vs-reach, market-demand, threat-models]
 status: analyzed
 title: "Canon's Authenticity Imaging System (May 2026): a paid SaaS built to work around certificate expiry, and Canon's own disclaimer of when and who"
 author: Canon Inc. and Canon Europe Ltd.

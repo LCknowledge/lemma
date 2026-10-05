@@ -1,7 +1,7 @@
 ---
 node: oliver-sourbut-epistemic-stack
 cluster: ai-futures
-themes: [epistemic-infrastructure, indelible-positioning, anchor-vs-reach]
+themes: [epistemic-infrastructure, anchor-vs-reach]
 status: synthesized
 title: "A Full Epistemic Stack, Oliver Sourbut & Ben Goldhaber (FLF)"
 author: Oliver Sourbut & Ben Goldhaber (Future of Life Foundation)

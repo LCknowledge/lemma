@@ -1,7 +1,7 @@
 ---
 node: krawetz-c2pa-untrusted-certificates
 cluster: adversarial-analysis
-themes: [capture-provenance, threat-models, trust-in-function-not-org, indelible-positioning, anchor-vs-reach, public-goods-governance, unforgeability-vs-surveillance, regulatory]
+themes: [capture-provenance, threat-models, trust-in-function-not-org, anchor-vs-reach, public-goods-governance, unforgeability-vs-surveillance, regulatory]
 status: analyzed
 title: "C2PA and Untrusted Certificates (The Hacker Factor Blog)"
 author: "Dr. Neal Krawetz, Hacker Factor"

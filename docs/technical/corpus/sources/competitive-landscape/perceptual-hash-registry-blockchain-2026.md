@@ -1,7 +1,7 @@
 ---
 node: perceptual-hash-registry-blockchain-2026
 cluster: competitive-landscape
-themes: [capture-provenance, anchor-vs-reach, decentralized-substrate, indelible-positioning, verification-rnd, model-supply-chain, applied-stack]
+themes: [capture-provenance, anchor-vs-reach, decentralized-substrate, verification-rnd, model-supply-chain, applied-stack]
 status: analyzed
 title: "Provenance Verification of AI-Generated Images via a Perceptual Hash Registry Anchored on Blockchain"
 author: "Apoorv Mohit, Bhavya Aggarwal, Chinmay Gondhalekar"

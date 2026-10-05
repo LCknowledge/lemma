@@ -1,7 +1,7 @@
 ---
 node: detection-tier-vendors-2026
 cluster: competitive-landscape
-themes: [market-demand, indelible-positioning, anchor-vs-reach, threat-models]
+themes: [market-demand, anchor-vs-reach, threat-models]
 status: analyzed
 title: "The detection tier in 2026: Reality Defender, Sensity, Hive, and what the tier is actually for"
 author: "Reality Defender, Sensity AI, Hive AI; plus PR Newswire and Biometric Update coverage"

@@ -1,7 +1,7 @@
 ---
 node: flf-org
 cluster: ai-futures
-themes: [epistemic-infrastructure, indelible-positioning]
+themes: [epistemic-infrastructure]
 status: analyzed
 title: "Future of Life Foundation (FLF), the 'Epistemic Stack' project"
 author: Future of Life Foundation (affiliated with Future of Life Institute)

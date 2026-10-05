@@ -1,7 +1,7 @@
 ---
 node: fg-eai-terms-of-reference-2026
 cluster: embodied-agent-compromise
-themes: [embodied-agents, standards-bodies, regulatory, adversary-models, indelible-systems]
+themes: [embodied-agents, standards-bodies, regulatory, threat-models]
 status: analyzed
 title: "ITU-T Focus Group on Embodied AI, Terms of Reference (2026): the body that will define how embodied AI is evaluated for safety uses the words security, adversary, attack, integrity, provenance and authenticity exactly zero times in its founding document"
 author: "ITU-T Study Group 21, Focus Group on Embodied Artificial Intelligence for Multimedia Technologies"
@@ -61,7 +61,7 @@ cite_provenance: external
 
 **Read the mandate against what this corpus now holds about the same devices:**
 
-*   **A shipping fleet whose sensor inputs are unsigned and demonstrably spoofable** ([[bt6-kinetic-prompt-injection-2026]]).
+*   **A shipping fleet whose sensor data is unsigned and can be forged once the device is compromised, and which was driven to aggressive motion through its camera and microphone alone** ([[bt6-kinetic-prompt-injection-2026]]). *(Corrected 3 October 2026, FAB-013: previously "unsigned and demonstrably spoofable", which dropped the compromise condition.)*
 *   **A wormable root compromise over Bluetooth, published with working code, whose researchers have abandoned private disclosure to the vendor** ([[unipwn-unitree-disclosure-2025]]).
 *   **A systematic survey naming eight open defense gaps, none of which is authenticating perception** ([[quadruped-robot-security-survey-2026]]).
 

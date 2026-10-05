@@ -1,7 +1,7 @@
 ---
 node: light-client-privacy-and-pir-2024
 cluster: verification-stack
-themes: [privacy, design-inputs, anchor-vs-reach, indelible-imagery, verifier-privacy]
+themes: [privacy, anchor-vs-reach]
 status: analyzed
 title: "Kotzer and Rottenstreich, Privacy Comparison for Bitcoin Light Client Implementations (AFT 2024): blocker 24 is the light-client privacy problem, it is peer-reviewed, the tradeoff is inherent, and there is a deployed middle option that is not PIR"
 author: "Arad Kotzer and Ori Rottenstreich, Technion"

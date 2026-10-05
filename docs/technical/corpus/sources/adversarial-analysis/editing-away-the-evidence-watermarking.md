@@ -1,7 +1,7 @@
 ---
 node: editing-away-the-evidence-watermarking
 cluster: adversarial-analysis
-themes: [capture-provenance, threat-models, verification-rnd, model-supply-chain, indelible-positioning, anchor-vs-reach]
+themes: [capture-provenance, threat-models, verification-rnd, model-supply-chain, anchor-vs-reach]
 status: analyzed
 title: "Editing Away the Evidence: Diffusion-Based Image Manipulation and the Failure Modes of Robust Watermarking"
 author: "Qian Qi, Jiangyun Tang, Jim Lee, Emily Davis, Finn Carter (Xidian University)"

@@ -1,7 +1,7 @@
 ---
 node: eco-patent-commons-post-mortem-2018
 cluster: governance
-themes: [governance, patent-commons, lemma, organizational-form, licensing]
+themes: [public-goods-governance, patent-commons, organizational-form]
 status: analyzed
 title: "Contreras, Hall and Helmers, Green Technology Diffusion: A Post-Mortem Analysis of the Eco-Patent Commons (NBER 25271, 2018): a patent commons of 248 patents ran for eight years, did not increase diffusion at all, and the four named causes are four decisions Lemma is about to make"
 author: "Jorge L. Contreras (University of Utah), Bronwyn H. Hall, Christian Helmers"

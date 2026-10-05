@@ -1,7 +1,7 @@
 ---
 node: mysten-seal
 cluster: verification-stack
-themes: [decentralized-substrate, applied-stack, indelible-positioning]
+themes: [decentralized-substrate, applied-stack]
 status: analyzed
 title: "Seal (Mysten Labs), identity-based encryption + on-chain access control"
 author: Mysten Labs

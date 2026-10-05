@@ -1,7 +1,7 @@
 ---
 node: quadruped-robot-security-survey-2026
 cluster: embodied-agent-compromise
-themes: [embodied-agents, adversary-models, anchor-vs-reach, sensor-roots, indelible-systems]
+themes: [embodied-agents, threat-models, anchor-vs-reach, sensor-root-of-trust]
 status: analyzed
 title: "Sabouri, Cybersecurity of Teleoperated Quadruped Robots (arXiv 2602.23404, 2026): eight named open defense gaps and not one of them is authenticating the sensor reading, because the field answers spoofing with better detectors"
 author: "Mohammad Sabouri, DIBRIS, University of Genoa"
@@ -82,6 +82,6 @@ cite_provenance: external
 ## Connections
 
 - **[[unipwn-unitree-disclosure-2025]]**, the primary disclosure behind many of the CVEs this survey aggregates.
-- **[[bt6-kinetic-prompt-injection-2026]]**, whose "none of the data transmissions from its inputs are signed in any kind of way" is the same finding from the demonstration side.
+- **[[bt6-kinetic-prompt-injection-2026]]**, whose speakers found the robot's sensor data unsigned and forgeable **once an attacker has a shell on the device**. *(Corrected 3 October 2026, FAB-013: this line previously quoted the sentence without that condition and called it "the same finding from the demonstration side". It is adjacent, not the same: this survey concerns spoofing from outside; BT6 showed forgery inside a compromised device.)*
 - **[[oyama-cis-puf-optee-tampering-2024]]**, which built a sensor-to-host MAC for precisely this gap.
 - **[[fg-eai-terms-of-reference-2026]]**, the standards body that does not name security at all.

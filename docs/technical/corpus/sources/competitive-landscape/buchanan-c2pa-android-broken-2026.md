@@ -1,7 +1,7 @@
 ---
 node: buchanan-c2pa-android-broken-2026
 cluster: competitive-landscape
-themes: [capture-provenance, hardware-tee, threat-models, sensor-root-of-trust, indelible-positioning, anchor-vs-reach, trust-in-function-not-org]
+themes: [capture-provenance, hardware-tee, threat-models, sensor-root-of-trust, anchor-vs-reach, trust-in-function-not-org]
 status: analyzed
 title: "C2PA Cameras Do Not Survive Contact With Reality (David Buchanan, retr0id)"
 author: "David Buchanan (retr0id)"

@@ -1,7 +1,7 @@
 ---
 node: saroiu-wolman-trusted-sensors-2010
 cluster: sensor-roots
-themes: [formal-models, adversary-models, sensor-roots, anchor-vs-reach, insurance-economics, privacy]
+themes: [formal-models, threat-models, sensor-root-of-trust, anchor-vs-reach, insurance-economics, privacy]
 status: analyzed
 title: "Saroiu and Wolman, I Am a Sensor, and I Approve This Message (HotMobile 2010): escalation 20 written in 2010 by the authors about their own design, our insurance use case named sixteen years early, and public verifiability treated as a privacy bug"
 author: "Stefan Saroiu, Alec Wolman (Microsoft Research)"

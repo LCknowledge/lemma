@@ -1,7 +1,7 @@
 ---
 node: non-adobe-validator-tier-2026
 cluster: competitive-landscape
-themes: [capture-provenance, anchor-vs-reach, mission-kin, decentralized-substrate, indelible-positioning]
+themes: [capture-provenance, anchor-vs-reach, mission-kin, decentralized-substrate]
 status: analyzed
 title: "The non-Adobe validator tier: Verifieddit and ProofMode, and the architectural peer hiding inside the second one"
 author: Sanmarcsoft (Verifieddit); Proofmode Reality Systems, LLC, with Guardian Project, WITNESS and Okthanks (ProofMode)

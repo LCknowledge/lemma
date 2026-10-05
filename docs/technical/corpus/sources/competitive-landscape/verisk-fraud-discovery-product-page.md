@@ -1,7 +1,7 @@
 ---
 node: verisk-fraud-discovery-product-page
 cluster: competitive-landscape
-themes: [insurance-economics, market-demand, indelible-positioning, capture-provenance, anchor-vs-reach]
+themes: [insurance-economics, market-demand, capture-provenance, anchor-vs-reach]
 status: analyzed
 title: "Verisk Fraud Discovery: the live product page, and the supersession of Anti-Fraud One UK"
 author: "Verisk Analytics (Verisk Claims UK)"

@@ -1,7 +1,7 @@
 ---
 node: lee-interpares-authenticity-accuracy-reliability-2008
 cluster: blockchain-recordkeeping
-themes: [archival-science, anchor-vs-reach, claim-law, vocabulary]
+themes: [archival-science, anchor-vs-reach]
 status: analyzed
 title: "Lee, Reconciling Arts-related and Archival Literature (InterPARES 2, 2008): it reaches DURANTI 1995 VERBATIM through a free document when the original is embargoed, and it states an ORDERING nobody here had: reliability applies only if accuracy applies"
 author: "Brent Lee, InterPARES 2 Project, Domain 2"

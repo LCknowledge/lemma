@@ -1,7 +1,7 @@
 ---
 node: medex-structural-signature-patent
 cluster: competitive-landscape
-themes: [capture-provenance, threat-models, indelible-positioning, market-demand]
+themes: [capture-provenance, threat-models, market-demand]
 status: analyzed
 title: "Medex Forensics' structural-signature patent (US11809482B2), co-assigned to the FBI, and what it does not claim"
 author: Daniel John Fischer, Bertram C. Lyons, Walter Bruehs; assigned to Medex Forensics, Inc. and the Federal Bureau of Investigation

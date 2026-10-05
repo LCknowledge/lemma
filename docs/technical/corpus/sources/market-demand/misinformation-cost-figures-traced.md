@@ -1,7 +1,7 @@
 ---
 node: misinformation-cost-figures-traced
 cluster: market-demand
-themes: [market-demand, sourcing-discipline, regulatory, indelible-positioning]
+themes: [market-demand, regulatory]
 status: analyzed
 title: "Tracing the misinformation cost figures: JPEG Trust's $500Bn is uncited at source, and our own Constitution's $78 billion is a 2019 CHEQ study about textual fake news in which not one component measures anything visual"
 author: "Roberto Cavazos (University of Baltimore), commissioned by CHEQ; with JPEG (ISO/IEC 21617) as the second subject"

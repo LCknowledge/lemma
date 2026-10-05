@@ -1,7 +1,7 @@
 ---
 node: magnet-medex-forensics-tier
 cluster: competitive-landscape
-themes: [capture-provenance, threat-models, indelible-positioning, anchor-vs-reach]
+themes: [capture-provenance, threat-models, anchor-vs-reach]
 status: analyzed
 title: "Magnet Forensics and Medex, and the consolidation of the forensic-examiner tier"
 author: "Magnet Forensics; corroborated by Forensic Focus and Police1"

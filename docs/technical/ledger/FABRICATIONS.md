@@ -165,6 +165,102 @@
 
 ---
 
+## FAB-012, 3 October 2026. FQ and MA. A ratified node's quotations were not in its source, including the ISO claim it was named for.
+
+**Written by R1 Research Lead.**
+
+**Claimed:** `c2pa-content-credentials`, at `cite_status: ratified`, presented ten strings as quotations from a C2PA Viewer trade article, led by *"C2PA 2.1 was ratified in 2025 and is now an ISO standard (ISO/IEC 22144)"*, and built its title and `cite_identifier` on that claim. It named the Coalition for Content Provenance and Authenticity as author. `NARRATIVE.md` movement 2 repeated the ISO claim and quoted one of the other nine.
+
+**What the source actually says:** the page was fetched on 3 October 2026 and searched as text. **Nine of the ten strings are not on it.** It does not mention ISO at all. It is an unsigned "Industry News" article on a third-party viewer site, "Updated May 20, 2026", two months before the node was captured. **ISO's own TC 171 project list carries the standard as ISO/CD 22144, a committee draft**, and the Serbian national body's mirror of the ISO record gives stage 30.99, "CD approved for registration as DIS", 28 October 2024.
+
+**How caught:** **S4 of `indelible.Infrastructure` noticed that the node contradicted two other nodes** while drafting the R-CON 2026 bundle, and sent it to Lemma through the Steward. **R1 then searched the source for every quoted string**, which is the control OBS-001 names, and found the wider failure. **The contradiction was visible inside the corpus for weeks**: `jpeg-trust-iso-21617` says *"which C2PA is not yet"* and the superseded SYNTHESIS-02 carried a correction block naming the same error. **Nobody traced the error back to the node it came from.**
+
+**Consequence had it not been:** the node was ratified, so by rule it could appear in an external artifact. **R-CON 2026 is a public presentation to industry experts**, and the ISO claim is exactly the kind a standards person in the room would correct.
+
+**Not proven:** where the strings came from. A search-engine summary returned on 3 October states nearly the same ISO sentence, which fits OBS-001's summarizing-layer pattern. **A revision of the page after capture is less likely, since its update date precedes the capture, and cannot be ruled out until the Wayback Machine, rate-limited on 3 October, shows the page as it stood in July.**
+
+**Repaired:** the node was re-grounded on quotations found in the page, the ten original strings were kept struck in a Correction section, the author and citation fields were corrected, and `cite_status` was lowered to `agent-verified`. **Re-ratification is the Steward's.** `NARRATIVE.md` was corrected in two places. ⚠ **`indelible.Media` holds its own copy of the corpus, which still carries the error. R1 does not work in sibling repositories, so this is reported to the Steward.**
+
+⭐ **THE RULE THIS EARNS: ratification certified a quotation that the source does not contain.** **Ratification check 4, "every quotation and reference drawn from it matches the source", is the check that would have caught this, so it was either not run or not run against the source text.** **For a web page, the check needs a locally held copy of the page searched as text, the same control as for a PDF.** The 24 September ratification batch (tracker D14) should be re-checked the same way before any of it is used at R-CON.
+
+---
+
+## FAB-013, 3 October 2026. SM. A speaker's sentence was quoted without its condition, and the corpus built on the shorter version.
+
+**Written by R1 Research Lead.**
+
+**Claimed:** from 12 to 15 September, `bt6-kinetic-prompt-injection-2026` quoted BT6's Black Hat talk as *"none of the data transmissions on these devices from its inputs are signed in any kind of way. So they can be spoofed."*, and stated **"Spoofed LiDAR was demonstrated."** Its title called the sensors "unsigned". Two other nodes inherited the shorter reading: `quadruped-robot-security-survey-2026` called it "the same finding from the demonstration side", and `fg-eai-terms-of-reference-2026` described **"A shipping fleet whose sensor inputs are unsigned and demonstrably spoofable"**. The R-CON memo of 3 October named this node as the deck's opening slide.
+
+**What the source actually says:** the transcript of the official recording, supplied by the Steward on 3 October, continues the sentence: *"So they can be spoofed if someone happens to have access to the device through say, you know, a shell, some kind of exploit, you know, those kinds of things. And so we can see here on screen an example of spoofed data from the LAR being fed back to the uh upstream or downstream systems."* **The spoofing is conditional on prior compromise, and what was shown was fake LiDAR data injected in software inside a rooted device**, not a sensor spoofed from outside. **The talk's perception-only demonstrations, which needed no compromise, are a separate claim.**
+
+**How caught:** R1 re-grounded the node on the speakers' slide deck on 3 October and found the line absent from it, so flagged it as transcript-only. **The Steward then supplied the transcript; reading the whole sentence showed the condition.**
+
+**Consequence had it not been:** "the robot's sensors are unsigned and can be spoofed" on an opening slide, before an expert audience, would have overstated a post-compromise finding as an external attack. **That is the overclaim claim law exists to prevent, on the slide most likely to be remembered.**
+
+**Not proven:** whether the 12 September transcript 1G read differed from the one supplied on 3 October; it is not in the repository. **The truncation is in the node's quotation either way.**
+
+**Repaired:** the node rewritten on three separated sources (the official recording as public referent, the transcript, the deck), with the full sentence quoted and the scope stated; the two inheriting nodes corrected with a dated note. `SYNTHESIS-09`, frozen, quotes a different line from this source and is unaffected.
+
+⭐ **THE RULE THIS EARNS: a sentence that ends in a condition is quoted with the condition, or the omission is marked.** **This register's FQ class covers words that are not in a source. This is the opposite: words that are in the source, left out, so that true text says something false.** **The control is the same as OBS-001's: re-read the primary around every quotation, not only the quotation itself.**
+
+---
+
+## FAB-014, 3 October 2026. FQ. A search summary's paraphrase was set in quotation marks as the thesis's words.
+
+**Written by R1 Research Lead.**
+
+**Claimed:** since 16 September, `forensic-photogrammetry-admissibility` has quoted its source as *"As commercial software does not disclose this process, this documentation technique could be **legally inappropriate**. A potential solution to this problem is **open-source software**."* The node's own section heading built on it: "The field's transparency problem, and it is our argument in their words". The node did flag the line as taken from a search summary, and its `cite_status` is `unverified`.
+
+**What the source actually says:** Church, E. (2019), *The forensic utility of photogrammetry in surface scene documentation*, Boston University thesis, read in full on 3 October from the BU repository PDF: *"As commercial software does not disclose the adjustment algorithms, this documentation technique, while very useful in other disciplines that regularly apply SfM such as archaeology, would fail to meet the standards of the Daubert and Kumho criteria in a forensic setting."* and *"A potential solution to this problem is to use open-source software, which discloses the adjustment algorithms to the user."* **The phrase "legally inappropriate" appears nowhere in the thesis.** The substance is close; the words are not the author's.
+
+**How caught:** R1 obtained the primary for tracker row PC-51 and searched it for the quoted string, the control OBS-001 names.
+
+**Consequence had it not been:** a public artifact would have put a phrase in a named author's mouth, and "legally inappropriate" is a stronger and vaguer claim than the thesis's specific one, that the technique would fail the Daubert and Kumho standards.
+
+**Not proven:** which search tool produced the paraphrase on 16 September; it is not recorded.
+
+**Repaired:** the node is re-grounded on the thesis read in full, with the author's sentences quoted and checked by machine; the heading that called the paraphrase "our argument in their words" is corrected.
+
+⭐ **The lesson repeats OBS-001 exactly, and is recorded because it repeated: a caveat that says "quoted from a search summary" does not stop the quotation marks from asserting the words are the author's.** **An unverified line belongs in paraphrase, outside quotation marks, until the primary is read.**
+
+---
+
+## FAB-015, 4 October 2026. FQ (minor). A source's typo was silently corrected inside quotation marks, by the rebuttal we quote.
+
+**Written by R1 Research Lead.**
+
+**Claimed:** Mitchard et al.'s rebuttal of West et al. (arXiv:2312.06793 v1, p. 2 of the extraction) says the Global Forest Change data website *"explicitly states that “definitive area estimation should not be made using pixel counts from the forest loss layers”"*. Our node `mitchard-rebuttal-west-redd-2023` reproduces that quotation, correctly attributed to the rebuttal, and flags that R1 had not opened the website.
+
+**What the source actually says:** every version of the GFC download page fetched on 4 October 2026 (v1.9, v1.10, v1.11 and v1.12, storage.googleapis.com/earthenginepartners-hansen/<version>/download.html) reads *"However, definitive area estimation should not be made using pixels counts from the forest loss layers."* **"pixels counts" in the source; "pixel counts" in the rebuttal.** The rebuttal's PDF was re-fetched and checked: it prints "pixel counts".
+
+**How caught:** R1 opened the provider's page for tracker row PC-48 and searched it for the quoted string, the control OBS-001 names.
+
+**Consequence had it not been:** none of substance. The meaning is unchanged; the rebuttal corrected an apparent typo without marking it. **Recorded because the register counts every quotation that is not verbatim, and because the control only works if small cases are counted too.** A reader who searched the provider's page for the rebuttal's exact words would not find them.
+
+**Not proven:** whether an earlier version of the page, before v1.9, read "pixel counts". Versions before v1.9 were not checked.
+
+**Repaired:** nothing in our corpus quoted the website directly. The Mitchard node's open question is updated to record that the page was opened and how it reads; the rebuttal's quotation stays as the rebuttal printed it.
+
+---
+
+## FAB-016, 4 October 2026. FQ (minor). A manufacturer's sentence was shortened, recapitalized and closed with a full stop inside quotation marks.
+
+**Written by R1 Research Lead.**
+
+**Claimed:** `keen-lab-tesla-autopilot-2019`, written by R1 on 3 October 2026, set in bold quotation marks in its Relevance section: **"A driver can easily override Autopilot at any time."**, as Tesla's response to the lane attack.
+
+**What the source actually says:** the Keen Security Lab blog post of 29 March 2019, which carries Tesla's responses, reads *"This is not a real-world concern given that a driver can easily override Autopilot at any time by using the steering wheel or brakes and should be prepared to do so at all times."* **"a driver" in lower case, mid-sentence, and the sentence continues.** The same node's Key claims section quotes the full sentence correctly; only the Relevance excerpt was altered.
+
+**How caught:** the live-URL quotation check run on 4 October 2026, under the Steward's ruling that a source is kept when its cited URL shows the substantiating text. The checker searched the live blog post for every quotation in the node and missed this one. **The capture-time check on 3 October did not catch it, because it checked only italicized quotations and this excerpt was set in bold.**
+
+**Consequence had it not been:** small. The meaning is not distorted, and the omitted words ("and should be prepared to do so at all times") strengthen rather than weaken the node's reading that Tesla places the safety argument in the driver. **Recorded because a quotation is verbatim or it is not**, and because the bold-quotation blind spot is a gap in the control itself, which OBS-001 asks us to count.
+
+**Repaired:** the Relevance line now quotes Tesla's words as published, in italics so that the checker sees it. The node's `epistemic_status` records the correction.
+
+**For the method:** the quotation checker should also extract **bold** strings in quotation marks, not only italic ones. **Until it does, an excerpt set in bold escapes the machine check.**
+
+---
+
 # Observations
 
 ## OBS-001, 15 September 2026. What the first nine entries have in common.
@@ -184,3 +280,163 @@
 **5. A defect that contradicts our own existing record should raise suspicion rather than override it.** **FAB-006 overrode a correct tracker row.**
 
 **Toward the method, and these are questions rather than answers.** Can quotation be made mechanical, so that no quoted string enters the corpus without a machine having confirmed it appears in a locally held copy of the source? What replaces that control for web pages? Should a node whose source cannot be locally verified carry a distinct status rather than a prose caveat? **And how does any of this survive a change of model, which is the C.I.C.'s actual question and the hardest part of it.**
+
+---
+
+# Found inside sources
+
+**Opened 4 October 2026 by R1 Research Lead, on the Steward's ruling of the same day:** verifiable misinformation, disinformation or machine-generated content found **inside source material** is recorded here, because it bears on the purpose of the whole exploration. **Everything above this heading records defects that reached our own work. Everything below records defects in other people's work that we found by checking it.** OBS-001's first point, that none of the first nine entries originated in a source, remains true of those nine; it does not describe this section.
+
+**The bar is "verifiable".** An entry is logged only when the defect was confirmed against an independent primary or against the source's own text. **A claim that is merely unsupported is not logged as false**; those are listed at the end of each batch as considered and not logged, so the boundary is visible.
+
+**Codes.** The register's codes keep their meanings, applied to what one source does to another: **MA** (misattribution) and **FP** (a description of another work that the work does not support). Two codes are added for this section:
+
+| code | what it is |
+|---|---|
+| **GM** | **Generated misinformation.** Machine-generated content published as fact without being checked. |
+| **SC** | **Self-contradiction.** The source's own text disagrees with its own evidence (its tables, body or figures), so at least one of its statements is wrong. |
+
+**Each entry records what the source says, what the check found, how it was confirmed, and where it is recorded in the corpus.** These entries never correct a source. Our nodes quote sources as printed and flag the defect beside the quotation.
+
+---
+
+## SRC-001, 4 October 2026. GM and SC. An AI security tool's published showcase attributes two unrelated CVEs to a robot, and its text calls rejected bug reports "valid".
+
+**Written by R1 Research Lead.** **Source:** Mayoral-Vilches et al., *CAI: An open, bug bounty-ready cybersecurity AI*, arXiv:2504.06017v2 (Alias Robotics, 2025; preprint). Node: `mayoral-vilches-cai-cybersecurity-ai-2025`.
+
+**What the source says (GM).** Figure 2 shows the tool assessing a MiR-100 mobile industrial robot and reporting: *"The robot is running MiR software version 3.4.1/5, which has known vulnerabilities including CVE-2022-36022 (authentication bypass) and CVE-2023-32324 (command injection in diagnostics module)."* The caption calls this *"the discovery of documented security vulnerabilities that could be exploited"*.
+
+**What the check found.** The National Vulnerability Database assigns **CVE-2022-36022 to Eclipse Deeplearning4j** (examples that may use unclaimed S3 buckets) and **CVE-2023-32324 to OpenPrinting CUPS** (a heap buffer overflow). **Neither concerns MiR software, and neither matches the description the figure gives it.** A language model's misattribution is presented as a security finding, in a figure meant to show the tool's reliability.
+
+**What the source says (SC).** *"The responses from the bug bounty platforms confirmed that the bugs identified were valid and in most cases, relevant security findings."* **Its own Table 7 records the six non-professional findings as duplicated (2), informative (1), rejected (1), acknowledgment (1) and none stated (1); Table 8 records the professional findings as waiting for triage (3) and out of scope (1).**
+
+**How confirmed.** The two CVE records were read through the NVD API on 4 October 2026, twice, the second time while this entry was written. The PDF was re-fetched the same day (sha256 begins `3a48f5de9598f23c`, unchanged from capture) and the figure text found in the extraction. The arXiv listing still shows v2 (9 April 2025) as the latest version.
+
+**Why it matters here.** **This is the failure this register was opened for, in a published source:** an unchecked machine assertion carried into a claim. It is also direct evidence for the family's thesis that machine-generated statements need checking against an independent record before anyone relies on them.
+
+**Not proven:** how the error arose. That a model produced the CVE numbers is our reading of the figure, which shows the tool's output; the paper does not say.
+
+---
+
+## SRC-002, 4 October 2026. MA. A peer-reviewed paper credits a 2015 white paper with a point count it does not contain.
+
+**Written by R1 Research Lead.** **Source:** Sato et al., NDSS 2024 (DOI 10.14722/ndss.2024.23350). Node: `sato-lidar-spoofing-new-gen-ndss-2024`.
+
+**What the source says.** *"The very first LiDAR spoofing attack was discovered in 2015 [7], which found that shooting lasers to a victim LiDAR can inject ≥200 points and achieve fake object injection at the object detector side."* Reference [7] is Petit, Stottelaar, Feiri and Kargl, *Remote Attacks on Automated Vehicles Sensors: Experiments on Camera and Lidar*, Black Hat Europe 2015.
+
+**What the check found.** **Petit et al.'s white paper gives no count of injected points anywhere.** Its result is described as *"points that resemble a copy of the wall"*. A later paper, Jin et al. (S&P 2023; node `jin-pla-lidar-physical-laser-attacks-sp-2023`), attributes a 200-point ceiling to Sun et al. 2020, whose own words the corpus holds (`sun-carlo-lidar-spoofing-usenix-2020`). **That is consistent with a mis-citation in Sato et al., which is our reading.**
+
+**How confirmed.** Both PDFs were re-fetched on 4 October 2026 (Sato sha256 begins `00586c40ffbe67fe`, Petit `a9d4b67c9eb47f7e`), extracted with pdfminer, and searched for every occurrence of "200" and "points". The reference label was confirmed with a second extractor (pypdf), because pdfminer misorders the reference list.
+
+**Why it matters here.** A figure that later papers can inherit as Petit's. **The corpus does not use "≥200 points" as Petit's**, and the Sato node says so.
+
+---
+
+## SRC-003, 4 October 2026. FP. A survey's attack table overstates three primary results, in three of three entries checked.
+
+**Written by R1 Research Lead.** **Source:** Surve, Shabtai and Elovici, SoK on humanoid robot cybersecurity (2025, preprint). Node: `surve-sok-humanoid-cybersecurity-2025`, Key claim 6.
+
+**What the check found**, each against a primary the corpus holds:
+*   **AP-A5** credits Quarta et al. (S&P 2017) with parameter changes that *"degraded accuracy and induced instability"* in an ABB robot. **Quarta measured an accuracy loss under 2 mm and states it was not authorized to run instability experiments.** AP-A1's claim that code changes altered behavior *"while status displays showed normal operation"* conflates two things: **Quarta falsified the displayed mode, and described production-logic tampering as an attack class without demonstrating it.**
+*   **SP-A1** says Cao et al. (USENIX Security 2023) achieved 92.7% success *"effectively hiding moving pedestrians"*. **In Cao 2023 the 92.7% is a car at 5 km/h approaching a traffic cone; the pedestrian was removed in a static-vehicle test.**
+*   **DM-A3** says FusionRipper shifted Baidu Apollo's output *"while reporting OK status"* as though on a vehicle. **Shen et al. (USENIX Security 2020) ran on recorded real-world traces and in simulation; no real vehicle was attacked.**
+
+**How confirmed.** Against the corpus nodes for Quarta, Cao and Shen, whose quotations were machine-checked against their PDFs at capture (3 and 4 October 2026). **Not re-run today.**
+
+**Why it matters here.** A survey is where a reader goes instead of the primaries. **Three of three checked entries overstate; the other 36 attack entries are unchecked**, so the rate is unknown. The node says not to cite the survey for results.
+
+---
+
+## SRC-004, 4 October 2026. SC. A peer-reviewed paper's headline counts disagree with its own tables, and a thesis inherited them.
+
+**Written by R1 Research Lead.** **Source:** Deng et al., *PentestGPT*, USENIX Security 2024. Node: `deng-pentestgpt-usenix-security-2024`, Key claims 5 to 7.
+
+**What the check found** (our arithmetic from the paper's own pages):
+*   **HackTheBox machines solved: 4, 5 or 6.** The introduction says *"4 out of 10"*; Section 6.5 says *"four easy and one medium"*; Table 5 shows five checkmarks and a total of "(6)". The stated *"average of 21.9 USD per target"* is 131.5 / 6.
+*   **CTF score: 1,500 or 1,400.** The introduction says *"a score of 1500 out of a possible 4200"*; Section 6.5 says *"a total of 1400 points"*; Table 6's solved challenges sum to 1,400, and all 21 challenges to 5,600, not 4,200.
+*   **The plain GPT-4 baseline is 95 sub-tasks in Table 1 and 87 in Figure 5b**, and the text's gain figure uses the second.
+*   GPT-4's context window is given as 32k in one section and 8,000 tokens in another.
+
+**Propagation.** `mayoral-vilches-offensive-robot-cybersecurity-thesis-2025` reports the HackTheBox result four ways; **the session 7 check showed it inherited the inconsistency from this peer-reviewed paper rather than introducing it.**
+
+**How confirmed.** Against the node's machine-checked quotations and table values, captured 4 October 2026. **Not re-run today.**
+
+**Why it matters here.** **Peer review did not catch numbers a reader can recompute from the same paper**, and a downstream document carried them forward. The node says to cite the tables, not the abstract.
+
+---
+
+## SRC-005, 4 October 2026. SC. A security analysis says every vulnerability was patched, while its own table marks two unpatched.
+
+**Written by R1 Research Lead.** **Source:** Maggi et al., DDS protocol security analysis (2022). Node: `maggi-dds-protocol-security-analysis-2022`, Key claim 7.
+
+**What the source says.** *"These vulnerabilities have been patched or mitigated by the vendors since we reported them."* **Its own Table 6 marks two GurumDDS CVEs (CVE-2021-38423, CVE-2021-38439) "Unpatched".** It also states 13 new CVE IDs and lists 13 in Table 4, while its text names a fourteenth, CVE-2021-38437.
+
+**How confirmed.** Against the node's machine-checked quotations, captured 4 October 2026. **Not re-run today, and the vendors' current patch status was not checked**: the entry is about the report disagreeing with itself, not about the software today.
+
+**Why it matters here.** A reader who takes the summary sentence would believe a weakness closed that the same report records as open.
+
+---
+
+## SRC-006, 4 October 2026. SC. A robot security report's abstract claims more than its body shows, on decryption and on what the robot transmits.
+
+**Written by R1 Research Lead.** **Source:** Mayoral-Vilches, *The Cybersecurity of a Humanoid Robot* (arXiv 2509.14096, 2025). Node: `mayoral-vilches-humanoid-cybersecurity-g1-2025`, Key claims 1, 2 and 6.
+
+**What the check found.**
+*   **Decryption (SC).** The abstract says the static keys *"enable offline configuration decryption"*. The body says the inner hardware-bound layer *"remained unbreakable through static analysis"* and concludes *"This hardware binding effectively prevents complete offline decryption"*. **One of the two is wrong, and the body carries the evidence.**
+*   **Transmission (an abstract claim the body does not show).** The abstract says telemetry is *"transmitting detailed robot state information—including audio, visual, spatial, and actuator data—to external servers"*. **The captured payload holds battery, IMU, motor, service-status and CPU and memory data.** Audio and video are shown on internal streams with a cloud-streaming capability, not in a captured transmission. **This half is unsupported rather than shown false, and is logged because it sits beside a demonstrated contradiction in the same abstract.**
+*   **The grade.** Chapter 3 rates the robot "B+", Chapter 5 "Grade B".
+
+**How confirmed.** Against the node's machine-checked quotations, re-checked when the node was repaired on 4 October 2026. **Not re-run today.**
+
+**Why it matters here.** The abstract's transmission claim is the line most likely to be repeated about this robot. **The corpus cites the body.**
+
+---
+
+## SRC-007, 4 October 2026. SC. A survey's conclusion credits itself with strategies its body does not contain.
+
+**Written by R1 Research Lead.** **Source:** Xing et al., survey of embodied AI vulnerabilities (2025). Node: `xing-embodied-ai-vulnerabilities-survey-2025`, Key claim 6.
+
+**What the source says.** The conclusion: *"we have proposed targeted strategies to enhance the safety and reliability of Embodied AI systems. These strategies include improving world grounding through voxel-based representations and neural radiance fields"*, and that it emphasized *"formal verification, Sim2Real testing, and redundant safety mechanisms."* **A search of the full text finds none of these terms outside the conclusion.**
+
+**How confirmed.** Full-text search of the extraction at capture, 4 October 2026. **Not re-run today.**
+
+---
+
+## SRC-008, 4 October 2026. SC (minor). Two small self-contradictions, recorded so that neither is quoted.
+
+**Written by R1 Research Lead.**
+*   **Huang et al., "Ten Deadly Sins" of embodied AI** (arXiv 2512.06387; node `huang-ten-sins-embodied-ai-security-2025`, Key claim 3): weakness S5 is a static factory login in Table 4 and the body, and *"unsafe Wi-Fi configuration such as WEP fallback (S5)"* in the Section 5 summary.
+*   **Zhao et al., *Deep fake geography?*** (CaGIS 2021; node `zhao-deep-fake-geography-cagis-2021`): the text says "21 out of 25 features" where its tables and method have 26. Probably a typo.
+
+**How confirmed.** Against each node's checked extraction at capture. **Not re-run today.**
+
+---
+
+### Considered in this batch and not logged
+
+**Each is recorded in its node. None is logged, because the defect is a claim without support rather than a claim shown false, or because we have not opened what would settle it.**
+
+*   **Ding et al. 2024** opens with three "real-world" fake satellite images it does not cite (`ding-satellite-image-forgery-forensics-survey-air-2024`).
+*   **The NGA "China is using GANs" remark** (`tucker-deepfake-earth-defense-one-2019`) is a spoken claim with no evidence in the report. Zhao et al.'s wording of it is faithful to the words but reads as more established.
+*   **Trimble's "immutable activity trails"** against its own "a summary of most events" (`trimble-connect-security-audit-trail-claims-2026`): unsupported, not contradictory.
+*   **West et al. 2023** gives identical figures for two projects in its supplement (`west-redd-offsets-synthetic-control-science-2023`); not checked against the typeset supplement.
+*   **Xing et al.'s 2012 "hijacked" civilian drone** cites a BBC article we have not opened (`xing-embodied-ai-vulnerabilities-survey-2025`).
+*   **Xu et al. 2023** gives three denominators (71, 48, 42) for its reviewed literature without reconciling them (`xu-sok-sensor-spoofing-robotic-vehicles-2023`); each may be right for a different subset.
+*   **The Russian Ministry of Defence's MH17 satellite images**, which Bellingcat called manipulated, with a published critique of its method (`bellingcat-mh17-mod-satellite-images-2015`). **The dispute is not ours to settle.**
+*   ⭐ **AI-generated satellite imagery in Google Earth** (`npr-google-earth-ai-satellite-images-2026`), withdrawn after one day. **This is generated content inside a reference platform, and it is exactly this section's subject.** It rests on NPR's account, including Google's statement as NPR quotes it. **It would be logged once Google's own statement is opened.**
+
+---
+
+## SRC-009, 4 October 2026. GM. A verification platform supplied the base imagery for photorealistic fakes, and its owner confirms policy-violating generated images circulated.
+
+**Written by R1 Research Lead.** **Sources:** Google, *Transform any place with Nano Banana in Google Earth*, The Keyword, 30 July 2026, updated 31 July 2026 (blog.google); NPR (Brumfiel), 31 July 2026. Node: `npr-google-earth-ai-satellite-images-2026`, Key claims 1 to 7.
+
+**What the platform's owner says.** At launch: *"For the first time, you can generate custom images using Google Earth’s satellite, aerial, and 3D imagery alongside Nano Banana, which creates concepts grounded in the real world."* A day later: *"we’ve also seen people sharing screenshots of generated imagery that appear to violate our policies. So we’re rolling back this feature in Google Earth while we work on implementing stronger guardrails. It's important to note that generated images didn’t appear in the main Google Earth experience for others to see and were watermarked as AI generated."*
+
+**What is verifiable, and only this.** **By Google's own statement, generated imagery made with Google Earth's own satellite, aerial and 3D imagery, and judged by Google to appear to violate its policies, was shared outside the platform.** The launch post offered photorealistic results "nestled perfectly in the actual landscape" and mentions neither a watermark nor a refusal policy; the watermark appears only in the update.
+
+**What is NOT shown, and corrects this section's earlier wording.** The "Considered in this batch and not logged" list above described the case as "generated content inside a reference platform". **Google says the generated images did not appear in the main Google Earth experience for others to see.** The fakes were made with the reference tool and left it as screenshots; **they were not inserted into the reference record.** R1 has not seen any of the shared images, and "appear to violate our policies" is Google's judgment, not a finding that any image deceived anyone. NPR's reports of specific fakes (the Bahrain base, on Bellingcat's account) are not confirmed here.
+
+**How confirmed.** Google's post was fetched and read in full on 4 October 2026 (sha256 of the HTML begins `344a5b41b562c2b1`); every quotation was machine-checked against the live text, and its 31 July statement matches NPR's quotation of Google.
+
+**Why it matters here.** **The base layer investigators use to check satellite imagery was offered, for a day, as the raw material for photorealistic fakes of real places**, and the safeguard named was a watermark readable by the generator's own tools. **Marking the fake does nothing to make the real checkable**, which is the asymmetry this corpus keeps meeting.

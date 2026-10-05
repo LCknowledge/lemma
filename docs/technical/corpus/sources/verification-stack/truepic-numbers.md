@@ -1,7 +1,7 @@
 ---
 node: truepic-numbers
 cluster: verification-stack
-themes: [capture-provenance, mission-kin, indelible-positioning]
+themes: [capture-provenance, mission-kin]
 status: analyzed
 title: "Truepic & Numbers Protocol, controlled-capture provenance (centralized vs decentralized)"
 author: Truepic / Numbers Protocol

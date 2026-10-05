@@ -1,7 +1,7 @@
 ---
 node: standards-ipr-policy-versus-patent-commons
 cluster: governance
-themes: [governance, patent-commons, standards-bodies, lemma, veracity, organizational-form]
+themes: [public-goods-governance, patent-commons, standards-bodies, certification-mark, organizational-form]
 status: analyzed
 title: "The ITU-T, ISO and IEC Common Patent Policy: a patent holder must choose free-of-charge, RAND, or exclusion from the standard. For Lemma that may be a genuine either/or between BEING the standard and collecting the 5 percent royalty that funds the commons"
 author: "ITU-T, ISO and IEC (Common Patent Policy)"

@@ -1,7 +1,7 @@
 ---
 node: msr-media-integrity-authentication-2026
 cluster: adversarial-analysis
-themes: [capture-provenance, hardware-tee, threat-models, anchor-vs-reach, trust-in-function-not-org, indelible-positioning, regulatory]
+themes: [capture-provenance, hardware-tee, threat-models, anchor-vs-reach, trust-in-function-not-org, regulatory]
 status: analyzed
 title: "Media Integrity and Authentication: Status, Directions, and Futures (Microsoft Research Technical Report)"
 author: "Jessica Young, Sam Vaughan, Andrew Jenks, Henrique Malvar, Christian Paquin, Paul England, Thomas Roca, Juan LaVista Ferres, Forough Poursabzi, Neil Coles, Ken Archer, Eric Horvitz (Microsoft Research)"

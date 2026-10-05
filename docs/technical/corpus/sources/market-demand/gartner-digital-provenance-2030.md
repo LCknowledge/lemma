@@ -1,7 +1,7 @@
 ---
 node: gartner-digital-provenance-2030
 cluster: market-demand
-themes: [market-demand, indelible-positioning, capture-provenance, anchor-vs-reach, model-supply-chain, regulatory]
+themes: [market-demand, capture-provenance, anchor-vs-reach, model-supply-chain, regulatory]
 status: analyzed
 title: "Gartner, Digital Provenance as a Top 10 Strategic Technology Trend (2026, through 2030)"
 author: Gartner

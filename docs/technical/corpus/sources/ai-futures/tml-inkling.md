@@ -1,7 +1,7 @@
 ---
 node: tml-inkling
 cluster: ai-futures
-themes: [model-supply-chain, capture-provenance, indelible-positioning]
+themes: [model-supply-chain, capture-provenance]
 status: analyzed
 title: "Inkling, Thinking Machines Lab's open-weights multimodal model"
 author: Thinking Machines Lab

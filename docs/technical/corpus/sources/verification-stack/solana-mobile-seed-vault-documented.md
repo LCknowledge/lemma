@@ -1,7 +1,7 @@
 ---
 node: solana-mobile-seed-vault-documented
 cluster: verification-stack
-themes: [hardware-tee, capture-provenance, threat-models, indelible-positioning, applied-stack, trust-in-function-not-org, anchor-vs-reach]
+themes: [hardware-tee, capture-provenance, threat-models, applied-stack, trust-in-function-not-org, anchor-vs-reach]
 status: analyzed
 title: "Solana Mobile Seed Vault, and the absence of TEEPIN from Solana Mobile's own developer documentation"
 author: "Solana Mobile"

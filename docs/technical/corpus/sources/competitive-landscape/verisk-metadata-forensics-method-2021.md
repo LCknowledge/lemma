@@ -1,7 +1,7 @@
 ---
 node: verisk-metadata-forensics-method-2021
 cluster: competitive-landscape
-themes: [insurance-economics, threat-models, indelible-positioning, anchor-vs-reach]
+themes: [insurance-economics, threat-models, anchor-vs-reach]
 status: analyzed
 title: "Verisk's image forensics blog series: the metadata method and its 2021 origins"
 author: "Jim Hulett, ARM, FCLS (Verisk)"

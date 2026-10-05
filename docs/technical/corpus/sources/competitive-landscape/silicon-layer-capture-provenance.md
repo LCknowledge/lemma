@@ -1,7 +1,7 @@
 ---
 node: silicon-layer-capture-provenance
 cluster: competitive-landscape
-themes: [capture-provenance, hardware-tee, sensor-root-of-trust, applied-stack, indelible-positioning, mission-kin]
+themes: [capture-provenance, hardware-tee, sensor-root-of-trust, applied-stack, mission-kin]
 status: analyzed
 title: "Capture provenance moves into the silicon: Qualcomm and Truepic, Samsung, Google"
 author: "Truepic, Qualcomm, Samsung; secondary corroboration from C2PA trackers and TechCrunch"

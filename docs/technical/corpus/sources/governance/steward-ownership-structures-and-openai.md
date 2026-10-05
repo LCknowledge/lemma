@@ -1,7 +1,7 @@
 ---
 node: steward-ownership-structures-and-openai
 cluster: governance
-themes: [governance, organizational-form, lemma, veracity, mission-lock, capped-return]
+themes: [public-goods-governance, organizational-form, certification-mark]
 status: analyzed
 title: "Steward ownership: the mission lock, capped returns and golden share are a developed toolkit we are reinventing, and the OpenAI analysis says the part we are relying on is the part that fails. Separating voting from profit rights is NOT sufficient"
 author: "Transformative Private Law (OpenAI analysis); steward-ownership practitioner and advisory literature (Purpose Foundation, Triodos, Impact Terms and others)"

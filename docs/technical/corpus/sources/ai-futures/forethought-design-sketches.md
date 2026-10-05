@@ -1,7 +1,7 @@
 ---
 node: forethought-design-sketches
 cluster: ai-futures
-themes: [epistemic-infrastructure, indelible-positioning, capture-provenance, anchor-vs-reach, trust-in-function-not-org]
+themes: [epistemic-infrastructure, capture-provenance, anchor-vs-reach, trust-in-function-not-org]
 status: analyzed
 title: "Design Sketches for a More Sensible World, Forethought"
 author: Forethought (Foundation)

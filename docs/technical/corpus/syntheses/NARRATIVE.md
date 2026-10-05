@@ -43,7 +43,7 @@ Each movement ends with the decisions it forces on anyone building, at three lev
 
 A builder's index, and the fastest way back into this document once you have read it.
 
-Eight things the current stack does not provide. For each: what is missing, who pays for its absence, and where the material sits.
+Fourteen things the current stack does not provide. For each: what is missing, who pays for its absence, and where the material sits. G1 to G8 come from this document. G9 to G14 are gaps between the physical world and its digital record, found by following one kind of record, a 3D or 4D model of a place, from capture to use in [part 2](NARRATIVE_PART_2.md).
 
 | | The gap | Who pays while it is open | Where |
 |---|---|---|---|
@@ -55,8 +55,16 @@ Eight things the current stack does not provide. For each: what is missing, who 
 | G6 | Durable readability, not only durable checkability. An anchor keeps a record checkable and does nothing to keep it renderable | Whoever needs the record in twenty years. Archival science is explicit that what can be maintained is the ability to reproduce a record, not the record | 1.8, 2.3 |
 | G7 | Reliability. No deployed technology supplies it. Reliability comes from a controlled procedure of creation; part of that control could be built into capture itself, and the rest belongs to the workflow the record serves. Nobody has designed the interface between the two | Every user who needs the record to stand for the fact it is about, which is every user who matters | 1.1, 1.9, 3.8, and the instrument |
 | G8 | A form that can hold a commons without failing. The nearest precedent failed, for four reasons that are all live decisions here | Everyone downstream of the holder, permanently, because a commons that collapses does not fail gracefully | Movement 4 |
+| G9 | True record, false reading. A signature can prove what a sensor recorded. Nothing yet proves that what reached the sensor was real: laser pulses can add or remove points in a scan, forged satellite signals can move a position, and a sample can be falsified before it is measured | Anyone relying on a measurement, because the falsified record passes every check of origin and integrity. The sensor research's own survey finds no defense aimed at prevention | Part 2, movement 1 |
+| G10 | Seen or filled in. A processed 3D model does not say which parts were measured, which were estimated, and when each part was captured. Reconstruction fills holes silently, and newer methods fill more | Courts, insurers and investigators shown the model rather than the capture. A model merged from two days' captures has already been used in a prosecution | Part 2, 2.4 and 2.5 |
+| G11 | Who decided. A damage label, a burn-severity class or a qualified person's opinion is a decision, and who judged, by what rule, from which image is not kept with it | Everyone who acts on the label: aid, insurance, permitting. The programs name the judgment as subjective; the products do not carry it | Part 2, 2.7 and 3.7 |
+| G12 | Which copy is the record. Copies are held at every level, records are revised in place, and nobody can say which copy is the original or which version a decision relied on | Anyone who relied on an earlier version and has to show it later. One national record tells users to always download the most recent | Part 2, 3.3 and 3.4 |
+| G13 | Kept by the people it is about. The record is held by the party it describes or the platform that hosts it, and in the cases read, what held up was a record someone else made | The public and the injured party, whenever the holder's record is wrong. A court has drawn the line: a record a company kept is not thereby one it made | Part 2, 3.1, 3.5 and 3.6 |
+| G14 | The machine's word for itself. A drone or robot's report of its own state, position and path is one more message on a network that trusts any sender | Anyone relying on what the capture platform says it did. One industrial robot showed its operator a safe state while it was live | Part 2, movement 4 |
 
 G1 is what the anchor closes by construction. G2 and G6 are storage and format commitments somebody has to fund and keep. G3, G4 and G5 are open research or open design in the field at large. G7 is split: a domain's existing workflow supplies most of it, and control of the capture procedure itself is what the sensor research in 1.5 aims at, as a direction rather than an achievement. G8 is a governance question with a documented failure behind it.
+
+G9 to G14 are about the distance between a place and its record. G9 and G14 sit at capture, before anything can be signed. G10 and G11 sit at processing, where estimation and judgment enter. G12 and G13 are custody questions, and part 2 finds them answered in practice by whoever holds the record. Each rests on part 2 and its nodes, which are agent-verified, not ratified.
 
 ---
 
@@ -324,7 +332,7 @@ Movement 1 ended on a question. Reliability is a procedure a person or instituti
 
 The pattern is not a criticism of any particular design. It is what building on shared infrastructure does, and the only real distinction between systems is whether they state it.
 
-The dominant standard roots trust in the signing institution. C2PA, ratified as ISO/IEC 22144, binds a signed manifest to a file recording the producing device, every edit and a chain of signatures [[c2pa-content-credentials]]. The resulting attestation is "Adobe signed this" or "OpenAI signed this." It is a strong claim and it is a claim about an institution. The same source records the standard's own admission about durability: manifests "can be stripped or lost when files are re-saved or passed through untrusted channels."
+The dominant standard roots trust in the signing institution. C2PA, which ISO lists as a committee draft (ISO/CD 22144) rather than a published standard, binds a signed manifest to a file recording "who created the file, which tool produced it, when it was created, and what edits were applied" [[c2pa-content-credentials]]. The resulting attestation is "Adobe signed this" or "OpenAI signed this." It is a strong claim and it is a claim about an institution. The same source records the durability problem in plain terms: "Take a screenshot of an AI-generated image, save it as a new PNG, and the manifest is gone."
 
 An independent formal analysis locates where that construction fails [[c2pa-technical-study-full-2026]]:
 
@@ -558,7 +566,7 @@ The strongest demand signal in the corpus does not come from a carrier or from a
 
 That is a platform vendor describing capture provenance as an intake requirement, in January 2026.
 
-It is also the gap. The standard they name is the one movement 2 showed is stripped when files pass through untrusted channels [[c2pa-content-credentials]], whose answer to stripping takes the proof off the file and puts it in a database [[durable-content-credentials]].
+It is also the gap. The standard they name is the one movement 2 showed is stripped by a screenshot or a platform's re-encode [[c2pa-content-credentials]], whose answer to stripping takes the proof off the file and puts it in a database [[durable-content-credentials]].
 
 Verisk's own guidance to frontline claims staff [[verisk-customer-facing-collateral]]:
 
@@ -775,13 +783,15 @@ Another domain should not have to rebuild the infrastructure to use it. The rail
 
 ## Pass one: pick the gap
 
-The eight gaps at the front of this document are the field's open problems. A domain starts from the one that costs it most, which is a function of the domain rather than of what is technically interesting.
+The fourteen gaps at the front of this document are the field's open problems. A domain starts from the one that costs it most, which is a function of the domain rather than of what is technically interesting.
 
 G1 is what the anchor closes by construction. G2 and G6 are storage and format commitments somebody has to fund and keep. G7 is closed partly by finding a domain that already runs the reliability procedure, and partly by the capture-side research in 1.5.
 
 Three are open research in the field at large, and a domain that needs one of them is signing up for a research program. G3, context without self-report, where the strongest attempt is one lab's carrier prototype. G4, verification that does not disclose, where the incumbent standard chose the other side deliberately. G5, provenance through a non-deterministic transform, where source-level lineage works and the pipeline manifest is open by the admission of the people furthest into it.
 
 G8 is a governance question with a documented failure behind it, and belongs to movement 4.
+
+G9 to G14 are for any domain whose records describe a physical place. Part 2 walks them for wildfire and minerals.
 
 The failure mode is picking a gap because the technology is ready rather than because the domain needs it. A venture that closes G5 beautifully in a field where nobody needs derivatives has built something correct and unwanted.
 
@@ -811,7 +821,7 @@ The operative metric is theirs, not yours. The buyer's metric here is file accep
 
 ## And the question the instrument does not contain
 
-What the domain's records are for, and who is harmed when they are not believed. That is not a question you answer from speculation, and it is the one that decides whether a venture on these rails is worth building rather than whether it is possible. The eight gaps each carry a who-pays column for that reason: the cost of an open gap is the argument for closing it, and a venture that cannot name who pays has not found its domain yet.
+What the domain's records are for, and who is harmed when they are not believed. That is not a question you answer from speculation, and it is the one that decides whether a venture on these rails is worth building rather than whether it is possible. The fourteen gaps each carry a who-pays column for that reason: the cost of an open gap is the argument for closing it, and a venture that cannot name who pays has not found its domain yet.
 
 ---
 
@@ -823,7 +833,7 @@ The ratification gate, and it binds. This is an internal corpus document and not
 
 This document cites 56 nodes out of 268. The C.I.C. ratified them on 24 September 2026. Of those, 33 are ratified in `CITATIONS.md`, and two more are ratified through the sources they hold. The rest are held, and the tracker says why: 17 by bibliographic field gaps (D14), three because they are composite nodes nothing external may cite until they are split (D15), and one held back as the argument this document sets aside (D16). The citation tables below carry each node's current status.
 
-What it replaces. Nine of the ten numbered syntheses written between July and September 2026, now frozen in [`superseded/`](superseded/README.md). The tenth, the escalation 20 brief, stays live until that escalation is ruled. Their research is not being redone and no finding is discarded. They were checked section by section against this document on 24 September 2026, and the fifteen findings it does not yet carry are listed in the [tracker](../TRACKER_competitive-landscape.md), section 1, for the C.I.C. to place. What changed is the class of document: those syntheses accumulated dated corrections and read as a log of what we learned and when we fixed it. This one reads as what we now understand. It is always-current, revised in place, and carries no correction blocks. The record of what we got wrong lives in `ledger/FABRICATIONS.md`, the week documents and the task files, which is where a reader who wants the history should go.
+What it replaces. Nine of the ten numbered syntheses written between July and September 2026, now frozen in [`Phase1CorpusSyntheses/`](Phase1CorpusSyntheses/README.md). The tenth, the escalation 20 brief, stays live until that escalation is ruled. Their research is not being redone and no finding is discarded. They were checked section by section against this document on 24 September 2026, and the fifteen findings it does not yet carry are listed in the [tracker](../TRACKER_competitive-landscape.md), section 1, for the C.I.C. to place. What changed is the class of document: those syntheses accumulated dated corrections and read as a log of what we learned and when we fixed it. This one reads as what we now understand. It is always-current, revised in place, and carries no correction blocks. The record of what we got wrong lives in `ledger/FABRICATIONS.md`, the week documents and the task files, which is where a reader who wants the history should go.
 
 Status. All four movements written 20 September 2026 by S0 CoordinationHub at C.I.C. direction, restructured on the gap map 21 September, refined against a reader-respect pass 22 September, revised against the C.I.C.'s final review 23 September, and ratified by the C.I.C. 24 September. Every cited node was read during drafting.
 

@@ -1,7 +1,7 @@
 ---
 node: own-substrate-design-inputs-2026
 cluster: verification-stack
-themes: [applied-stack, design-inputs, key-custody, sponsorship-proxy, claim-law, indelible-imagery]
+themes: [applied-stack, key-custody]
 status: analyzed
 title: "Our own substrate, refreshed as design inputs: Walrus blobs EXPIRE and must be renewed while the Sui anchor is permanent, Seal's threshold is key derivation and NOT transaction signing, an upgradeable Move package can change who may decrypt, and Sui's own docs name the sponsor's censorship power"
 author: "Mysten Labs (Walrus whitepaper v2.0, Sui documentation, Seal documentation)"

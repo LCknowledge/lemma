@@ -1,7 +1,7 @@
 ---
 node: nist-ai-100-4-final
 cluster: competitive-landscape
-themes: [regulatory, capture-provenance, anchor-vs-reach, indelible-positioning, market-demand, epistemic-infrastructure, threat-models]
+themes: [regulatory, capture-provenance, anchor-vs-reach, market-demand, epistemic-infrastructure, threat-models]
 status: analyzed
 title: "NIST AI 100-4, Reducing Risks Posed by Synthetic Content: An Overview of Technical Approaches to Digital Content Transparency (FINAL, November 2024)"
 author: "National Institute of Standards and Technology, U.S. Department of Commerce"

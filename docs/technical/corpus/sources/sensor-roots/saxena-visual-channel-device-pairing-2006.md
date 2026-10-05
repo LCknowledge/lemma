@@ -1,7 +1,7 @@
 ---
 node: saxena-visual-channel-device-pairing-2006
 cluster: sensor-roots
-themes: [formal-models, adversary-models, sensor-roots, visual-channel]
+themes: [formal-models, threat-models, sensor-root-of-trust]
 status: analyzed
 title: "Saxena, Ekberg, Kostiainen and Asokan, Secure Device Pairing based on a Visual Channel (2006): the visual channel's security is an ASSUMPTION, the participants are assumed honest, and the field already has a name for the weaker property a visual challenge actually buys, which is PRESENCE"
 author: "Nitesh Saxena, Jan-Erik Ekberg, Kari Kostiainen, N. Asokan"

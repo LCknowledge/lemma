@@ -1,7 +1,7 @@
 ---
 node: pixel-10-c2pa-titan-m2
 cluster: competitive-landscape
-themes: [capture-provenance, hardware-tee, sensor-root-of-trust, indelible-positioning, threat-models, unforgeability-vs-surveillance]
+themes: [capture-provenance, hardware-tee, sensor-root-of-trust, threat-models, unforgeability-vs-surveillance]
 status: analyzed
 title: "How Pixel and Android are bringing a new level of trust to your images with C2PA Content Credentials"
 author: "Eric Lynch and Sherif Hanna, Google"

@@ -1,7 +1,7 @@
 ---
 node: sensor-fabrication-industrial-reality
 cluster: sensor-roots
-themes: [sensor-roots, lemma, design-inputs, organizational-form, patent-commons]
+themes: [sensor-root-of-trust, organizational-form, patent-commons]
 status: partial
 title: "Who can actually make a modified image sensor: three concentrated incumbents hold roughly 74 percent, Sony alone holds over 4,200 CIS patents, and the gap between a $5K prototype shuttle and a production mask set is the real constraint"
 author: "Market research and industry sources (secondary); STMicroelectronics and IBM foundry offerings"

@@ -1,7 +1,7 @@
 ---
 node: rezolve-provenance-watermarking-2026
 cluster: competitive-landscape
-themes: [capture-provenance, anchor-vs-reach, market-demand, regulatory, indelible-positioning, model-supply-chain]
+themes: [capture-provenance, anchor-vs-reach, market-demand, regulatory, model-supply-chain]
 status: analyzed
 title: "Rezolve Provenance: patent-backed C2PA plus embedded watermarking for AI-generated content (August 2026)"
 author: "Rezolve Ai PLC (NASDAQ: RZLV)"

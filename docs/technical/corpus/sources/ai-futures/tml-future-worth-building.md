@@ -1,7 +1,7 @@
 ---
 node: tml-future-worth-building
 cluster: ai-futures
-themes: [epistemic-infrastructure, indelible-positioning, mission-kin]
+themes: [epistemic-infrastructure, mission-kin]
 status: analyzed
 title: "The Future Worth Building Is Human, Thinking Machines Lab"
 author: Thinking Machines Lab

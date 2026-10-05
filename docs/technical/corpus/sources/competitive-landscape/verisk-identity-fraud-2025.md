@@ -1,7 +1,7 @@
 ---
 node: verisk-identity-fraud-2025
 cluster: competitive-landscape
-themes: [insurance-economics, market-demand, threat-models, indelible-positioning, unforgeability-vs-surveillance, regulatory]
+themes: [insurance-economics, market-demand, threat-models, unforgeability-vs-surveillance, regulatory]
 status: analyzed
 title: "Identity Fraud: How Digital Deception Is Reshaping Insurance Risk (Verisk white paper)"
 author: "John Trovinger, CPCU, CLU, AVP Client Success; Shay Gause, CFE, MBA, Sr. Director Consulting (Verisk)"

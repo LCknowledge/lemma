@@ -1,7 +1,7 @@
 ---
 node: network-ecosystems-map-2026
 cluster: network-ecosystems
-themes: [network-ecosystems, indelible-systems, lemma-open-research, anchor-vs-reach]
+themes: [decentralized-substrate, anchor-vs-reach]
 status: partial
 title: "A map of four network groups, read at the depth of a map: The Graph's own documentation does not say what happens to data when indexers stop, Bittensor's integrity model is validators SCORING miners, and Interledger is stewarded by a foundation with no commercial stake"
 author: "The Graph; Bittensor; Akash Network; Interledger Foundation"

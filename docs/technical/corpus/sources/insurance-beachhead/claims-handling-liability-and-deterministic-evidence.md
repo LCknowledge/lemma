@@ -1,7 +1,7 @@
 ---
 node: claims-handling-liability-and-deterministic-evidence
 cluster: insurance-beachhead
-themes: [insurance-economics, regulatory, anchor-vs-reach, indelible-imagery, liability]
+themes: [insurance-economics, regulatory, anchor-vs-reach]
 status: analyzed
 title: "Unfair claims settlement practices, bad faith, and the 2026 AI-denial litigation: the legal theory attacking claim-denial vendors is about STATISTICAL PREDICTION replacing individualized review and TOOLS WITH KNOWN ERROR RATES. An equality test over bytes is neither. The inference from an ABSENT anchor is both"
 author: "NAIC Unfair Claims Settlement Practices Act as adopted by states; reporting on UnitedHealth nH Predict and Cigna PxDx litigation"

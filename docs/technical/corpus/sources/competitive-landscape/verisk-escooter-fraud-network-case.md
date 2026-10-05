@@ -1,7 +1,7 @@
 ---
 node: verisk-escooter-fraud-network-case
 cluster: competitive-landscape
-themes: [insurance-economics, market-demand, threat-models, indelible-positioning, anchor-vs-reach]
+themes: [insurance-economics, market-demand, threat-models, anchor-vs-reach]
 status: analyzed
 title: "Beyond the Image: Uncovering Coordinated Claims Fraud (Verisk case study)"
 author: Verisk Analytics

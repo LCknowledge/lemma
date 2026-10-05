@@ -11,7 +11,7 @@ date_published: 2025-03-03
 date_captured: 2026-09-11
 epistemic_status: "**primary, read via a rendering browser after the site returned HTTP 403 to a direct fetcher**, which is the sanctioned route; **no user agent was spoofed and no bot challenge completed.** **Read directly: the surface evaluation of the pilot site, the deep-dive forensic analysis of the Prayer Breakfast photograph, the full timestamp-inconsistency analysis, the certificate-chain analysis, and the certificate-impersonation demonstration.** ⚠ **The page was read to a 18,000 character limit and the final section on addressing false certificates is TRUNCATED mid-sentence.** **Nothing in this node rests on the truncated portion.** ⚠ **This is adversarial analysis by C2PA's most prominent critic, who also sells a competing design (VIDA/SEAL) and runs the analysis tools he cites.** **Treated as a well-evidenced partisan source: the forensic observations are checkable and specific, the framing is not neutral.**"
 relevance: "the clearest documented case of a provenance deployment failing in a government evidentiary setting, and the source of the certificate-impersonation finding that is the strongest argument in the corpus for binding a signer to a domain rather than to a text field."
-parents: [krawetz-vida-dns-attestation, umbc-c2pa-formal-analysis]
+parents: [krawetz-vida-dns-attestation, c2pa-formal-security-analysis-2026]
 children: [truepic-cbc-multiple-certificates, ccadb-root-program]
 cite_authors: Krawetz, N.
 cite_year: 2025

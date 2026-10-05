@@ -1,7 +1,7 @@
 ---
 node: nikon-c2pa-certificate-revocation-2025
 cluster: competitive-landscape
-themes: [capture-provenance, threat-models, trust-in-function-not-org, indelible-positioning, hardware-tee]
+themes: [capture-provenance, threat-models, trust-in-function-not-org, hardware-tee]
 status: analyzed
 title: "Nikon Z6 III C2PA Vulnerability, Service Suspension and Certificate Revocation"
 author: C2PA Viewer, corroborated by PetaPixel, Digital Camera World, heise online and Nikon Rumors

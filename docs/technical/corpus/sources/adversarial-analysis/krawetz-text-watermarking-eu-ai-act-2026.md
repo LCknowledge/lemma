@@ -11,7 +11,7 @@ date_published: 2026-08-14
 date_captured: 2026-09-11
 epistemic_status: "**primary, read via a rendering browser after an HTTP 403 to a direct fetcher**; no user agent spoofed, no bot challenge completed. **Read directly: the Article 50 quotation and his reading of it, the consolidated empirical summary of the three image watermarking systems, the texto steganography background, the Kirchenbauer/KGW green-list mechanism, and the stated weaknesses of text watermarking.** ⚠ **Page read to a 7,000 character limit and TRUNCATED inside the weaknesses section.** ⚠⚠ **A FIGURE DISCREPANCY IS RECORDED AND NOT RESOLVED:** here he states Meta's Stable Signature has *\"a collision rate of 1 in 4\"*, where his own June 2026 post reported a 450-image cluster in 10,000, about 4.5 percent, plus sixty further clusters. **The two are not obviously the same statistic and 1G has not reconciled them. Neither figure may be cited until it is.** ⚠ **The Article 50 text is quoted as he gives it and was NOT checked against the official regulation.**"
 relevance: "the regulatory half of the watermarking thread, and the most current statement of it. It also establishes that the binding EU obligation is to mark synthetic output in a machine-readable way, not to watermark, which is a distinction our regulatory position depends on."
-parents: [krawetz-watermarking-paradox-2024, ai-regulation-labelling-china-eu-california]
+parents: [krawetz-watermarking-paradox-2024, ai-labelling-regimes-china-eu-california]
 children: [eu-ai-act-article-50-text, kirchenbauer-kgw-text-watermarking]
 cite_authors: Krawetz, N.
 cite_year: 2026

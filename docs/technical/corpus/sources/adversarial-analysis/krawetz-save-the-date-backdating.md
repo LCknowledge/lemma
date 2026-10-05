@@ -1,7 +1,7 @@
 ---
 node: krawetz-save-the-date-backdating
 cluster: adversarial-analysis
-themes: [capture-provenance, anchor-vs-reach, threat-models, trust-in-function-not-org, indelible-positioning]
+themes: [capture-provenance, anchor-vs-reach, threat-models, trust-in-function-not-org]
 status: analyzed
 title: "Save The Date (Neal Krawetz, Hacker Factor, February 2024)"
 author: "Neal Krawetz (Hacker Factor)"

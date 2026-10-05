@@ -1,7 +1,7 @@
 ---
 node: eastwood-what-is-archival-theory-1994
 cluster: blockchain-recordkeeping
-themes: [archival-science, anchor-vs-reach, claim-law, vocabulary, indelible-positioning]
+themes: [archival-science, anchor-vs-reach]
 status: analyzed
 title: "Eastwood, What Is Archival Theory and Why Is It Important? (Archivaria 37, 1994): the primary that DEFINES NATURALNESS, reverses our hypothesis about claim photography in our favour, and states that the contingencies endowing a document with authenticity are observable NOT IN THE DOCUMENT but in the procedures"
 author: "Terry Eastwood, School of Library, Archival and Information Studies, University of British Columbia"

@@ -1,7 +1,7 @@
 ---
 node: c2pa-spec-revocation-validation-2.3
 cluster: adversarial-analysis
-themes: [capture-provenance, threat-models, verification-rnd, anchor-vs-reach, indelible-positioning, trust-in-function-not-org, regulatory]
+themes: [capture-provenance, threat-models, verification-rnd, anchor-vs-reach, trust-in-function-not-org, regulatory]
 status: analyzed
 title: "C2PA Technical Specification 2.3, sections 14.5.2 and 15.9: certificate revocation and validation"
 author: "Coalition for Content Provenance and Authenticity"

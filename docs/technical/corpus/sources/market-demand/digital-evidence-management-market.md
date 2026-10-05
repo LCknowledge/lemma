@@ -1,7 +1,7 @@
 ---
 node: digital-evidence-management-market
 cluster: market-demand
-themes: [market-demand, capture-provenance, indelible-positioning, regulatory, anchor-vs-reach]
+themes: [market-demand, capture-provenance, regulatory, anchor-vs-reach]
 status: analyzed
 title: "Digital evidence management, an ingest market, not a competitive one"
 author: multiple (MarketsandMarkets, Fortune, Precedence, Strategic Market Research; IDC MarketScape; Thomson Reuters, IBA, Kennedys, Quinn Emanuel legal commentary)

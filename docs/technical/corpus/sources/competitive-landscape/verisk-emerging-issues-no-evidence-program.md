@@ -1,7 +1,7 @@
 ---
 node: verisk-emerging-issues-no-evidence-program
 cluster: competitive-landscape
-themes: [market-demand, insurance-economics, indelible-positioning, regulatory, paradigm-timeline]
+themes: [market-demand, insurance-economics, regulatory, paradigm-timeline]
 status: analyzed
 title: "Verisk Emerging Issues: an insurance risk-research programme with no evidence-integrity thread"
 author: "Verisk Core Lines Emerging Issues team (Greg Scoblete CPCU, Katherine Lynch, and the Corporate Law Department attorneys)"

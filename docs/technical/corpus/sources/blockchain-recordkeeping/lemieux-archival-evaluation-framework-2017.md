@@ -1,7 +1,7 @@
 ---
 node: lemieux-archival-evaluation-framework-2017
 cluster: blockchain-recordkeeping
-themes: [archival-science, anchor-vs-reach, claim-law, indelible-positioning, vocabulary]
+themes: [archival-science, anchor-vs-reach]
 status: analyzed
 title: "Lemieux, Blockchain and Distributed Ledgers as Trusted Recordkeeping Systems: An Archival Theoretic Evaluation Framework (FTC 2017): the definitions in a peer-reviewed paper, the ARCHIVAL BOND we have no concept of, and a direct objection to hash aggregation that our Merkle proof paths answer only if they survive"
 author: "Victoria L. Lemieux, School of Library, Archival and Information Science, University of British Columbia"

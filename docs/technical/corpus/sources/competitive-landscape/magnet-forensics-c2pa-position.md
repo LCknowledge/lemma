@@ -1,7 +1,7 @@
 ---
 node: magnet-forensics-c2pa-position
 cluster: competitive-landscape
-themes: [capture-provenance, anchor-vs-reach, threat-models, indelible-positioning, trust-in-function-not-org, regulatory]
+themes: [capture-provenance, anchor-vs-reach, threat-models, trust-in-function-not-org, regulatory]
 status: analyzed
 title: "C2PA and media authentication: What you need to know (Magnet Forensics, April 2026)"
 author: "Brandon Epstein, Technical Forensics Specialist, Magnet Forensics; former police detective and co-founder of Medex Forensics"

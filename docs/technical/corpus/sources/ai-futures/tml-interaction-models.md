@@ -1,7 +1,7 @@
 ---
 node: tml-interaction-models
 cluster: ai-futures
-themes: [capture-provenance, unforgeability-vs-surveillance, indelible-positioning]
+themes: [capture-provenance, unforgeability-vs-surveillance]
 status: analyzed
 title: "Interaction Models: A Scalable Approach to Human-AI Collaboration, Thinking Machines Lab"
 author: Thinking Machines Lab

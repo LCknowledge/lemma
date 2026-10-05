@@ -1,7 +1,7 @@
 ---
 node: architecting-trust-epistemic-agents-2026
 cluster: ai-futures
-themes: [epistemic-infrastructure, coordination-theory, ai-control, indelible-positioning, public-goods-governance]
+themes: [epistemic-infrastructure, coordination-theory, ai-control, public-goods-governance]
 status: analyzed
 title: "Architecting Trust in Artificial Epistemic Agents (Google DeepMind and collaborators, 2026): provenance systems named as required epistemic infrastructure"
 author: "Nahema Marchal, Stephanie Chan, Matija Franklin, Manon Revel, Geoff Keeling, Roberta Fischli, Bilva Chandra, Iason Gabriel"

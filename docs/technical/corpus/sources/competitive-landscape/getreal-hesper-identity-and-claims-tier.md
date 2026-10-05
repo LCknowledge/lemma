@@ -1,7 +1,7 @@
 ---
 node: getreal-hesper-identity-and-claims-tier
 cluster: competitive-landscape
-themes: [market-demand, insurance-economics, threat-models, indelible-positioning, capture-provenance]
+themes: [market-demand, insurance-economics, threat-models, capture-provenance]
 status: analyzed
 title: "GetReal Security and Hesper AI: the identity layer and the claims-investigation layer, and neither is where we thought"
 author: GetReal Security; Hesper AI (Pankaj Dhariwal and Nitish Badu), profiled by Y Combinator

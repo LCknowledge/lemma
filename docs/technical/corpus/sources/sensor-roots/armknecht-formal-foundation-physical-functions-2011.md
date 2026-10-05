@@ -1,7 +1,7 @@
 ---
 node: armknecht-formal-foundation-physical-functions-2011
 cluster: sensor-roots
-themes: [formal-models, puf-limits, adversary-models, sensor-roots]
+themes: [formal-models, sensor-root-of-trust, threat-models]
 status: analyzed
 title: "Armknecht, Maes, Sadeghi, Standaert and Wachsmann, A Formal Foundation for the Security Features of Physical Functions (IEEE S&P 2011): the other 2011 formalization, and it explicitly deprecates the one adversary model that matches our deployment"
 author: "Frederik Armknecht, Roel Maes, Ahmad-Reza Sadeghi, François-Xavier Standaert, Christian Wachsmann"

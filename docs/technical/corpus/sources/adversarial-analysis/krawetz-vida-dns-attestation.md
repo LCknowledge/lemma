@@ -11,7 +11,7 @@ date_published: 2024-04-15
 date_captured: 2026-09-11
 epistemic_status: "**primary, read in full, obtained via a rendering browser after the site returned HTTP 403 to a direct fetcher.** ⚠ **No user agent was spoofed and no bot challenge was completed**, per the standing rule; the rendering browser is the sanctioned route. **Read directly and in full: the account of the December 2023 call with C2PA and CAI, the three proposed alternatives, the VIDA mechanism, the full point-by-point VIDA versus C2PA comparison, the standards-process section, and the reader comments.** ⚠ **The linked VIDA specification and GitHub sample code were NOT opened**, so nothing here describes the specification beyond what this post states. ⚠ **This is a self-description by the designer of VIDA, who is also C2PA's most prominent critic.** It is a primary source for what VIDA claims and is not an independent evaluation of whether it delivers."
 relevance: "settles the open question of whether the Krawetz design family establishes signing time, which it does not. It also supplies a design that is cleaner than ours on verifier privacy and weaker than ours on durability, which is the sharpest pair of comparisons in the corpus."
-parents: [krawetz-seal-signing]
+parents: [krawetz-seal-alternative-design]
 children: [vida-specification-github, iptc-digital-source-type]
 cite_authors: Krawetz, N.
 cite_year: 2024

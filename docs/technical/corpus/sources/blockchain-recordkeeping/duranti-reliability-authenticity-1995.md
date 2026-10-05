@@ -1,7 +1,7 @@
 ---
 node: duranti-reliability-authenticity-1995
 cluster: blockchain-recordkeeping
-themes: [archival-science, anchor-vs-reach, claim-law, vocabulary, indelible-positioning]
+themes: [archival-science, anchor-vs-reach]
 status: analyzed
 title: "Duranti, Reliability and Authenticity: The Concepts and Their Implications (Archivaria 39, 1995): the canonical primary, and it states our honesty floor in 1995 about our exact mechanism. Sealing and time-stamping produce authenticity and NOT reliability, and authentic unreliable records are of no use"
 author: "Luciana Duranti, School of Library, Archival and Information Studies, University of British Columbia"
@@ -9,7 +9,7 @@ url: https://archivaria.ca/index.php/archivaria/article/view/12063
 source_type: academic
 date_published: 1995-05-01
 date_captured: 2026-09-21
-epistemic_status: "**Obtained and extracted locally with `pdftotext -enc UTF-8 -layout`, 2,870 words, pages 5 to 10, read end to end.** **Every quotation below verified present in the extracted text.** 🚨 **THIS SOURCE WAS RECORDED AS BLOCKED TWICE AND WAS NEVER BLOCKED.** **A fetcher reported the article page as requiring ACA membership, and that report was believed. The article's own DOWNLOAD path returns the full PDF, HTTP 200, 441,624 bytes, no authentication.** ⭐ **Third instance in two days of a source held as unavailable on an ASSUMPTION rather than an observed paywall. The rule now written into the defect register was earned here.** ⚠ **OCR artifacts are present in the extraction: ligatures and diacritics are mangled in the French abstract and occasional words run together. Quotations below were read in context and are reproduced as printed; anything used externally should be checked against the PDF page.** ⛔ **NOT read: the works Duranti cites, and the InterPARES programme this predates.**
+epistemic_status: "**Obtained and extracted locally with `pdftotext -enc UTF-8 -layout`, 2,870 words, pages 5 to 10, read end to end.** **Every quotation below verified present in the extracted text.** 🚨 **THIS SOURCE WAS RECORDED AS BLOCKED TWICE AND WAS NEVER BLOCKED.** **A fetcher reported the article page as requiring ACA membership, and that report was believed. The article's own DOWNLOAD path returns the full PDF, HTTP 200, 441,624 bytes, no authentication.** ⭐ **Third instance in two days of a source held as unavailable on an ASSUMPTION rather than an observed paywall. The rule now written into the defect register was earned here.** ⚠ **OCR artifacts are present in the extraction: ligatures and diacritics are mangled in the French abstract and occasional words run together. Quotations below were read in context and are reproduced as printed; anything used externally should be checked against the PDF page.** ⛔ **NOT read: the works Duranti cites, and the InterPARES programme this predates.**"
 relevance: "The canonical statement of the reliability and authenticity pair, reached at last. It settles the two-versus-three component question definitively from the source both later documents were summarising, and it contains the single strongest external statement of our own limit anywhere in this corpus, written in 1995 about electronic seals and timestamps specifically."
 parents: [interpares2-glossary-2008]
 children: []

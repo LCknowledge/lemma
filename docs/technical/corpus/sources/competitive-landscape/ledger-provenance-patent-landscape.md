@@ -1,7 +1,7 @@
 ---
 node: ledger-provenance-patent-landscape
 cluster: competitive-landscape
-themes: [regulatory, indelible-positioning, capture-provenance, decentralized-substrate, trust-in-function-not-org, anchor-vs-reach]
+themes: [regulatory, capture-provenance, decentralized-substrate, trust-in-function-not-org, anchor-vs-reach]
 status: analyzed
 title: "Ledger-anchored media provenance: the patent landscape (Attestiv, Adobe, Microsoft) and C2PA's patent policy"
 author: "Attestiv Inc; Adobe Inc; Microsoft; Coalition for Content Provenance and Authenticity"

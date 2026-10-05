@@ -1,7 +1,7 @@
 ---
 node: interpares2-glossary-2008
 cluster: blockchain-recordkeeping
-themes: [archival-science, anchor-vs-reach, claim-law, vocabulary, indelible-positioning]
+themes: [archival-science, anchor-vs-reach]
 status: analyzed
 title: "The InterPARES 2 Project Book GLOSSARY: the project's own controlled vocabulary, which SETTLES the two-versus-three-component reliability discrepancy, defines the ARCHIVAL BOND in the exact language of aggregation, and does NOT contain the word we came looking for"
 author: "InterPARES 2 Project, Terminology Cross-domain Task Force"

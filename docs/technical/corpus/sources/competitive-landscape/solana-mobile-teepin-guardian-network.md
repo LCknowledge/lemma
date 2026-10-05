@@ -1,7 +1,7 @@
 ---
 node: solana-mobile-teepin-guardian-network
 cluster: competitive-landscape
-themes: [hardware-tee, sensor-root-of-trust, decentralized-substrate, capture-provenance, trust-in-function-not-org, indelible-positioning, mission-kin]
+themes: [hardware-tee, sensor-root-of-trust, decentralized-substrate, capture-provenance, trust-in-function-not-org, mission-kin]
 status: analyzed
 title: "Solana Mobile TEEPIN, the Trusted Execution Environment Platform Infrastructure Network, and its Guardian Network"
 author: Solana Mobile

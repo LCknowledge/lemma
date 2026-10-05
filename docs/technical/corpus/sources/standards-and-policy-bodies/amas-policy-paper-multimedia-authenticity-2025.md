@@ -1,7 +1,7 @@
 ---
 node: amas-policy-paper-multimedia-authenticity-2025
 cluster: standards-and-policy-bodies
-themes: [standards-bodies, regulatory, competitive-landscape, indelible-positioning, anchor-vs-reach]
+themes: [standards-bodies, regulatory, competitive-landscape, anchor-vs-reach]
 status: analyzed
 title: "AMAS Policy Paper, Building Trust in Multimedia Authenticity through International Standards (Buttle and Parokkil, 2025): C2PA is being accelerated into an ISO standard, and an ISO-led paper states our mission's second failure mode in its own words"
 author: "Carol Buttle and Cindy Parokkil, for the AI and Multimedia Authenticity Standards Collaboration (IEC, ISO, ITU under the World Standards Cooperation)"

@@ -1,7 +1,7 @@
 ---
 node: threshold-signing-and-sponsorship-in-production
 cluster: network-ecosystems
-themes: [network-ecosystems, key-custody, sponsorship-proxy, indelible-imagery, adr-011]
+themes: [decentralized-substrate, key-custody]
 status: analyzed
 title: "Threshold signing and gas sponsorship, as deployed rather than designed: ICP splits keys across a subnet and tolerates one third faulty, NEAR runs 8 MPC nodes where none can sign alone, and NEAR's relayer documentation states the sponsorship trust assumptions we have to concede"
 author: "DFINITY (Internet Computer); NEAR Protocol"

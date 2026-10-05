@@ -1,7 +1,7 @@
 ---
 node: cmos-image-sensor-puf
 cluster: sensor-roots
-themes: [sensor-root-of-trust, capture-provenance, hardware-tee, anchor-vs-reach, indelible-positioning]
+themes: [sensor-root-of-trust, capture-provenance, hardware-tee, anchor-vs-reach]
 status: analyzed
 title: "CMOS Image Sensor Based Physical Unclonable Function for Coherent Sensor-Level Authentication"
 author: "Yuan Cao, Le Zhang, Siarhei S. Zalivaka, Chip-Hong Chang, Shoushun Chen (School of EEE, Nanyang Technological University)"

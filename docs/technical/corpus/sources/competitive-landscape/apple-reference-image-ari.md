@@ -1,7 +1,7 @@
 ---
 node: apple-reference-image-ari
 cluster: competitive-landscape
-themes: [capture-provenance, hardware-tee, sensor-root-of-trust, indelible-positioning, threat-models, unforgeability-vs-surveillance, trust-in-function-not-org]
+themes: [capture-provenance, hardware-tee, sensor-root-of-trust, threat-models, unforgeability-vs-surveillance, trust-in-function-not-org]
 status: analyzed
 title: "Apple Reference Image (ARI), and Apple's absence from C2PA"
 author: "MacRumors and 9to5Mac on the iOS 27 beta; Nieman Lab on Apple's 9 September 2026 launch announcement"

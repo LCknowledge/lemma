@@ -1,7 +1,7 @@
 ---
 node: attestiv-anchoring-to-detection
 cluster: competitive-landscape
-themes: [capture-provenance, decentralized-substrate, insurance-economics, indelible-positioning, anchor-vs-reach, market-demand]
+themes: [capture-provenance, decentralized-substrate, insurance-economics, anchor-vs-reach, market-demand]
 status: analyzed
 title: "Attestiv: blockchain media fingerprinting for insurance, 2018, and what its 2026 positioning looks like"
 author: "Attestiv (Nicos Vekiarides, CEO and Co-Founder); plus third-party coverage of the 2021-era partnerships"

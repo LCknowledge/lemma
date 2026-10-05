@@ -1,7 +1,7 @@
 ---
 node: amas-collaboration-composition-and-access
 cluster: standards-and-policy-bodies
-themes: [standards-bodies, governance, competitive-landscape, indelible-positioning]
+themes: [standards-bodies, public-goods-governance, competitive-landscape]
 status: analyzed
 title: "Who sits in the AMAS room, and how anyone gets in: Adobe's ecosystem holds three named presences and one of five vice-chairs, no camera maker or insurer is present, and contributions require only a free account"
 author: "AI and Multimedia Authenticity Standards Collaboration (ITU, under the World Standards Cooperation)"

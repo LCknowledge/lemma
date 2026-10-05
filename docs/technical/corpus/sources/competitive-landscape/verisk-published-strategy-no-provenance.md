@@ -1,7 +1,7 @@
 ---
 node: verisk-published-strategy-no-provenance
 cluster: competitive-landscape
-themes: [insurance-economics, market-demand, indelible-positioning, anchor-vs-reach, threat-models]
+themes: [insurance-economics, market-demand, anchor-vs-reach, threat-models]
 status: analyzed
 title: "Verisk's published strategy on digital media fraud, and the absence of capture-side provenance in it"
 author: "Verisk: Emily Law (6 Aug 2025) and Kaye Sydenham (11 Nov 2024)"

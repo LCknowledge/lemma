@@ -1,7 +1,7 @@
 ---
 node: verisk-digital-media-forensics
 cluster: competitive-landscape
-themes: [insurance-economics, market-demand, capture-provenance, indelible-positioning, anchor-vs-reach]
+themes: [insurance-economics, market-demand, capture-provenance, anchor-vs-reach]
 status: analyzed
 title: "Verisk Digital Media Forensics, powered by ClaimSearch"
 author: Verisk Analytics

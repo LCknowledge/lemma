@@ -1,7 +1,7 @@
 ---
 node: amped-authenticate-forensics-tier
 cluster: competitive-landscape
-themes: [capture-provenance, threat-models, indelible-positioning, anchor-vs-reach]
+themes: [capture-provenance, threat-models, anchor-vs-reach]
 status: analyzed
 title: "Amped Authenticate and the forensic-examiner tier"
 author: Amped Software

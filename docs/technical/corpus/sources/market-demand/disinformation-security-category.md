@@ -1,7 +1,7 @@
 ---
 node: disinformation-security-category
 cluster: market-demand
-themes: [market-demand, indelible-positioning, anchor-vs-reach]
+themes: [market-demand, anchor-vs-reach]
 status: analyzed
 title: "'Disinformation security' as a market category, origin, three pillars, and independent corroboration"
 author: Gartner (origin) + independent market-research firms and vendors

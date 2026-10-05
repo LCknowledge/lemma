@@ -1,7 +1,7 @@
 ---
 node: disordered-camera-question-status
 cluster: sensor-roots
-themes: [sensor-root-of-trust, verification-rnd, threat-models, indelible-positioning]
+themes: [sensor-root-of-trust, verification-rnd, threat-models]
 status: analyzed
 title: "The disordered-camera question, traced: Rührmair asked in 2014 whether unclonable cameras could prove picture authenticity via virtual proofs, and on the evidence checked it was dropped rather than answered, while the adjacent literature went after camera IDENTITY instead"
 author: "1G Research and Dev Lead, tracing a question posed by Ulrich Rührmair (2014)"

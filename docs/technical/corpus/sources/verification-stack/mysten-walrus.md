@@ -1,7 +1,7 @@
 ---
 node: mysten-walrus
 cluster: verification-stack
-themes: [decentralized-substrate, applied-stack, indelible-positioning]
+themes: [decentralized-substrate, applied-stack]
 status: analyzed
 title: "Walrus (Mysten Labs), decentralized blob storage on Sui"
 author: Mysten Labs

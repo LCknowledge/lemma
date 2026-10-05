@@ -1,7 +1,7 @@
 ---
 node: provenance-market-sizing-2026
 cluster: market-demand
-themes: [market-demand, indelible-positioning, capture-provenance, anchor-vs-reach]
+themes: [market-demand, capture-provenance, anchor-vs-reach]
 status: analyzed
 title: "Provenance market sizing (2026), the sizing test, and a TAM/SAM/SOM method for indelible"
 author: multiple commercial market-research firms (Grand View, Data Bridge, Dimension, Fortune, MarketsandMarkets, Mordor, Research & Markets) + indelible analysis

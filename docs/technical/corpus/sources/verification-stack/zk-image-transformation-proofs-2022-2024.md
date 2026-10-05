@@ -1,7 +1,7 @@
 ---
 node: zk-image-transformation-proofs-2022-2024
 cluster: verification-stack
-themes: [verifiable-computation, anchor-vs-reach, computational-photography, reconstruction-provenance, claim-law, indelible-imagery]
+themes: [verifiable-computation, anchor-vs-reach, computational-photography, reconstruction-provenance]
 status: analyzed
 title: "ZK-IMG (Kang et al., 2022) and VerITAS (Datta, Chen and Boneh, Stanford, 2024): zero-knowledge proofs of image edits solve the derivative problem and inherit the origin problem whole, because the entire line ASSUMES tamper-resistant attested cameras"
 author: "Daniel Kang, Tatsunori Hashimoto et al. (ZK-IMG); Trisha Datta, Binyi Chen, Dan Boneh, Stanford University (VerITAS)"

@@ -1,7 +1,7 @@
 ---
 node: friss-verisk-media-check-2025
 cluster: competitive-landscape
-themes: [insurance-economics, market-demand, indelible-positioning, anchor-vs-reach]
+themes: [insurance-economics, market-demand, anchor-vs-reach]
 status: analyzed
 title: "FRISS Media Check and Verisk Claims UK, and the pattern-versus-media boundary in insurance fraud tooling"
 author: "FRISS / Verisk Claims UK; boundary corroborated against Shift Technology and Guidewire"

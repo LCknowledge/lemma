@@ -1,7 +1,7 @@
 ---
 node: lemieux-help-or-hype-2016
 cluster: blockchain-recordkeeping
-themes: [archival-science, anchor-vs-reach, claim-law, indelible-positioning, regulatory]
+themes: [archival-science, anchor-vs-reach, regulatory]
 status: analyzed
 title: "Lemieux, Blockchain Technology for Recordkeeping: Help or Hype? (SSHRC, UBC, 2016): blockchain does not address RELIABILITY, and Ontario's land registry shows what does. Trustworthiness needs both a reliable record and the trustless preservation of the chain"
 author: "Dr. Victoria L. Lemieux (Investigator), University of British Columbia, with contributing authors. SSHRC Knowledge Synthesis Grant Study"

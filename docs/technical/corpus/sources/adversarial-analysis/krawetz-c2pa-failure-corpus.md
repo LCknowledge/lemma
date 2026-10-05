@@ -1,7 +1,7 @@
 ---
 node: krawetz-c2pa-failure-corpus
 cluster: adversarial-analysis
-themes: [anchor-vs-reach, capture-provenance, threat-models, trust-in-function-not-org, indelible-positioning, market-demand]
+themes: [anchor-vs-reach, capture-provenance, threat-models, trust-in-function-not-org, market-demand]
 status: analyzed
 title: "The Krawetz C2PA failure corpus, 2024 to 2025: two fully-validating forgeries, the Pixel 10 deployment where two steering-committee members disagree about the same photo, trusted hardware conceded as vaporware in the specification, and the circularity argument that a signature adds nothing to prior trust"
 author: "Neal Krawetz (Hacker Factor)"
@@ -11,7 +11,7 @@ date_published: 2025-08-01
 date_captured: 2026-09-11
 epistemic_status: "**primary, SEVEN posts read via a rendering browser after HTTP 403 to a direct fetcher**; no user agent spoofed, no bot challenge completed. **Read directly: What C2PA Provides (1073), The Sideways Sidecar (1067), Google Pixel 10 and Massive C2PA Failures (1077), C2PA and Authenticated Disinformation (1046), ShmooCon and C2PA Forgeries (1058), C2PA and the CBC (1040), and C2PA and Authentication Updates (1065).** ⚠ **All seven were read to character limits and ALL are TRUNCATED before their conclusions.** ⚠⚠ **Of the nine posts tracker item PC-21 names, two are not read directly: IEEE, BBC, and C2PA (1024) RETURNED AN EMPTY PAGE to the browser and is recorded as a fetch failure rather than skipped; C2PA and the All-Adobe Show (1048) was not fetched, and its subject is covered by 1073's clarification section.** **The BBC episode 1024 covers is summarized in 1065, which was read.** ⚠ **Partisan source: the author designs a competing system and runs the analysis services cited throughout.** **His forgeries are demonstrated and checkable; his characterizations of other people's motives are not.**"
 relevance: "the body of evidence behind every C2PA claim in our corpus, read at the primary. It contains the specification's own concession that trusted hardware does not exist, direct evidence that insurance imagery is already arriving C2PA-signed, and the circularity argument that is the strongest available case for anchoring over signing."
-parents: [krawetz-seal-provenance-taxonomy, umbc-c2pa-formal-analysis, krawetz-arizona-c2pa-pilot]
+parents: [krawetz-seal-provenance-taxonomy, c2pa-formal-security-analysis-2026, krawetz-arizona-c2pa-pilot]
 children: [krawetz-big-bulleted-list-1069, c2pa-generator-product-security-requirements, pasawg-independent-evaluation]
 cite_authors: Krawetz, N.
 cite_year: 2025

@@ -1,7 +1,7 @@
 ---
 node: post-quantum-transition-anchor-durability
 cluster: verification-stack
-themes: [post-quantum, anchor-vs-reach, design-inputs, claim-law, indelible-imagery, lemma-open-research]
+themes: [post-quantum, anchor-vs-reach]
 status: analyzed
 title: "NIST IR 8547, Transition to Post-Quantum Cryptography Standards: hash functions are SIGNIFICANTLY LESS VULNERABLE to quantum attack than public-key cryptography, in NIST's own words. Our claim rests on a hash; C2PA's rests on a signature"
 author: "Dustin Moody, Ray Perlner, Andrew Regenscheid, Angela Robinson, David Cooper (NIST)"

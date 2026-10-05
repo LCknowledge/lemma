@@ -1,7 +1,7 @@
 ---
 node: ai-labelling-regimes-china-eu-california
 cluster: competitive-landscape
-themes: [regulatory, capture-provenance, anchor-vs-reach, market-demand, indelible-positioning]
+themes: [regulatory, capture-provenance, anchor-vs-reach, market-demand]
 status: analyzed
 title: "AI content labelling regimes compared: China's CAC Measures, EU AI Act Article 50, and California SB 942"
 author: "Norton Rose Fulbright (Chuck Hollis, Marcus Evans, Susan Linda Ross, Herwin Jorsling, Rosie Nance)"

@@ -1,7 +1,7 @@
 ---
 node: cellebrite-media-authenticity-2026
 cluster: competitive-landscape
-themes: [capture-provenance, market-demand, indelible-positioning, threat-models]
+themes: [capture-provenance, market-demand, threat-models]
 status: analyzed
 title: "Cellebrite enters media authentication in Spring 2026, and does it as detection"
 author: Cellebrite DI Ltd.

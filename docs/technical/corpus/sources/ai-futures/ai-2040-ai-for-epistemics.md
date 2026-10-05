@@ -1,7 +1,7 @@
 ---
 node: ai-2040-ai-for-epistemics
 cluster: ai-futures
-themes: [epistemic-infrastructure, anchor-vs-reach, indelible-positioning]
+themes: [epistemic-infrastructure, anchor-vs-reach]
 status: analyzed
 title: "AI 2040, AI for Epistemics (supplement)"
 author: AI Futures Project

@@ -1,7 +1,7 @@
 ---
 node: deepfake-detection-vendors
 cluster: market-demand
-themes: [market-demand, anchor-vs-reach, indelible-positioning]
+themes: [market-demand, anchor-vs-reach]
 status: analyzed
 title: "Deepfake detection, the category, its vendors, and its unreliable sizing"
 author: "multiple market-research firms; vendors incl. Reality Defender"

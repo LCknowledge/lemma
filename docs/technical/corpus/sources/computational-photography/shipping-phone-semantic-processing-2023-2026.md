@@ -1,7 +1,7 @@
 ---
 node: shipping-phone-semantic-processing-2023-2026
 cluster: computational-photography
-themes: [computational-photography, anchor-vs-reach, regulatory, indelible-imagery, claim-law]
+themes: [computational-photography, anchor-vs-reach, regulatory]
 status: analyzed
 title: "Where shipping phones draw the processing-versus-generation line, in the vendors' own words: Samsung denies overlaying rather than denying invented detail, and Google calls a composite of faces from different frames essentially the same moment"
 author: "Samsung Electronics; Google"

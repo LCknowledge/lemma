@@ -1,7 +1,7 @@
 ---
 node: evidentiary-standing-hash-and-ledger
 cluster: competitive-landscape
-themes: [regulatory, anchor-vs-reach, indelible-positioning, capture-provenance, trust-in-function-not-org, decentralized-substrate, sensor-root-of-trust]
+themes: [regulatory, anchor-vs-reach, capture-provenance, trust-in-function-not-org, decentralized-substrate, sensor-root-of-trust]
 status: analyzed
 title: "Evidentiary standing of hash, ledger and PRNU authentication: FRE 902(13)–(14), 12 V.S.A. § 1913, and the PRNU error-rate literature"
 author: "US Judicial Conference Advisory Committee on Evidence Rules; Vermont General Assembly; Miroslav Goljan, Jessica Fridrich and Tomáš Filler (SUNY Binghamton)"

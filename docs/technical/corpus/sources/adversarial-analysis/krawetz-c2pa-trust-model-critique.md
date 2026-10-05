@@ -1,7 +1,7 @@
 ---
 node: krawetz-c2pa-trust-model-critique
 cluster: adversarial-analysis
-themes: [capture-provenance, threat-models, trust-in-function-not-org, indelible-positioning, anchor-vs-reach, public-goods-governance, hardware-tee]
+themes: [capture-provenance, threat-models, trust-in-function-not-org, anchor-vs-reach, public-goods-governance, hardware-tee]
 status: analyzed
 title: "C2PA's Worst Case Scenario (The Hacker Factor Blog)"
 author: "Dr. Neal Krawetz, Hacker Factor"

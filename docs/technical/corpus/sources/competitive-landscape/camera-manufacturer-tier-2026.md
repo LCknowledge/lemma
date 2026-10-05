@@ -1,7 +1,7 @@
 ---
 node: camera-manufacturer-tier-2026
 cluster: competitive-landscape
-themes: [capture-provenance, hardware-tee, sensor-root-of-trust, indelible-positioning, anchor-vs-reach, trust-in-function-not-org, applied-stack, threat-models]
+themes: [capture-provenance, hardware-tee, sensor-root-of-trust, anchor-vs-reach, trust-in-function-not-org, applied-stack, threat-models]
 status: analyzed
 title: "The camera and phone manufacturer tier: Leica, Sony, Samsung, Canon and Nikon capture-time provenance, read from manufacturer sources"
 author: "Leica Camera AG; Sony Electronics; Samsung Electronics"

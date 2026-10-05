@@ -1,7 +1,7 @@
 ---
 node: unipwn-unitree-disclosure-2025
 cluster: embodied-agent-compromise
-themes: [embodied-agents, adversary-models, indelible-systems, sensor-roots]
+themes: [embodied-agents, threat-models, sensor-root-of-trust]
 status: analyzed
 title: "UniPwn (Makris and Finisterre, 20 September 2025): a hardcoded key, the literal string unitree as the handshake secret, root command injection and a wormable fleet, with the researchers abandoning private disclosure to the vendor"
 author: "Andreas Makris (Bin4ry) and Kevin Finisterre (h0stile)"
@@ -12,7 +12,7 @@ date_captured: 2026-09-15
 epistemic_status: "**Read from the researchers' own disclosure repository, which is the primary source for this finding.** ⚠ **Read through a fetcher rather than extracted locally, because it is a web-rendered Markdown file rather than a PDF.** **Given that a fetching summarizer fabricated three quotations earlier in this same session, the quotations below are treated as ATTRIBUTED TO THE README AS READ rather than as independently verified, and the technical specifics (key material, the handshake string, CVE numbers) are internally consistent with the independent survey read in the same batch.** ⛔ **The exploit code itself was NOT read, run, or copied, and nothing from it is in this repository.** ⚠ **The cluster proposal named this as prior art it had been unable to locate. It is located.**"
 relevance: "Proposal D named UniPwn as unlocated prior art behind the manufacturer-backdoor claim in the Black Hat talk. It is the documented primary for the fleet-level compromise thread, and it supplies the fact that matters most to this cluster's argument: the failure is not exotic, it is an authentication design that never existed."
 parents: [bt6-kinetic-prompt-injection-2026]
-children: []
+children: [laflamme-unitree-go2-rce-cves-2026]
 cite_authors: "Makris, A., & Finisterre, K."
 cite_year: 2025
 cite_title: "UniPwn"
@@ -75,3 +75,4 @@ cite_provenance: external
 - **[[bt6-kinetic-prompt-injection-2026]]**, which cites this as prior art and demonstrates the consequences.
 - **[[quadruped-robot-security-survey-2026]]**, which aggregates this alongside CVE-2025-41109 and the unauthenticated control channel.
 - **[[fg-eai-terms-of-reference-2026]]**, the standards body whose mandate for these devices does not contain the word security.
+- **[[laflamme-unitree-go2-rce-cves-2026]]**, a later and separate disclosure against the same vendor's Go2 (researched October 2025; CVE-2026-27509 and CVE-2026-27510): two root code-execution paths, one through the robot's unauthenticated internal message bus and one through unverified program data from the phone app. *(Link added 4 October 2026 by R1, at the Steward's direction: the Laflamme node named this one as parent and the reverse link was missing.)*

@@ -1,7 +1,7 @@
 ---
 node: prnu-non-unique-artifacts-2025
 cluster: computational-photography
-themes: [computational-photography, anchor-vs-reach, sensor-roots, indelible-imagery, evidentiary]
+themes: [computational-photography, anchor-vs-reach, sensor-root-of-trust, evidentiary]
 status: analyzed
 title: "Vázquez-Padín, Pérez-González and Martín-Del-Río (arXiv 2510.09509, October 2025): computational photography introduces Non-Unique Artifacts that cause FALSE POSITIVE attributions, and forensics researchers now question PRNU's continued role as the forensic standard"
 author: "David Vázquez-Padín, Fernando Pérez-González, Alejandro Martín-Del-Río"
