@@ -8,9 +8,16 @@
 
 ## RESUME HERE
 
-**Opened 3 October 2026** to answer the R-CON 2026 memo from S4 of `indelible.Infrastructure` (R-CON runs 12 to 16 October). **The Steward approved all four requests plus the three defect repairs, and added photogrammetry and camera-only perception spoofing alongside LiDAR.** **The Steward asked to walk these clusters exhaustively, and to be worked with throughout.**
+**Opened 3 October 2026** to answer the R-CON 2026 memo from S4 of `indelible.Infrastructure`. R-CON ran 12 to 16 October 2026 and **has passed; its outcome is not recorded in this repository.** The walk it asked for is complete (370 nodes).
 
-> **NEXT (after session 9, 4 October).** **Part 2 is written** at `docs/technical/corpus/syntheses/NARRATIVE_PART_2.md` and is with the Steward for review; the outline file is deleted and the README registry line added. **Pick up here:** (1) apply the Steward's review of the draft; (2) **done in session 9:** the Steward ruled the six proposed gaps into part 1's gaps table as proposed, kept separate (G9 True record, false reading; G10 Seen or filled in; G11 Who decided; G12 Which copy is the record; G13 Kept by the people it is about; G14 The machine's word for itself), with part 2's close pointing to them; part 1 says they rest on agent-verified, not ratified, nodes, so they need ratification before external use; (3) repair the empty `refs` entry `gsc-osnma-service-page` in `euspa-galileo-osnma-info-note-2021`. **Rules that govern any revision:** scope (no digital manipulation or generation in capture, processing, storage and sharing; a faithfully captured staged scene is out); findings and sources only, never drafting history or process notes; sources only, never a candidate mechanism; SRC entries out except the one Provenance line; quotations verbatim and re-checked against their nodes (checker logic: every `*"..."*` and blockquote must appear, whitespace-normalized, in a node cited in the same or adjacent paragraph). **Open, not blocking:** D23 (Kokotajlo interview, deferred to the AI coordination work); RAVG and BAER, traceability pilots, the 1999 Mining Standards Task Force report (all unread); the R-CON ratification list comes after the R-CON kit is drafted (Steward, 4 October), D19 re-checks included. **Commit:** nothing committed since 30 September; the Steward calls it.
+> **NEXT (wound down 26 October 2026; last working session 7 October).** **Ask the Steward first, at sync:** what came of R-CON, and which of the items below still matter after it. **Open:**
+> 1. **Part 2 review.** `docs/technical/corpus/syntheses/NARRATIVE_PART_2.md` has been with the Steward since 4 October; apply the review when it comes.
+> 2. **Ratification.** Nothing from the walk is ratified: the nodes part 2 cites, the six gaps G9 to G14 in part 1's table (which rest on them), and the Camp Fire node. The Steward sequenced the R-CON ratification list after the R-CON kit (4 October), with the D19 quotation re-checks; whether that is still wanted after the event is the Steward's call.
+> 3. **Slide 10.** The review note was published for the Steward to share with `indelible.Infrastructure` (https://claude.ai/artifact/E225xewXrByvS9PtV4wZFd); whether it was shared or applied is not recorded here. The Camp Fire node now covers pp. 2-4, 7-9, 19-25, 29-41 and 86; the county site refuses R1 (HTTP 403), so any further page needs the Steward's copy (sha256 begins `de03d0b785fc93ec`).
+> 4. **A citation gap:** the empty `refs` entry `gsc-osnma-service-page` in `euspa-galileo-osnma-info-note-2021`.
+> 5. **Not blocking:** D23 (the Kokotajlo interview, deferred to the AI coordination work); RAVG and BAER, traceability pilots and the 1999 Mining Standards Task Force report (all unread).
+>
+> **Rules for any narrative revision:** the scope ruling for part 2; findings and sources only, never drafting history or process notes; sources only, never a candidate mechanism; SRC entries out except the one Provenance line; quotations verbatim and re-checked against the nodes they cite.
 >
 > **Method in use:** fetch the primary, extract it locally, read it in full (or state exactly what was read), and machine-check every quotation against the extracted text before it enters a node. Record each source's sha256 prefix in `epistemic_status`. The checker joins hyphenated line breaks, including a space before the hyphen, and tries both with and without the hyphen; a footnote marker or page number inside a sentence is handled by splitting the quotation and saying so, never by silently joining. **Scratchpad extractions do not survive a session break**; re-fetch to re-check.
 
@@ -19,6 +26,18 @@
 ## Sessions
 
 *(Newest first.)*
+
+### 26 October 2026, wind-down only
+
+**Asked:** the Steward asked for a full wind-down, to bring the records current after a gap: no Lemma work is recorded between 7 and 26 October.
+
+**Done:** this resume block rewritten to current state (R-CON has passed; closed items removed; what is open listed for the Steward to re-rank). No research work.
+
+### 7 October 2026, session 10
+
+**Asked:** `indelible.Infrastructure`, through the Steward: the Camp Fire node covers fewer pages than slide 10's notes rely on (pp. 20, 31, 35-36, 39); extend it before those details are ratified.
+
+**Done:** synced (no repository changes since `486c793`); the county site refused R1 (HTTP 403), so the Steward supplied the PDF; hash matched the original capture; pp. 20 and 34-36 read in full, pp. 31 and 39 re-read; Key claims 10 to 14 added and the scope line updated; all 54 node quotations re-checked; generators run; week log, sprint file and this file updated. **Then:** the Steward supplied the deck; slide 10's notes also rested on pp. 3, 8-9, 19 and 21, so those were read and Key claims 15 to 17 added (68 quotations re-checked); the slide checked detail by detail and the review reported to the Steward. **Lessons:** (1) read the page before and after a requested page when it opens or closes mid-argument (pp. 30 and 34 here), and say so in the scope line. (2) The 4 October outline's "helicopter" for the Camp Fire likely came from p. 20, the investigators' own January 2019 flights, misattached to the utility's patrol records; a detail read on one page and summarized from memory onto another is how such slips happen.
 
 ### 4 October 2026, session 9
 

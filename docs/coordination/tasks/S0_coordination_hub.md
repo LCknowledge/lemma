@@ -10,7 +10,7 @@
 
 **Opened 30 September 2026** from template 1.0, by S0 of `indelible.Imagery` at the Steward's direction. **No Lemma agent has yet held this seat.** ⚠ **S0 of `indelible.Imagery` did this as a structural act, on the Steward's direct instruction, and wrote no Lemma content**: every statement about Lemma here is a Steward ruling already on record.
 
-> **NEXT (after the roll of 4 October 2026).** (1) **Roll `WEEK_OF_OCTOBER_5.md` at the end of Sunday 11 October.** (2) **October's month-end, end of Saturday 31 October:** write `MONTH_OF_OCTOBER_2026.md`, file October's weeklies (the week of 28 September counts toward October) into `archive/weekly/2026-10/` with a provenance README, and run the first §4b review, including inheritance against the template version in `INHERITANCE.md`. **Seats:** S0 and R1 (R1 opened 3 October); GitHub is `LCknowledge/lemma`, pushed 30 September.
+> **NEXT (after the late roll of 26 October 2026).** (1) **Roll `WEEK_OF_OCTOBER_26.md` at the end of Sunday 1 November**, then (2) **October's consolidation at the same sitting**, since that week is six-sevenths October: write `archive/monthly/MONTH_OF_OCTOBER_2026.md` from `WEEK_OF_SEPTEMBER_28.md`, `WEEK_OF_OCTOBER_5.md` and `WEEK_OF_OCTOBER_26.md`; file all three into `archive/weekly/2026-10/` with a provenance README that says **no week documents exist for 12 to 18 or 19 to 25 October** (no Lemma work recorded); and (3) run the first §4b review, all six checks, including inheritance against template 1.3 (clean on 26 October). **Rule kept from 26 October:** a week document that misses its roll is rolled at the next session, never back-filled. **Seats:** S0 and R1. **Remote:** `LCknowledge/lemma`.
 
 ---
 
@@ -32,6 +32,15 @@
 ## Sessions
 
 *(Newest first. Each session records what was asked, what was done, and what was deliberately not done.)*
+
+### 26 October 2026, records brought current after a gap
+
+**Asked:** the Steward asked for a full wind-down that brings the records to a current state, knowing they were out of date: no Lemma work is recorded between 7 and 26 October, and the roll due on 11 October did not happen.
+
+**Done:** `WEEK_OF_OCTOBER_5.md` closed with a week-in-brief and a roll entry stating it rolled fifteen days late, copied to `archive/weekly/`, compared byte for byte, the original removed; `WEEK_OF_OCTOBER_26.md` opened, its overview naming the Steward's account of R-CON as the week's first input; `SPRINT_STATUS.md` rewritten (R-CON moved to the past tense with its outcome marked unrecorded; blockers 4 and 7 no longer tied to the event; git and archival state corrected; the October consolidation moved to the roll of 1 November, since the month's last week closes then) and stamped current; inheritance checked against template 1.3, every inherited file matching. R1 rewrote its own resume block.
+
+**Deliberately not done:** no week documents written for 12 to 18 or 19 to 25 October, because a week document records what happened at the time; no assumption about R-CON's outcome; no October monthly yet, because its last week is still open.
+
 
 ### 4 October 2026, the first weekly roll
 
