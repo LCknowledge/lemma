@@ -19,12 +19,12 @@
 
 ## Citing the corpus from a venture
 
-Venture material cites the corpus by the APA 7th citation copied from `docs/technical/corpus/CITATIONS.md`. **Only a `ratified` entry may appear in an external artifact.** A future Research Corpus Liaison Agent, in Lemma's own agent organization, will confirm that each citation was copied correctly. That role does not exist yet.
+Venture material cites the corpus by the APA 7th citation copied from `docs/technical/corpus/CITATIONS.md`. **Only a `ratified` entry may appear in an external artifact.** The corpus is held by R1 Research Lead, opened on 3 October 2026; the Research Corpus Liaison seat proposed before then was not opened.
 
 ## Agents
 
-**Lemma's agent organization was opened on 30 September 2026 with one seat, S0**, from the family template. Which further seats it needs is the Steward's to decide. Until Lemma's own agents are working, the single interface from the `indelible.` ventures is the S7 Lemma Liaison seat in `indelible.Imagery`.
+**Lemma's agent organization was opened on 30 September 2026 with one seat, S0**, from the family template, and **R1 Research Lead was opened on 3 October 2026**. Which further seats it needs is the Steward's to decide. Until Lemma's own agents are working, the single interface from the `indelible.` ventures is the S7 Lemma Liaison seat in `indelible.Imagery`.
 
 ## Working in this repository
 
-**Read [`AGENTS.md`](AGENTS.md) first**, human or agent. It points at the mandatory sync system in [`docs/foundation/AGENT_PLAYBOOKS.md`](docs/foundation/AGENT_PLAYBOOKS.md). **This repository runs the `indelible.` family template, version 1.0** (30 September 2026); `docs/foundation/INHERITANCE.md` says which files are inherited and which are this entity's own.
+**Read [`AGENTS.md`](AGENTS.md) first**, human or agent. It points at the mandatory sync system in [`docs/foundation/AGENT_PLAYBOOKS.md`](docs/foundation/AGENT_PLAYBOOKS.md). **This repository runs the `indelible.` family template, version 1.3** (taken 30 September 2026, updated 1 October 2026); `docs/foundation/INHERITANCE.md` says which files are inherited and which are this entity's own.
