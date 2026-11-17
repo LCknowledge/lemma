@@ -21,12 +21,12 @@
 
 ## State of the list
 
-**418 citable entries** across 21 clusters. **2 nodes are marked as ours** and 35 are composite; both are excluded from the reference list.
+**424 citable entries** across 21 clusters. **2 nodes are marked as ours** and 35 are composite; both are excluded from the reference list.
 
 | State | Count |
 |---|---|
-| `unverified` | **45** |
-| `agent-verified` | **332** |
+| `unverified` | **47** |
+| `agent-verified` | **336** |
 | `ratified` | **41** |
 
 **224 field gaps across 127 entries.** Every one is listed in the ratification queue below, so the remaining work is countable rather than vague.
@@ -40,10 +40,12 @@
 
 | Citation key | APA reference | In-text | Where it lives | State |
 |---|---|---|---|---|
+| `alicevision-meshroom` | "AliceVision contributors". (2026). *"Meshroom [Computer software]"*. https://github.com/alicevision/Meshroom | ("AliceVision contributors", 2026) | referenced in `alicevision-meshroom-license-2026` | `unverified` |
 | `convex-splatting-diff-convex-rasterization` | "Convex Splatting authors". (2024). *"diff-convex-rasterization [Computer software]"*. https://github.com/convexsplatting/diff-convex-rasterization | ("Convex Splatting authors", 2024) | referenced in `convex-splatting-codebase-license-2025` | `unverified` |
 | `hbb1-diff-surfel-rasterization` | "Huang, B.". (2024). *"diff-surfel-rasterization [Computer software]"*. https://github.com/hbb1/diff-surfel-rasterization | ("Huang, 2024) | referenced in `inria-derived-splatting-variants-licenses-2026` | `unverified` |
 | `inria-diff-gaussian-rasterization` | "Inria GRAPHDECO research group, & Max Planck Institute for Informatics". (2023). *"diff-gaussian-rasterization [Computer software]"*. https://github.com/graphdeco-inria/diff-gaussian-rasterization | ("Inria GRAPHDECO research group & Max Planck Institute for Informatics", 2023) | referenced in `inria-3d-gaussian-splatting-license-2023` | `unverified` |
 | `inria-simple-knn` | "Kerbl, B.". (2023). *"simple-knn [Computer software]"*. https://gitlab.inria.fr/bkerbl/simple-knn | ("Kerbl, 2023) | referenced in `inria-3d-gaussian-splatting-license-2023` | `unverified` |
+| `opendronemap-odm` | "OpenDroneMap contributors". (2026). *"ODM [Computer software]"*. https://github.com/OpenDroneMap/ODM | ("OpenDroneMap contributors", 2026) | referenced in `openmvs-opendronemap-license-2026` | `unverified` |
 | `nerfstudio-framework` | "The Nerfstudio Team". (2025). *"nerfstudio [Computer software]"*. https://github.com/nerfstudio-project/nerfstudio | ("The Nerfstudio Team", 2025) | referenced in `gsplat-nerfstudio-license-2026` | `unverified` |
 | `hustvl-4dgaussians` | "Wu, G., Yi, T., Fang, J., Xie, L., Zhang, X., Wei, W., Liu, W., Tian, Q., & Wang, X.". (2024). *"4DGaussians [Computer software]"*. https://github.com/hustvl/4DGaussians | ("Wu et al., 2024) | referenced in `inria-derived-splatting-variants-licenses-2026` | `unverified` |
 | `traceguard-2604-03968` | (arXiv 2604.03968). (2026). *TraceGuard: Structured multi-dimensional monitoring*. arXiv:2604.03968. https://arxiv.org/abs/2604.03968 | ((arXiv 2604.03968), 2026) | own node ([`verification-stack`](sources/verification-stack/traceguard-2604-03968.md)) | `agent-verified` ⚠ |
@@ -60,6 +62,7 @@
 | `aifutures-org` | AI Futures Project. (n.d.). *AI Futures Project*. AI Futures Project. https://www.aifutures.org/ (+ /about, blog.aifutures.org) | (AI Futures Project, n.d.) | own node ([`ai-futures`](sources/ai-futures/aifutures-org.md)) | `agent-verified` ⚠ |
 | `airbus-pleiades-imagery-user-guide-2021` | Airbus Defence and Space. (2021). *Pléiades imagery user guide*. Airbus Defence and Space. https://storage.googleapis.com/p-ssp-iep-prod-8ff-strapi-uploads/210415_Airbus_Pleiades_Imagery_user_guide_be12b8f35b/210415_Airbus_Pleiades_Imagery_user_guide_be12b8f35b.pdf | (Airbus Defence and Space, 2021) | own node ([`spatial-data-vendors`](sources/spatial-data-vendors/airbus-pleiades-imagery-user-guide-2021.md)) | `agent-verified` |
 | `airbus-oneatlas-imagery-data-processing-2026` | Airbus Defence and Space. (2026). *OneAtlas imagery and data processing: Optical satellite image processing in the cloud*. https://storage.googleapis.com/p-ssp-iep-prod-8ff-strapi-uploads/Airbus_One_Atlas_White_Paper_29_06_2026_low02_ae76bc6a41/Airbus_One_Atlas_White_Paper_29_06_2026_low02_ae76bc6a41.pdf | (Airbus Defence and Space, 2026) | referenced in `airbus-pleiades-imagery-user-guide-2021` | `agent-verified` |
+| `alicevision-meshroom-license-2026` | AliceVision contributors. (2026). *AliceVision [Computer software]*. GitHub. https://github.com/alicevision/AliceVision | (AliceVision contributors, 2026) | own node ([`reconstruction-methods`](sources/reconstruction-methods/alicevision-meshroom-license-2026.md)) | `agent-verified` |
 | `arc-mad-elk` | Alignment Research Center. (2022). *Mechanistic anomaly detection and ELK*. Alignment Research Center. https://www.alignment.org/blog/mechanistic-anomaly-detection-and-elk/ | (Alignment Research Center, 2022) | own node ([`verification-stack`](sources/verification-stack/arc-mad-elk.md)) | `agent-verified` ⚠ |
 | `amped-authenticate-forensics-tier` | Amped Software. (n.d.). *Amped Authenticate*. Amped Software. https://ampedsoftware.com/authenticate | (Amped Software, n.d.) | own node ([`competitive-landscape`](sources/competitive-landscape/amped-authenticate-forensics-tier.md)) | `agent-verified` ⚠ |
 | `guidewire-synthetic-media-four-pillars-2026` | Anderson, M. T. (2026, January 16). *Combating AI-generated media fraud in insurance claims*. Guidewire. https://www.guidewire.com/resources/blog/industry-trends/combating-ai-generated-media-fraud-in-insurance-claims | (Anderson, 2026) | own node ([`insurance-beachhead`](sources/insurance-beachhead/guidewire-synthetic-media-four-pillars-2026.md)) | `agent-verified` ⚠ |
@@ -300,6 +303,7 @@
 | `post-quantum-transition-anchor-durability` | Moody, D., Perlner, R., Regenscheid, A., Robinson, A., & Cooper, D. (2024). *Transition to post-quantum cryptography standards (Initial Public Draft)*. NIST Internal Report 8547 ipd. National Institute of Standards and Technology. https://nvlpubs.nist.gov/nistpubs/ir/2024/NIST.IR.8547.ipd.pdf | (Moody et al., 2024) | own node ([`verification-stack`](sources/verification-stack/post-quantum-transition-anchor-durability.md)) | `ratified` |
 | `moran-naor-polling-physical-envelopes-2006` | Moran, T., & Naor, M. (2006). *Polling with physical envelopes: A rigorous analysis of a human-centric protocol*. Advances in Cryptology, EUROCRYPT 2006 (Lecture Notes in Computer Science, Vol. 4004). Springer. https://doi.org/10.1007/11761679_7 | (Moran & Naor, 2006) | own node ([`sensor-roots`](sources/sensor-roots/moran-naor-polling-physical-envelopes-2006.md)) | `agent-verified` |
 | `moran-naor-tamper-evident-seals` | Moran, T., & Naor, M. (2010). Basing cryptographic protocols on tamper-evident seals. *Theoretical Computer Science (extended version of ICALP 2005)*. https://talmoran.net/papers/MN10-tamper-evident-full.pdf | (Moran & Naor, 2010) | own node ([`sensor-roots`](sources/sensor-roots/moran-naor-tamper-evident-seals.md)) | `ratified` |
+| `openmvg-license-2026` | Moulon, P., & OpenMVG contributors. (2026). *openMVG [Computer software]*. GitHub. https://github.com/openMVG/openMVG | (Moulon, 2026) | own node ([`reconstruction-methods`](sources/reconstruction-methods/openmvg-license-2026.md)) | `agent-verified` |
 | `own-substrate-design-inputs-2026` | Mysten Labs. (2025). *Walrus: An efficient decentralized storage network (v2.0)*. Mysten Labs. https://docs.wal.app/walrus.pdf | (Mysten Labs, 2025) | own node ([`verification-stack`](sources/verification-stack/own-substrate-design-inputs-2026.md)) | `agent-verified` |
 | `mysten-seal` | Mysten Labs. (n.d.). *Seal documentation*. Mysten Labs. https://docs.sui.io/sui-stack/seal/ | (Mysten Labs, n.d.) | own node ([`verification-stack`](sources/verification-stack/mysten-seal.md)) | `agent-verified` ⚠ |
 | `sui-move` | Mysten Labs. (n.d.). *Sui documentation*. Mysten Labs. https://docs.sui.io/concepts/sui-architecture/consensus | (Mysten Labs, n.d.) | own node ([`verification-stack`](sources/verification-stack/sui-move.md)) | `agent-verified` ⚠ |
@@ -333,6 +337,7 @@
 | `openssf-model-signing-sigstore` | Open Source Security Foundation. (2025, July 23). *Case study: Google secures machine learning models with Sigstore*. Open Source Security Foundation. https://openssf.org/blog/2025/07/23/case-study-google-secures-machine-learning-models-with-sigstore/ | (Open Source Security Foundation, 2025) | own node ([`verification-stack`](sources/verification-stack/openssf-model-signing-sigstore.md)) | `agent-verified` ⚠ |
 | `slsa-for-models` | Open Source Security Foundation. (n.d.). *Supply-chain Levels for Software Artifacts (SLSA)*. Open Source Security Foundation. https://slsa.dev | (Open Source Security Foundation, n.d.) | own node ([`verification-stack`](sources/verification-stack/slsa-for-models.md)) | `agent-verified` ⚠ |
 | `openai-content-provenance-2026` | OpenAI. (2026, May 19). *Advancing content provenance*. OpenAI. https://openai.com/index/advancing-content-provenance/ | (OpenAI, 2026) | own node ([`competitive-landscape`](sources/competitive-landscape/openai-content-provenance-2026.md)) | `agent-verified` ⚠ |
+| `openmvs-opendronemap-license-2026` | OpenMVS authors. (2026). *openMVS [Computer software]*. GitHub. https://github.com/cdcseacave/openMVS | (OpenMVS authors, 2026) | own node ([`reconstruction-methods`](sources/reconstruction-methods/openmvs-opendronemap-license-2026.md)) | `agent-verified` |
 | `osac-2025-n-0022-tls-data-capture-draft-standard` | Organization of Scientific Area Committees for Forensic Science. (2025). *OSAC 2025-N-0022, Standard for terrestrial LiDAR scanner data capture (Draft OSAC proposed standard, Version 1.0)* (OSAC 2025-N-0022). National Institute of Standards and Technology. https://www.nist.gov/system/files/documents/2025/06/25/2025-N-0022_Standard_for_Terrestrial_LiDAR_Scanner_Data_Capture_OPEN%20COMMENT_VERSION_1.0.pdf | (Organization of Scientific Area Committees for Forensic Science, 2025) | own node ([`spatial-data-vendors`](sources/spatial-data-vendors/osac-2025-n-0022-tls-data-capture-draft-standard.md)) | `agent-verified` |
 | `oyama-cis-puf-optee-tampering-2024` | Oyama, T., Hagizaki, M., Okura, S., & Fujino, T. (2024). Implementation of an image tampering detection system with a CMOS image sensor PUF and OP-TEE. *Sensors*, 24, 7121. https://doi.org/10.3390/s24227121 | (Oyama et al., 2024) | own node ([`sensor-roots`](sources/sensor-roots/oyama-cis-puf-optee-tampering-2024.md)) | `agent-verified` |
 | `utility-wmp-asset-data-governance-workshop-2022` | Pacific Gas and Electric Company, & Southern California Edison. (2022, March 10). *2022 wildfire mitigation plan: Asset management & data governance [Workshop presentations]*. Office of Energy Infrastructure Safety. https://efiling.energysafety.ca.gov/eFiling/Getfile.aspx?fileid=52175&shareable=true | (Pacific Gas and Electric Company & Southern California Edison, 2022) | own node ([`wildfire-resilience`](sources/wildfire-resilience/utility-wmp-asset-data-governance-workshop-2022.md)) | `agent-verified` |
@@ -378,6 +383,7 @@
 | `saxena-visual-channel-device-pairing-2006` | Saxena, N., Ekberg, J.-E., Kostiainen, K., & Asokan, N. (2006). *Secure device pairing based on a visual channel*. Cryptology ePrint Archive, Report 2006/050. https://eprint.iacr.org/2006/050.pdf | (Saxena et al., 2006) | own node ([`sensor-roots`](sources/sensor-roots/saxena-visual-channel-device-pairing-2006.md)) | `agent-verified` |
 | `zkmlops-zero-knowledge-auditing-2025` | Scaramuzza, F., Cordeiro Ferreira, R., Quattrocchi, G., Tamburri, D. A., & van den Heuvel, W.-J. (2025, October 30). *Show me you comply... without showing me anything: Zero-knowledge software auditing for AI-enabled systems*. arXiv:2510.26576. https://arxiv.org/abs/2510.26576 | (Scaramuzza et al., 2025) | own node ([`verification-stack`](sources/verification-stack/zkmlops-zero-knowledge-auditing-2025.md)) | `agent-verified` ⚠ |
 | `schmidt-biochar-agriculture-26-meta-analyses-2021` | Schmidt, H.-P., Kammann, C., Hagemann, N., Leifeld, J., Bucheli, T. D., Sánchez Monedero, M. A., & Cayuela, M. L. (2021). Biochar in agriculture – A systematic review of 26 global meta-analyses. *GCB Bioenergy*, 13, 1708–1730. https://doi.org/10.1111/gcbb.12889 | (Schmidt et al., 2021) | own node ([`environmental-mrv`](sources/environmental-mrv/schmidt-biochar-agriculture-26-meta-analyses-2021.md)) | `agent-verified` |
+| `colmap-license-2026` | Schönberger, J. L., & COLMAP contributors. (2026). *COLMAP [Computer software]*. GitHub. https://github.com/colmap/colmap | (Schönberger, 2026) | own node ([`reconstruction-methods`](sources/reconstruction-methods/colmap-license-2026.md)) | `agent-verified` |
 | `shen-sok-semantic-ai-security-ad-2022` | Shen, J., Wang, N., Wan, Z., Luo, Y., Sato, T., Hu, Z., Zhang, X., Guo, S., Zhong, Z., Li, K., Zhao, Z., Qiao, C., & Chen, Q. A. (2022). *SoK: On the semantic AI security in autonomous driving*. arXiv:2203.05314. https://arxiv.org/pdf/2203.05314 | (Shen et al., 2022) | own node ([`remote-sensing-integrity`](sources/remote-sensing-integrity/shen-sok-semantic-ai-security-ad-2022.md)) | `agent-verified` |
 | `shen-drift-with-devil-gps-msf-usenix-2020` | Shen, J., Won, J. Y., Chen, Z., & Chen, Q. A. (2020). Drift with devil: Security of multi-sensor fusion based localization in high-level autonomous driving under GPS spoofing. *Proceedings of the 29th USENIX Security Symposium*, 931-948. https://www.usenix.org/system/files/sec20-shen.pdf | (Shen et al., 2020) | own node ([`remote-sensing-integrity`](sources/remote-sensing-integrity/shen-drift-with-devil-gps-msf-usenix-2020.md)) | `agent-verified` |
 | `shin-illusion-dazzle-lidar-ches-2017` | Shin, H., Kim, D., Kwon, Y., & Kim, Y. (2017). Illusion and dazzle: Adversarial optical channel exploits against lidars for automotive applications. *Cryptographic Hardware and Embedded Systems – CHES 2017 (Lecture Notes in Computer Science, Vol. 10529)*, 445-467. https://doi.org/10.1007/978-3-319-66787-4_22 | (Shin et al., 2017) | own node ([`remote-sensing-integrity`](sources/remote-sensing-integrity/shin-illusion-dazzle-lidar-ches-2017.md)) | `agent-verified` |
@@ -463,7 +469,7 @@
 
 ## Ratification queue
 
-**377 entries are not yet ratified.** Each row names exactly what is missing, so the work can be picked up in any order and by anyone.
+**383 entries are not yet ratified.** Each row names exactly what is missing, so the work can be picked up in any order and by anyone.
 
 **Prioritize by what artifacts actually cite**, not alphabetically.
 
@@ -603,6 +609,8 @@
 | [`ai-labelling-regimes-china-eu-california`](sources/competitive-landscape/ai-labelling-regimes-china-eu-california.md) | `agent-verified` | nothing; needs C.I.C. ratification only |
 | [`airbus-oneatlas-imagery-data-processing-2026`](sources/spatial-data-vendors/airbus-pleiades-imagery-user-guide-2021.md) | `agent-verified` | nothing; needs C.I.C. ratification only |
 | [`airbus-pleiades-imagery-user-guide-2021`](sources/spatial-data-vendors/airbus-pleiades-imagery-user-guide-2021.md) | `agent-verified` | nothing; needs C.I.C. ratification only |
+| [`alicevision-meshroom`](sources/reconstruction-methods/alicevision-meshroom-license-2026.md) | `unverified` | nothing; needs C.I.C. ratification only |
+| [`alicevision-meshroom-license-2026`](sources/reconstruction-methods/alicevision-meshroom-license-2026.md) | `agent-verified` | nothing; needs C.I.C. ratification only |
 | [`all-silicon-optical-puf-cmos-2024`](sources/sensor-roots/all-silicon-optical-puf-cmos-2024.md) | `agent-verified` | nothing; needs C.I.C. ratification only |
 | [`amas-policy-paper-multimedia-authenticity-2025`](sources/standards-and-policy-bodies/amas-policy-paper-multimedia-authenticity-2025.md) | `agent-verified` | nothing; needs C.I.C. ratification only |
 | [`amas-technical-report-standards-landscape-2026`](sources/standards-and-policy-bodies/amas-technical-report-standards-landscape-2026.md) | `agent-verified` | nothing; needs C.I.C. ratification only |
@@ -642,6 +650,7 @@
 | [`claims-handling-liability-and-deterministic-evidence`](sources/insurance-beachhead/claims-handling-liability-and-deterministic-evidence.md) | `unverified` | nothing; needs C.I.C. ratification only |
 | [`cmos-image-sensor-puf`](sources/sensor-roots/cmos-image-sensor-puf.md) | `agent-verified` | nothing; needs C.I.C. ratification only |
 | [`collomosse-three-pillars-provenance-2024`](sources/adversarial-analysis/collomosse-three-pillars-provenance-2024.md) | `agent-verified` | nothing; needs C.I.C. ratification only |
+| [`colmap-license-2026`](sources/reconstruction-methods/colmap-license-2026.md) | `agent-verified` | nothing; needs C.I.C. ratification only |
 | [`convex-splatting-codebase-license-2025`](sources/reconstruction-methods/convex-splatting-codebase-license-2025.md) | `agent-verified` | nothing; needs C.I.C. ratification only |
 | [`convex-splatting-diff-convex-rasterization`](sources/reconstruction-methods/convex-splatting-codebase-license-2025.md) | `unverified` | nothing; needs C.I.C. ratification only |
 | [`cremers-scyther-tool`](sources/sensor-roots/sensopuf-2026.md) | `unverified` | nothing; needs C.I.C. ratification only |
@@ -761,6 +770,9 @@
 | [`nvd-cve-2023-32324`](sources/embodied-agent-compromise/mayoral-vilches-cai-cybersecurity-ai-2025.md) | `agent-verified` | nothing; needs C.I.C. ratification only |
 | [`nvd-cve-2026-27509`](sources/embodied-agent-compromise/laflamme-unitree-go2-rce-cves-2026.md) | `agent-verified` | nothing; needs C.I.C. ratification only |
 | [`nvd-cve-2026-27510`](sources/embodied-agent-compromise/laflamme-unitree-go2-rce-cves-2026.md) | `agent-verified` | nothing; needs C.I.C. ratification only |
+| [`opendronemap-odm`](sources/reconstruction-methods/openmvs-opendronemap-license-2026.md) | `unverified` | nothing; needs C.I.C. ratification only |
+| [`openmvg-license-2026`](sources/reconstruction-methods/openmvg-license-2026.md) | `agent-verified` | nothing; needs C.I.C. ratification only |
+| [`openmvs-opendronemap-license-2026`](sources/reconstruction-methods/openmvs-opendronemap-license-2026.md) | `agent-verified` | nothing; needs C.I.C. ratification only |
 | [`opensplat-license-2026`](sources/reconstruction-methods/opensplat-license-2026.md) | `agent-verified` | nothing; needs C.I.C. ratification only |
 | [`osac-2025-n-0022-tls-data-capture-draft-standard`](sources/spatial-data-vendors/osac-2025-n-0022-tls-data-capture-draft-standard.md) | `agent-verified` | nothing; needs C.I.C. ratification only |
 | [`own-substrate-design-inputs-2026`](sources/verification-stack/own-substrate-design-inputs-2026.md) | `agent-verified` | nothing; needs C.I.C. ratification only |
