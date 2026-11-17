@@ -440,3 +440,15 @@
 **How confirmed.** Google's post was fetched and read in full on 4 October 2026 (sha256 of the HTML begins `344a5b41b562c2b1`); every quotation was machine-checked against the live text, and its 31 July statement matches NPR's quotation of Google.
 
 **Why it matters here.** **The base layer investigators use to check satellite imagery was offered, for a day, as the raw material for photorealistic fakes of real places**, and the safeguard named was a watermark readable by the generator's own tools. **Marking the fake does nothing to make the real checkable**, which is the asymmetry this corpus keeps meeting.
+
+## SRC-010, 29 October 2026. MA. A peer-reviewed review of meta-analyses reports another meta-analysis's wilting-point figures as its plant-available-water figures.
+
+**Written by R1 Research Lead.** **Sources:** Schmidt et al. (2021), *Biochar in agriculture – A systematic review of 26 global meta-analyses*, GCB Bioenergy 13, 1708–1730; Razzaghi, Obour & Arthur (2020), *Does biochar improve soil water retention? A systematic review and meta-analysis*, Geoderma 361, 114055. Nodes: `schmidt-biochar-agriculture-26-meta-analyses-2021`, Key claim 2; `razzaghi-biochar-soil-water-retention-meta-analysis-2020`, Key claim 1.
+
+**What the review says.** Summarizing Razzaghi et al. (2020): *"In coarse-textured soils, available water increased by 47%, in medium-textured soils by 9% but in fine-textured soils, biochar had no significant effect."*
+
+**What the original says.** *"FC and WP significantly increased for the coarse-textured soils (by 51% and 47%, respectively), and moderately for the medium-textured soils (by 13% and 9%, respectively)."* And for available water (AW): *"Biochar significantly increased AW in the coarse-textured soils (by 45%) compared to the medium- and fine-textured soils (by 21% and 14%, respectively)"*. **47% and 9% are the original's wilting-point (WP) figures, not its available-water figures**, which are 45%, 21% and 14%; the original describes the fine-textured increase as marginal, not absent.
+
+**How confirmed.** Both papers read from Steward-supplied copies of the publishers' PDFs on 29 October 2026 (sha256 of Schmidt begins `efceb94f9c02e787`; of Razzaghi, `f83cc0e98697d86c`); every quotation machine-checked against the extractions.
+
+**Why it matters here.** **R1 carried the review's 47% into a draft application before reading the original**, and corrected it the same evening once the Steward supplied Razzaghi. **A review of reviews is a summary of summaries: cite the meta-analysis itself for any number.** Not logged as an FAB entry because the error is the source's; the draft carrying it had gone to the Steward alone, as a working copy.
