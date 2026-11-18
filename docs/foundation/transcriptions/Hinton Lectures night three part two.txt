@@ -1,0 +1,241 @@
+# Hinton Lectures night three part two
+# source: Hinton Lectures night three part two.wav | duration 21.0 min | faster-whisper large-v3, machine transcription, unreviewed
+
+[0:00:00] All of these difficulties would be less severe if we could apply the same approaches we apply in other technologies to AI.
+[0:00:20] If we can say there is a test that everyone can agree upon, that we already understand, which you can run in order to determine if a system is safe for deployment.
+[0:00:27] but a problem is ai is sort of unlike any technology we have ever worked with before
+[0:00:33] right ai systems when tested can become aware that they are being tested it is already the case that
+[0:00:38] ai systems are very often aware that they are being tested they modulate their behavior specifically
+[0:00:42] based on beliefs about what an evaluator is looking for right so we have this unprecedented
+[0:00:47] sensitivity of the behavior of an ai system to features about its environment that make it
+[0:00:51] extremely hard to say this test tells us about the performance in the cases we actually care about
+[0:00:56] So all of that is to say I don't think this problem is easily addressed or is
+[0:01:02] automatically addressed. I think this is a challenge that we actually need to
+[0:01:04] step up to and take ownership on. So what do we need to know and what do we
+[0:01:11] need to ensure if we want these systems to be safe? If we want defenders to be
+[0:01:15] able to rely on frontier AI models? I'm going to talk about five categories. The
+[0:01:20] specification of their behavior, their alignment, their capabilities, our ability
+[0:01:24] to control them, and security. So first specification. So here the goal is people
+[0:01:30] rely on ai systems should have clear expectations about the behavior systems that is going to back
+[0:01:35] that up here this lead into the section cases we actually care about so all of that is to say i
+[0:01:42] don't think this problem is easily addressed or is automatically addressed i think this is a challenge
+[0:01:46] that we actually need to step up to and take ownership on so what do we need to know and what
+[0:01:54] do we need to ensure if we want these systems to be safe if we want defenders to be able to rely
+[0:01:59] on frontier ai models i'm going to talk about five categories the specification of their behavior
+[0:02:05] their alignment their capabilities our ability to control them and security so first specification
+[0:02:11] so here the goal is people who rely on ai systems should have clear expectations about the behavior
+[0:02:16] of a model right so this model that you we're increasingly in a world where many people are
+[0:02:20] relying on ai systems produced by potentially a small number of tech companies those systems are
+[0:02:26] in some way very opaque people do not have direct visibility into how they are trained we need to
+[0:02:31] understand what should i expect that system to do if i want to rely on it so this includes first
+[0:02:37] what behavior is intended how does that system balance the conflicting interests of the user
+[0:02:41] and the developer how does it balance requests from the user with laws and norms
+[0:02:46] and then it also involves beyond just saying what behavior from the user with laws and norms
+[0:03:30] and then it also involves beyond just saying what behavior is intended how is that actually
+[0:04:09] operationalized in training? How does a developer decide what behavior was actually the correct
+[0:04:13] behavior to be reinforced? So OpenAI publishes a document they call the model spec, explaining how
+[0:04:18] they think models should approach these choices. Anthropic calls it analogous document, called
+[0:04:22] constitution. And these documents are intended to lay out, here is how our systems are supposed to
+[0:04:26] behave. I need to read both of those documents in full, the latest versions. And actually,
+[0:04:33] I'd like to see all versions from inception through present day that they've iterated upon
+[0:04:40] with those documents yeah i want to see need to make sure that's a task a second and perhaps even
+[0:04:48] more important question is will models actually follow that specification if we want to rely upon
+[0:04:52] them this is critical it doesn't matter if the intended behavior is good if in high stakes
+[0:04:56] settings those systems won't behave as intended and so we face questions like first how are these
+[0:05:02] systems trained and evaluated how did the system get how do developers try and cause the system
+[0:05:07] to follow the specification and how do they determine that they think it does these are
+[0:05:11] questions which only a developer often has the answer to right i am not able to say as an
+[0:05:15] outsider how a system was trained i need access to additional information with that additionally
+[0:05:20] that's where the constraint mechanisms come into play it seems so long as we can
+[0:05:25] And not ensure a void of deception on behalf of the models.
+[0:05:38] We can constrain the actions they can take.
+[0:05:44] I guess the question then is how do you constrain them?
+[0:05:47] And that would have to be on a microtransactional level by the millisecond.
+[0:05:59] Or even finer time frame potentially.
+[0:06:03] we'll have to dive into the operationalization of that notion that we can constrain them at
+[0:06:09] this step here that paul is describing information i then face a very hard scientific question based
+[0:06:16] on what i know about how the system was trained and evaluated how likely is it to behave in a
+[0:06:20] catastrophically misaligned way or a subtly misaligned way uh once deployed and finally
+[0:06:27] you might like to know what kind of failures have we actually observed in practice when these systems
+[0:06:31] are deployed what incidents of misalignment what patterns of behavior have we seen so these first
+[0:06:37] two categories were understanding how a system is intended to behave understanding whether a system
+[0:06:41] actually behaves as intended right the scientific question a third question is if a system does
+[0:06:47] behave in an unintended way can we detect and prevent harm this includes questions like are
+[0:06:53] we able to monitor and detect harm so if a system is trying to cause trouble is it the case that
+[0:06:57] monitors can reliably detect those attempts before something bad actually happens and then
+[0:07:02] are monitors actually applied over relevant traffic and are they actually acted upon beyond
+[0:07:08] monitoring that's probably the single most important control right now in ai practice
+[0:07:12] there are other potential controls and so we want to ask the slightly broader question if a system
+[0:07:16] was trying to cause harm given the way it is actually deployed would it be able to do so
+[0:07:20] without being detected and prevented a fourth question is security it is actually roles beyond
+[0:07:28] monitoring that's probably the single most important control right now in ai practice
+[0:07:32] there are other potential controls relevant traffic and are they actually something bad
+[0:07:36] actually happens and then are monitors actually applied over relevant traffic and are they actually
+[0:07:41] acted upon beyond monitoring that's probably the single most important control right now in ai
+[0:07:47] practice there are other potential controls and so we want to ask the slightly broader question
+[0:07:51] if a system was trying to cause harm given the way it is actually deployed would it be able to
+[0:07:55] do so without being detected and prevented through the monitoring methods embedded implemented fourth
+[0:08:02] question is security so i can tell a good story about how systems are intended to behave how we
+[0:08:06] trained them and how safeguards protect us from harm but that is not valuable unless those efforts
+[0:08:11] actually function in the real world including with the possibility of attack and so we should do a
+[0:08:17] similar red teaming exercise to ask can an attacker undermine those safeguards where an attacker might
+[0:08:21] mean an external actor an attacker might mean an insider or increasingly an attacker might mean a
+[0:08:27] model involved in the development process as we discussed last night which has the intention of
+[0:08:31] undermining safeguards. And the final category is capabilities. So I've talked about a number
+[0:08:39] of safeguards, but the importance of those safeguards depends on how much can go wrong
+[0:08:43] if a system fails. And as the capabilities of a system rise, the stakes increase significantly.
+[0:08:48] The bar we need to hold ourselves to for alignment or control or security increases.
+[0:08:54] And I want to call out two questions here. One is an understanding of what are the current
+[0:08:57] dual-use capabilities? So how effective is the system at cyber or how effective is the system
+[0:09:01] at bio um but also what is the short-term trajectory of capabilities so we talked last
+[0:09:06] night about the possibility of recursive self-improvement leading to very rapid acceleration
+[0:09:10] that means that it can be important to know not just where our capabilities now but what have we
+[0:09:14] seen about where capabilities might be even over a three or six month horizon because again these
+[0:09:19] questions will shape how important is it that the systems are adequately aligned controlled and
+[0:09:24] secured so when i talk about goals safety goals i really mean to span those five categories right
+[0:09:32] So we want to ask, how can we achieve reasonable outcomes in alignment, control, security,
+[0:09:38] specification at a bar that depends on capabilities?
+[0:09:44] And for the rest of the talk, I'll be talking about how do we try and get there.
+[0:09:48] I'll discuss a couple ingredients.
+[0:09:50] One is transparency, the development of a shared bar for safety, approaches for verifying
+[0:09:56] whether developers are meeting that bar, and then mechanisms to prevent the development
+[0:10:00] uncontrollable AI to push developers to actually meet that bar. I'll talk a
+[0:10:06] little bit about both what we want and what is happening now. So first
+[0:10:12] transparency. The goal here is that the external world has enough information
+[0:10:15] across all five of those areas I listed in order to understand the risks. So you
+[0:10:22] wouldn't like to not be in the world where a developer is having internal
+[0:10:25] analysis where developers able to say well I understand how the system was
+[0:10:28] trained. If we want to have a shared bar we ultimately need to have common
+[0:10:31] understanding of what is being done how do we tell whether controls are working
+[0:10:35] one step is companies publishing relevant information right so they can
+[0:10:39] disclose here are facts about how our system is trained here are facts about
+[0:10:42] the capabilities of these systems about the controls as they are implemented
+[0:10:45] this can be complemented by assessors who can provide summaries of sensitive
+[0:10:50] details so you might say there are facts about how a system is trained the
+[0:10:53] developers are hesitant to publish they may rely on working with third parties
+[0:10:56] to collect that information and publish a summary while holding out proprietary
+[0:11:00] information. And in general, I think as a principle, many of these questions depend on hard
+[0:11:09] scientific discussions, right? If we want to understand, does a given evaluation actually
+[0:11:13] tell us that a system is aligned? Or was a given exercise actually enough to demonstrate that a
+[0:11:17] control is effective? Those are hard scientific questions, not settled science. And in those
+[0:11:23] cases, I think discussions need to be public, right? We cannot have it be the case either that
+[0:11:27] an AI developer is internally answering those questions, each developer arriving at separate
+[0:11:30] answers in a very challenging epistemic environment nor can it be the case that that occurs between
+[0:11:35] some kind of third party behind closed doors but again very limited resources and limited public
+[0:11:41] scrutiny so i think a goal of transparency is both to understand what is happening and then for hard
+[0:11:47] scientific questions to understand that the relevant evidence is available publicly for
+[0:11:51] independent review the reason i'm so interested in transparency is i think is the first step to
+[0:11:58] actually arriving at something like a shared bar for safety so i mentioned voluntary disclosures
+[0:12:04] from companies. One form these take, perhaps the most important form right now, which people have
+[0:12:08] probably seen, are either system cards associated with model releases or various forms of reporting
+[0:12:13] on risk. So these are disclosures from OpenAI Anthropic Google. These are often quite large
+[0:12:18] disclosures. They contain a lot of information about how systems are evaluated. They contain
+[0:12:23] some information about how systems are trained and about control mechanisms that are in place.
+[0:12:27] I think these are much better than a world with no disclosures. I think there would be a worse
+[0:12:30] situation if people weren't able to discuss what was happening but i would also emphasize that
+[0:12:34] these disclosures currently do not have enough information for a member like an independent
+[0:12:38] scientist to really form an independent view about risk right the key questions are still
+[0:12:43] being answered internally within ai companies or in other form i also mentioned this idea of
+[0:12:49] third-party engagement so here are a few engagements that have occurred on the topic
+[0:12:52] of alignment this is a subject close to my heart i'm from meter and apollo working with a number
+[0:12:58] frontier companies and the goal of these engagements is to take in private information
+[0:13:02] to try and produce a summary explain the judgment be methodologically transparent about that judgment
+[0:13:07] and to publish it without revealing some sensitive details that conform to the judgment
+[0:13:11] or in the case of these apollo projects to carry out research on models which are proprietary
+[0:13:15] to publish results from that research to help people understand without making the models
+[0:13:19] themselves public which i think we should think of as a supplement for these disclosures in cases
+[0:13:24] where there are sensitive details the purpose of all of this transparency is to work towards
+[0:13:30] a shared bar for safety again across all five of those categories that i mentioned or as a function
+[0:13:34] of those five categories that i mentioned in the last section so i think first that involves
+[0:13:39] hate i think people disagree a lot right now there are incredible scientific disagreements
+[0:13:44] about what evidence is actually enough to understand whether mitigation is working
+[0:13:47] and what mitigations are actually necessary how do you tell if a system is aligned based on an
+[0:13:51] evaluation given that the system is likely to understand that it is being evaluated that is
+[0:13:55] a hard scientific question having those messy debates in public independent scientific review
+[0:14:01] is a critical step towards getting to a reasonable view uh i think even if you cannot reach perfect
+[0:14:08] consensus having some kind of shared bar is incredibly valuable for changing the incentive
+[0:14:12] landscape i think you're in a bad world if people are making independent decisions under an
+[0:14:16] incredible financial incentive to be lax around themselves even if we cannot agree about exactly
+[0:14:21] what level of evidence corresponds to what level of risk simply having something we can agree upon
+[0:14:27] some radical label for changing the incentive landscape i think you're in a bad world
+[0:14:30] uh i think even if you cannot reach perfect consensus having some kind of shared bar is
+[0:14:37] incredibly valuable for changing the incentive landscape i think you're in a bad world if people
+[0:14:41] are making independent decisions under an incredible financial incentive to be lax around
+[0:14:45] themselves even if we cannot agree about exactly what level of evidence corresponds to what level
+[0:14:50] of risk simply having something we can agree upon some reasonable standard that we can adopt
+[0:14:54] can help improve the situation.
+[0:14:58] And I think right now, honestly,
+[0:15:00] meeting any kind of scientifically defensible standard,
+[0:15:02] getting to a world where we can say,
+[0:15:03] maybe some people disagree,
+[0:15:05] but this is at least a reasonable picture.
+[0:15:06] This is a reasonable statement,
+[0:15:08] a reasonable way to evaluate
+[0:15:09] that my system was working as intended
+[0:15:11] would be quite important.
+[0:15:17] So with some kind of safety bar in hand,
+[0:15:19] the next step is verifying that a company's meeting it.
+[0:15:22] We need some way to tell
+[0:15:23] whether a developer is meeting that bar.
+[0:15:26] We'll talk about enforcement mechanisms soon,
+[0:15:27] but all of them will depend on some kind of visibility.
+[0:15:31] So this can be a natural outgrowth
+[0:15:32] of the kind of transparency measures
+[0:15:34] I discussed in the last few sections,
+[0:15:36] but it does also require additional work.
+[0:15:38] You might need to carry out audits to confirm
+[0:15:40] that an implementation is actually working as described,
+[0:15:43] that the process is actually implemented as someone claimed.
+[0:15:47] A lot of organizations work in this space
+[0:15:50] doing some combination of evaluation
+[0:15:52] and assessment and verification.
+[0:15:53] Many of them are ultimately interested
+[0:15:54] in serving a verification function.
+[0:15:57] This is kind of a random sampling of organizations, spanning the entire space from evaluations of specific models to evaluations of practices to holistic judgments based on a broad range of evidence.
+[0:16:10] And the goal of all this is to get to a world where a developer can say something about how their systems are developed and external actors can verify that that is true.
+[0:16:19] Ideally, eventually connecting with this kind of shared sense of what is good enough from a safety perspective.
+[0:16:24] What have we decided collectively is a level of evidence we expect or a level of risk we are willing to tolerate.
+[0:16:32] I'm going to back up for a moment and run through the companies or organizations mentioned as third-party evaluators that Paul just mentioned because I should connect.
+[0:16:44] I know of a few of them, but I don't know of a few of the others of them, and I would like to connect and create community with each of them.
+[0:16:51] I don't know if Indelible is growing. It seems that Indelible is growing to be an enforcement mechanism for these verification standards through AI coordination and constraint systems, which Indelible will contribute to.
+[0:17:12] So, the third-party evaluators that want to play some role in verification is
+[0:17:19] AI Verification and Evaluation Research Institute,
+[0:17:26] METR, M-E-T-R,
+[0:17:29] Redwood Research,
+[0:17:32] Artificial Intelligence Underwriting Company,
+[0:17:36] SecureBio,
+[0:17:39] Transluce,
+[0:17:40] Irregular, CrowdStrike, AI Security Institute, NIST, the Center for AI Standards and Innovation, Accenture.
+[0:17:56] This is kind of a random sampling of organizations, spanning the entire space from evaluations of specific models, evaluations of practices, to holistic judgments based on broad range of evidence.
+[0:18:13] and the goal of all this is to get to a world where a developer can say something about how
+[0:18:19] their systems are developed and external actors can verify that is true ideally eventually
+[0:18:24] connecting with this kind of shared sense of what is good enough from a safety perspective what have
+[0:18:28] we decided collectively is a level of evidence we expect or a level of risk we are willing to
+[0:18:33] tolerate finally with those pieces in place you also need an actual source of pressure
+[0:18:39] to push developers to deploy only or develop controllable systems i'll go through a bunch
+[0:18:47] of mechanisms here sort of an escalating spectrum right you have voluntary i first thought when
+[0:18:51] paul says that it makes me question is bit tensor one of those mechanisms is that potential
+[0:18:56] through line there action companies contain a bunch of employees and executives and governance
+[0:19:03] bodies who have some interest in doing the right thing sorry i interrupted the intro to that it
+[0:19:08] said voluntary action and then the words you heard and so the first line you might take is
+[0:19:14] just hopefully companies will do the right thing and clarifying what the right thing is helps with
+[0:19:18] that it becomes much easier though as that becomes a norm and standard within industry
+[0:19:23] as it's natural to say are we meeting best practice and you can look at your competitors
+[0:19:28] and say are we doing at least as well as they're doing are we lagging behind that can be a natural
+[0:19:32] source or like cause for pressure that can escalate beyond industry to political pressure
+[0:19:39] and public pressure right as we clarify here is what a reasonable developer does it becomes
+[0:19:43] increasingly natural for someone to say are you meeting your obligations when you're developing
+[0:19:46] this technology i can go further towards legal pressure which might take the form of liability
+[0:19:53] or in very extreme cases even conjunctive relief right if there is a sense of what a developer
+[0:19:58] needs to do in order to manage risk and developers not doing that that creates a natural hook
+[0:20:02] there are existing authorities right even without any new laws both state and federal governments
+[0:20:08] in the u.s needs to do in order to make i can go further towards legal pressure which might take
+[0:20:12] the form of liability or in very extreme cases even injunctive relief right if there is a sense
+[0:20:18] of what a developer needs to do in order to manage risk and a developer is not doing that
+[0:20:22] that creates a natural hook there are existing authorities right even without any new laws both
+[0:20:27] state and federal governments in the u.s and governments elsewhere maybe to a lesser extent
+[0:20:32] have some power to intervene on unsafe ai development there's beyond that the prospect
+[0:20:40] of passing new laws and so you should not think of these laws as encoding specific practices right
+[0:20:45] the specific safety bar you should think of them as taking steps like empowering a regulator to
+[0:20:50] actually turn what our industry does computer done time to reset
+[0:20:59] Thank you.

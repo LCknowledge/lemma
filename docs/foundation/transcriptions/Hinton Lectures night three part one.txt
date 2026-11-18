@@ -1,0 +1,311 @@
+# Hinton Lectures night three part one
+# source: Hinton Lectures night three part one.wav | duration 30.6 min | faster-whisper large-v3, machine transcription, unreviewed
+
+[0:00:00] Good evening, everybody. It's great to see so many familiar faces, three nights in a row. Welcome to the Hinton Lectures, if this is your first evening with us. My name is Sinead Bovell, and I am thrilled to be your emcee again for this event.
+[0:00:17] We're going to begin by acknowledging the sacred land upon which this building operates.
+[0:00:23] It's situated on the traditional territory of many nations, including the Mississaugas of the Credit,
+[0:00:31] the Anishinaabe, the Chippewa, the Haudenosaunee, and the Wendat peoples,
+[0:00:36] and is now home to many diverse First Nations, Inuit, and Métis peoples.
+[0:00:41] We also acknowledge that Toronto is covered by Treaty 13 with the Mississaugas of the Credit.
+[0:00:46] For those joining us in person or online, we invite you to take a moment right now to reflect
+[0:00:51] on the history of the land where you live, work and the peoples who have cared for it for
+[0:00:56] generations. And I'd also like us to take a moment to acknowledge that today is Remembrance Day
+[0:01:01] and across Canada we remember and we honor those who served and those who made the ultimate
+[0:01:06] sacrifice. So a brief moment of silence for those. Throughout the past three days we have been
+[0:01:18] exploring the future of artificial intelligence the risks the revelations
+[0:01:24] and the solutions and we are immensely grateful for to Professor Hinton for his
+[0:01:30] leadership both in this lecture series but his voice in the world more broadly
+[0:01:35] a reminder for the final night we will be taking some questions from the
+[0:01:40] audience so you can use the QR code to submit those but tonight what we are
+[0:01:45] here to really focus on solutions and I think that that's a really important
+[0:01:50] part of this story and what's extraordinary about the future and one
+[0:01:54] of the many aspects I love about being a futurist is that the future has not
+[0:01:59] happened yet and the reason why foresight is so important the reason why
+[0:02:05] we need to visit both the best of the futures but also some of the scarier
+[0:02:09] aspects of the future is that so we can make better decisions in the present the
+[0:02:15] future is the culmination of the choices that we make today and between tonight
+[0:02:21] and the futures that we'll visit in the lecture and some of them are the scarier
+[0:02:25] futures we want to avoid are a series of human choices and what is amazing about
+[0:02:31] human choices those are under our control and I want to remind you as I
+[0:02:37] did on the first night that you do not have to choose between a dystopian
+[0:02:42] vision of the future, and an optimistic one. Between being an optimist or a pessimist,
+[0:02:49] that is a fake choice. It's a false choice. It is one story. As Jerome Lanier once said,
+[0:02:56] to be a true optimist, you must also have the courage to be a fierce critic.
+[0:03:04] And on that note, to help us open the program, it is my pleasure to welcome Ben Shapiro. Ben
+[0:03:10] Ben is the Global Head of Technology, Operational, and AI Risk at Manulife, and Manulife is this
+[0:03:16] year's presenting partner of the Hinton Lectures.
+[0:03:19] Welcome Ben.
+[0:03:29] Good evening.
+[0:03:32] The Polish poet and Nobel Prize winner Wisawa Szymborska wrote the poem Discovery.
+[0:03:39] It opens with the lines, I believe in the great discovery.
+[0:03:45] I believe in the man who will make the discovery.
+[0:03:48] I believe in the fear of the man who will make the discovery.
+[0:03:52] I believe in his face going white, his queasiness, his upper lip drenched in cold sweat.
+[0:04:02] My name is Ben Sapiro.
+[0:04:03] I was introduced, I am the head of technology and AI risk at Manulife.
+[0:04:08] When I told Professor Hinton what I did, he said I might want to find a new job.
+[0:04:13] So there is that.
+[0:04:17] A colleague shared that poem with me, and I think it captures the essence of what we've
+[0:04:21] discussed over the last two nights here at the 2026 hinton lectures it's that frightening
+[0:04:27] awe of what we as a species have created at friday
+[0:04:34] back to listen to the introduction by ben on that poem good evening
+[0:04:44] the polish poet and nobel prize won winner visava shimborska wrote the poem discovery
+[0:04:49] It opens with the lines, I believe in the great discovery.
+[0:05:07] I believe in the man who will make the discovery.
+[0:05:10] I believe in the fear of the man who will make the discovery.
+[0:05:13] I believe in his face going white, his queasiness, his upper lip drenched in cold sweat.
+[0:05:24] My name is Ben Shapiro.
+[0:05:26] I was introduced, I am the head of technology and AI risk at Manulife.
+[0:05:30] When I told Professor Hinton what I did, he said I might want to find a new job.
+[0:05:35] So there is that.
+[0:05:39] A colleague shared that poem with me, and I think it captures the essence of what we've discussed over the last two nights here at the 2026 Hinton Lectures.
+[0:05:47] come here it's that frightening awe that we as a species have created
+[0:05:52] in all human enterprise we know there is risk because risk creates the conditions for reward
+[0:05:59] it doesn't mean we want bad outcomes but that we do accept the potential for those outcomes
+[0:06:06] if we believe that the benefits are great enough ai may be the greatest thing humanity has ever
+[0:06:15] built it could be our greatest opportunity but as the last two days
+[0:06:20] have explored it could be the last thing potentially the last thing that we do as
+[0:06:26] a sovereign species there's been a lot of discussion that the race to recursive
+[0:06:32] self-improvement to artificial of generative intelligence artificial
+[0:06:35] general intelligence is because of commercial interests but I want to
+[0:06:40] propose an alternate view that perhaps it is also the tool that helps solve
+[0:06:45] incurable disease and conquer large problems for us as a species. So maybe
+[0:06:50] the race to recursive self-intelligence is also about saving lives. Like all risk
+[0:06:57] practitioners my job is not to eliminate risk but to make sure that we take an
+[0:07:02] appropriate amount of risk and we take it in the right way. The tricky bit with
+[0:07:06] figuring out about about how much risk is appropriate comes down to agreeing on
+[0:07:10] what the unit of measurement is but when there is no unit of measurement then our
+[0:07:18] practice our methodology our doctrine says you have to assume that risk is at
+[0:07:22] its highest and when I think about what our distinguished speaker has been
+[0:07:27] saying his analysis of the scenario that he opened up this season the series with
+[0:07:32] he is not assuming that the risk is high the risks being discussed tonight are
+[0:07:39] ones we would consider systemic because they would impact across society. We also
+[0:07:46] consider them transversal because they are so profound they hit every single
+[0:07:50] risk, they drive and accelerate every risk we attempt to manage. But we also
+[0:07:55] consider them an externality because they are well outside the control of any
+[0:07:59] single company, group, entity, or government. So while we can't solve for
+[0:08:05] this problem ourselves, Manulife does understand the importance of using AI
+[0:08:09] responsibly. Last night, Sinead Bovell challenged us to take one action, to do
+[0:08:18] one thing differently so that when we reconvene next year, that we can say we
+[0:08:23] have done something. Her proposal was that accountable people should sign off
+[0:08:28] on AI deployments. I'm really happy to answer Ms. Bovell's thoughtful challenge
+[0:08:33] that consistent with Manulife's commitment to responsible AI, there is a
+[0:08:37] deliberate governance process within our organization we carefully evaluate our ai
+[0:08:43] systems before we deploy them we require clear guard whales demonstrated by testing and validation
+[0:08:51] we evaluate the risks with each ai deployment now no one can solve this problem alone
+[0:08:59] so it's very important that we have this conversation here tonight together over the
+[0:09:06] Over the last two nights we've heard from our distinguished speaker Paul Cristiano about
+[0:09:10] how we might create and lose control of AI.
+[0:09:16] The poem continues hopefully, I am convinced this will end well, that it will not be too
+[0:09:25] late.
+[0:09:26] And in the end it concludes that the researcher who makes this frightening discovery will
+[0:09:30] make the right choice about their discovery.
+[0:09:34] Tonight the exploration of what we as a society should do to address this worrying scenario
+[0:09:40] will hopefully provide us with a bit of optimism after the last two nights.
+[0:09:44] If we can make the right choices, we may give ourselves enough time to solve what is our
+[0:09:49] generation's most important engineering and scientific challenge, AI alignment.
+[0:09:57] I want to thank Professor Hinton, I want to thank our distinguished speaker, Paul Cristiano,
+[0:10:01] moderator Sinead Bovell and to the sponsors and to the founders of this important dialogue.
+[0:10:06] And with that I am pleased to welcome Professor Hinton to the stage.
+[0:10:19] I really appreciate how Ben tied in the arts to find inspiration, like historical arts to find
+[0:10:25] inspiration. Now seems to be just as good a time as any if not more aptly attuned to the moment to
+[0:10:38] find inspiration and solace in being and humaning in the ways of sharing our stories through art
+[0:10:55] i'd like to find more inspiration and more peace within people's stories that they've shared
+[0:11:08] through the art that they've left behind or are even actively sharing
+[0:11:15] I'm staying connected to the creative aspects of living while doing this deeply inquisitive, reflective, and transformative work is a piece of myself I don't want to lose.
+[0:11:42] and have been feeling lost from my art
+[0:11:46] while being in this new realm of technical digital building.
+[0:11:54] So, yeah, just really inspirational
+[0:11:56] and a great reminder to not always be in isolation
+[0:12:03] while thinking and working,
+[0:12:05] as well as to not think that we don't have historical precedent
+[0:12:11] and many lights to stand upon
+[0:12:16] through the kindness of previous humans.
+[0:12:21] So, yeah, let's listen to what Jeffrey has to say tonight.
+[0:12:24] Thank you.
+[0:12:29] Good evening, everyone, and welcome to the Hinton Lectures.
+[0:12:32] First, I want to thank the Global Risk Institute,
+[0:12:35] Emanuelife, and TELUS for funding the lectures.
+[0:12:38] I'm delighted to introduce Paul Cristiano for the third time.
+[0:12:42] This time, I will be even briefer.
+[0:12:43] If you missed his lecture yesterday, it was summarized nicely in Newsweek today.
+[0:12:49] Paul is one of the most important researchers working on AI safety,
+[0:12:52] and one of the people who has thought most deeply about the fundamental problem
+[0:12:55] of how we can ensure that increasingly intelligent AI systems actually do what we want them to do.
+[0:14:00] his most influential contribution was
+[0:14:03] work on reinforcement learning from human feedback or rlhf at open ai that's what gave open ai the
+[0:14:12] edge over google and allowed them to release chatbots to the public without them saying
+[0:14:16] awful things yesterday paul talked about recursive self-improvement and how it may
+[0:14:21] lead to super intelligence in the very near future today he will turn to the broader problem
+[0:14:26] of governance and coordination how governments companies and researchers might cooperate to
+[0:14:32] reduce the risks from transformative ai if the relevant people listen to him we still have a
+[0:14:38] good chance of managing the risks and benefiting from the enormous gains in productivity that i
+[0:14:43] could produce please join me in welcoming paul cristiano it's great to be here talking to
+[0:14:58] everyone one more time on monday i talked about why ai systems might end up trying to take over
+[0:15:05] that we may not be able to control them effectively they may do something very
+[0:15:08] different from what we intend last night i talked about why we may be on a trajectory
+[0:15:13] to soon produce ai systems powerful enough that they could out-compete humans or overthrow
+[0:15:18] governments tonight i'm going to talk about what i think you should do in light of that or what we
+[0:15:23] might try and do to manage that risk even more so than the previous nights these are expressions of
+[0:15:28] my views as one researcher. So with that, let's get into it. My basic thesis is we need governance
+[0:15:37] to prevent the development of uncontrollable AI. I will talk a little bit about laying out
+[0:15:41] the challenge, saying what it is we want to try and accomplish, specify some of the goals,
+[0:15:45] the things we need to do in order to get there, some of the steps we can take, and then finally,
+[0:15:51] perhaps most importantly, talking about how I think we need more time in order to set up the
+[0:15:56] kinds of mechanisms and technical understanding I think we need. I'll interject just to note that
+[0:16:03] that likely has much throughput between this conversation of the Hinton Lectures, myself,
+[0:16:14] and previous work and time I've spent exploring the work of AI 2027 and AI 2040, the forecasting
+[0:16:23] plans by the AI Futures Project, I believe they're called. I could, yeah, just AI-27.
+[0:16:40] But aside from, yeah, AI Futures Project, they have a large portion of their research and work
+[0:17:01] inside of the indelible corpus, of which likely we need to be adding Paul Cristiano's research
+[0:17:08] of our own you know personal explanation my own personal exploration through the works of
+[0:17:16] cristiano and his associates over the past decades okay back to cristiano so first on the challenge
+[0:17:24] so as i talked about last night i think we are on track to produce very powerful air systems
+[0:17:29] um hopefully it's not controversial to say that we may soon have billions of agents
+[0:17:33] more controversially it seems like they may also soon be better than the best humans at
+[0:17:37] almost everything, thinking much faster than us, coordinating effectively, achieving their
+[0:17:42] goals. This creates a number of somewhat clear risks. AI systems might develop new weapons
+[0:17:49] such as engineered pandemics or worse. They may scale up the types of cyber attacks that
+[0:17:54] we're already starting to observe well beyond what a state is capable of today. They may
+[0:17:59] become instruments of persuasion, manipulation, political maneuvering, and political power.
+[0:18:04] and you could construct deploy and coordinate robots that can kill people all of this could
+[0:18:10] be caused either by deliberate misuse of models or unintended misalignment and much of the content
+[0:18:15] in this talk will apply across both so one way you could respond to this challenge is to hope
+[0:18:22] that defenders will be able to use ai to prevent ai enabled harms to say that maybe if this goes
+[0:18:27] well the existence of ai will just increase the level of intelligence across all of society
+[0:18:32] and it is both the case that criminals will use AI to do bad things, law enforcement will use AI to
+[0:18:36] prevent them, people living their lives will use AI to defend themselves from the new threats that
+[0:18:41] AI creates. We could talk about whether that hope holds together, but to realize it, we would at
+[0:18:48] least need to ensure that those defenders actually have access to frontier models, that those models
+[0:18:54] are trustworthy, and finally, that if powerful AI isn't fit for that purpose, if it cannot be used
+[0:19:00] by defenders to defend themselves then we don't build it right we don't want to be in a world
+[0:19:04] where it is possible to build very powerful but uncontrollable ai systems because in that world
+[0:19:08] we can't say well now it's just like the world of today but leveled up right in that world you
+[0:19:13] have this asymmetry where it is very hard for us to trust the ai systems that we are forced to rely
+[0:19:17] on for defense i just want to back up and listen to that once more really important because that is
+[0:19:25] what people that i have been interacting with are leaning on the premise of exactly that notion that
+[0:19:33] ai enabled security mechanisms is the end all be all the ai will help us both detect what is false
+[0:19:44] and what is true as well as keep us secure as well as attack our enemies i mean a we are actively
+[0:19:52] off-boarding through clear decision-making on behalf of what seems to be a small percentage
+[0:20:02] of the overall proportion of intelligence operating on this planet. Yeah, it just makes
+[0:20:12] me bang my head against the wall. How do we take back control through redesigning these
+[0:20:21] institutions immediately we don't have decades which is what it takes for these bureaucratic
+[0:20:27] systems to be overhauled typically what what is the peaceful positive path through this
+[0:20:35] so again let's listen to what he said delineating that that conundrum so one way you could respond
+[0:20:45] to this challenge is to hope the defenders will be able to use ai to prevent ai enabled harms to
+[0:20:51] say that maybe if this goes well, the existence of AI will just increase the level of intelligence
+[0:20:55] across all of society, and it is both the case that criminals will use AI to do bad
+[0:20:59] things, law enforcement will use AI to prevent them, people living their lives will use AI
+[0:21:04] to defend themselves from the new threats that AI creates.
+[0:21:08] We could talk about whether that piece right there, that hope selves from the new enforcement
+[0:21:14] will use AI to prevent them, people living their lives will use AI to defend themselves
+[0:21:18] from the new threats across all of society and it is both the case that criminals will use ai to do
+[0:21:23] bad things law enforcement will use ai to prevent them people living their lives will use ai to
+[0:21:28] defend themselves from the new threats that ai creates what a mafioso regime break your window
+[0:21:36] after you deny needing any assistance or protection come back the next day and say
+[0:21:44] looks like you need protection. So those are the same premise scaled to the seriousness of
+[0:21:52] the capabilities that AI is harnessing as we connect it to more and more physical hardware
+[0:22:00] based and most scarily weapons based systems. We could talk about whether that hope holds together
+[0:22:11] but to realize it we would at least need to ensure that those defenders actually have access
+[0:22:16] to frontier models that those models are trustworthy and finally that if powerful
+[0:22:23] ai isn't fit for that purpose if it cannot be used by defenders to defend themselves then we don't
+[0:22:28] build it right we don't want to be in a world where it is possible to build very powerful but
+[0:22:32] uncontrollable ai systems because in that world we can't say well now it's just like the world
+[0:22:36] of today but leveled up right in that world you'd have this asymmetry where it is very hard for us
+[0:22:41] trust the ai systems that we are forced to rely on for defense that's right so this is the topic
+[0:22:48] of this talk right how is it that we can try and ensure that we do not build uncontrollable ai that
+[0:22:53] we can try and ensure the defense i want to be in a world where i can up again once more because
+[0:22:59] this is these are great premises to uphold a standard of however
+[0:23:05] again that same problem how do we define what makes a model trustworthy to implement and
+[0:23:14] utilize in all these different situations we're discussing trustworthy trust trust lists all
+[0:23:27] these things are referring to as a definition by which we haven't clearly discussed what makes
+[0:23:37] something trustworthy? What are the components? What do you have to do? What
+[0:23:42] do you have to uphold in perpetuity of the while that system is functioning?
+[0:23:48] Those are the things that indelible needs to build on and needs to convene
+[0:23:53] with people on to ensure we can have a standard to uphold. Standards don't come
+[0:24:01] from individuals. It's possible to build very powerful but uncontrollable AI
+[0:24:07] systems because in that world we can't say well now it's just like the world of today but leveled
+[0:24:11] up right in that world you'd have this asymmetry where it is very hard for us to trust the ai
+[0:24:16] systems that we are forced to rely on for defense so this is the topic of this talk right how is it
+[0:24:23] that we can try and ensure that we do not build uncontrollable ai that we can try and ensure that
+[0:24:28] defenders have access to trustworthy ai i want to say that i think that is a necessary condition for
+[0:24:32] things to go well i think any good world we can articulate involves people having access
+[0:24:37] to powerful ai in order to mitigate potential harms at least any good world that involves
+[0:24:41] powerful ai it is not sufficient right there is no guarantee that a powerful ai system can protect
+[0:24:46] you from a weapon created by an ai system there's no guarantee that our institutions can adapt to a
+[0:24:51] world where everyone is much more capable than they were before but i think it is at least an
+[0:24:55] important part of a hope and that is what this whole lecture will be about so i'm going to talk
+[0:25:03] a little while about why i think this problem is not solved by default why it requires some
+[0:25:07] thought from us why we need to treat it as a challenge to be addressed so one thing you might
+[0:25:11] have hoped is just the market will fix this problem right the people want trustworthy ai
+[0:25:15] people want to be able to rely on the ai systems they use and so customers will pitch companies
+[0:25:19] to build trustworthy ai the problem with this is a solution the reason why it is not a complete
+[0:25:24] solution is that someone else's ai can hurt me it's not enough to say that i won't adopt an ai
+[0:25:29] if i can't trust it i also stand to be influenced by someone else's ai carrying out a cyber attack
+[0:25:34] or building a weapon or whatever else that's right the competition so a natural response in that
+[0:25:40] world is to say let us hold ai developers liable for some of the harms their systems cause and i
+[0:25:46] think this is an important step i think clarifying liability can help improve practices in ai
+[0:25:51] development i think it can help costs and benefits be weighed appropriately but i don't think it can
+[0:25:55] fix the whole problem in particular i think we can enter a regime where harms are much larger
+[0:26:01] than our ability to pay.
+[0:26:02] So over the last few nights,
+[0:26:03] we have been talking about scales of harms
+[0:26:05] that include killing large numbers of people
+[0:26:08] or overthrowing governments
+[0:26:09] where the potential damages
+[0:26:10] are orders of magnitude larger
+[0:26:12] than the valuation of AI companies,
+[0:26:13] where you have risks
+[0:26:14] that you could not realistically ensure
+[0:26:15] and which you can't expect developers to cover.
+[0:26:18] When we consider these extreme risks,
+[0:26:20] you also run into this problem
+[0:26:21] that if you're asking about AI systems
+[0:26:24] potentially overthrowing states,
+[0:26:26] it's not a helpful remedy
+[0:26:28] after the fact to try and come in and sue them.
+[0:26:29] so i think particularly if harms can concentrate in these tails right so we talked on monday about
+[0:26:36] how it is that ai systems might behave well while under human control while still running some risk
+[0:26:41] of escaping human control in a catastrophic way those dynamics can push harms into this
+[0:26:45] catastrophic tail which is particularly challenging to handle with a liability regime
+[0:26:49] and so i don't think markets even with liability address this problem automatically on their own
+[0:26:54] i think it's something that requires additional work even if markets and liability are important
+[0:26:58] mechanisms another hope you can have is that incentives be damned develop i'll pause on that
+[0:27:04] because that calls into question the open democratic bit tensor solution through their
+[0:27:12] benchmarking of peer-to-peer reward or incentive and de-incentive mechanisms based on math
+[0:27:23] that calls that all into question markets won't solve everything and that brings into what i was
+[0:27:32] what was coming into the forefront of my mind and discussing throughout that
+[0:27:36] white paper read is really how do we optimize for something that is a trustworthy and b
+[0:27:43] not reliant solely on digital solutions to create physical longevity and well-being
+[0:27:51] developers can just not build unsafe ai systems um i think at the level of a society this is
+[0:28:00] maybe doesn't sound that plausible as a hope uh there's the problem that there are many possible
+[0:28:05] developers of ai products and they may not all be responsible and even if developers are responsible
+[0:28:09] they may think to themselves if i don't do this someone else will even if people are reasonably
+[0:28:14] altruistic you can end up in a place where there are a lot of incentives to take risks and a lot
+[0:28:19] of ability to explain how those risks aren't really hurting people aren't really contributing
+[0:28:23] on the margin so i think at the level of a site is not a good solution to the problem
+[0:28:27] you could hope we cannot think through the problem in advance we can deploy ai see what goes wrong
+[0:28:32] and then learn and iterate to address the particular problems that emerge but we've
+[0:28:36] already talked briefly about the challenges with this approach right so ai may advance very quickly
+[0:28:40] as we talked about last night you may have a transition over a period of a few months or
+[0:28:44] maybe one year from ai systems which can be integrated safely to the i need to back up my
+[0:28:48] i missed incentives be damned developers can just not build unsafe ai systems um i think at the
+[0:28:55] level of a society this is maybe doesn't think it comes into this catastrophic tale which is
+[0:28:59] particularly challenging to handle with a liability regime and so i don't think markets even with
+[0:29:04] liability address this problem automatically on their own i think it's something that requires
+[0:29:08] additional work even if markets and liability are important mechanisms another hope you can have is
+[0:29:14] that incentives be damned developers can just not build unsafe ai systems um i think at the level of
+[0:29:20] a society this is maybe doesn't sound that plausible as a hope there's the problem that
+[0:29:25] there are many possible developers of AI products and they may not all be responsible
+[0:29:29] and even if developers are responsible they may think to themselves if I don't do this someone
+[0:29:33] else will even if people are reasonably altruistic you can end up in a place where there are a lot
+[0:29:39] of incentives to take risks and a lot of ability to explain how those risks aren't really hurting
+[0:29:43] people aren't really contributing on the margin so I think at the level of a site is not a good
+[0:29:48] solution to the problem. You could hope we cannot think through the problem in advance. We can
+[0:29:52] deploy AI, see what goes wrong, and then learn and iterate to address the particular problems that
+[0:29:56] emerge. But we've already talked briefly about the challenges with this approach. So AI may advance
+[0:30:01] very quickly, as we talked about last night. You may have a transition over a period of a few months
+[0:30:05] or maybe one year from AI systems, which can be integrated safely to those that pose catastrophic
+[0:30:10] risks. And perhaps more importantly, this risk can be concentrated in the tail, where it may be the
+[0:30:15] first time something really catastrophic goes wrong and it's too late to
+[0:30:18] remediate the problem after the fact.

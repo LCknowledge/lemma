@@ -1,0 +1,54 @@
+# Hinton lectures night one intro
+# source: Hinton lectures night one intro.wav | duration 4.0 min | faster-whisper large-v3, machine transcription, unreviewed
+
+[0:00:01] We're going to listen in to the Hinton Lectures live this evening and have a live discussion throughout. Let's get into it.
+[0:00:15] And remain subject to meaningful oversight. I'm really looking forward to hearing his perspective over the next three nights. Thank you very much and enjoy the lectures.
+[0:00:24] Hi everyone and welcome to the Hinton Lectures. I'm sorry for the delay. First I would like to
+[0:00:41] thank the Global Risk Institute and Manulife and TELUS whose generous support made these lectures
+[0:00:46] possible. From the very beginning of the Hinton Lectures we were very keen to get Paul Cristiano
+[0:00:52] and I'm very pleased that he's finally agreed to give this year's series of three lectures
+[0:00:56] on air safety. I spent quite a long time preparing an introduction and then I got a chatbot to do the
+[0:01:02] same. The chatbot was better. So this introduction is a mixture of me and the chatbot. Welcome
+[0:01:10] to the future. I think I've still got the edge when it comes to the jokes. Paul is one
+[0:01:17] of the most important researchers working on AI safety and one of the people who's thought
+[0:01:21] most deeply about the fundamental problem of how we can ensure that increasingly intelligent
+[0:01:25] AI systems actually do what we want them to do. This is a much harder problem than it
+[0:01:31] might sound. For most of the history of artificial intelligence, researchers have been trying
+[0:01:35] to make computers more intelligent. The assumption always was that if we could make them intelligent
+[0:01:40] enough, that would obviously be a good thing. I spent most of my career trying to make neural
+[0:01:45] networks more intelligent. And for a long time, I thought that making them much more
+[0:01:48] intelligent than us was something that would only happen in the very distant future. I
+[0:01:53] no longer think that. I think it's very close. We're now developing systems that may soon
+[0:01:59] be much more intelligent than we are, and we have very little idea of how to ensure
+[0:02:03] that they remain under our control. The central difficulty is that being intelligent and wanting
+[0:02:09] what we want are two very different things. We know how to train neural networks to be
+[0:02:15] good at particular tasks, but when we train a system to optimize some objective, we don't
+[0:02:20] necessarily get a system that actually understands and pursues the intentions behind that objective.
+[0:02:24] As the systems become more intelligent, they may become increasingly good at exploiting
+[0:02:30] that difference.
+[0:02:32] This is where Paul's work has been so important.
+[0:02:35] Paul was one of the earliest people to take the technical problem of AI alignment extremely
+[0:02:40] seriously.
+[0:02:41] Instead of simply arguing that future AI might be dangerous, he tried to work out what we
+[0:02:45] could actually do about it.
+[0:02:48] Probably his most influential contribution was his pioneering work on reinforcement learning
+[0:02:53] from human feedback, called RLHF, at OpenAI.
+[0:02:58] That's what gave OpenAI the edge over Google
+[0:03:00] and allowed them to release chatbots to the public
+[0:03:03] without the chatbots doing too many bad things.
+[0:03:07] The basic idea is that instead of specifying
+[0:03:09] exactly what we want an AI system to do,
+[0:03:12] which is often very difficult,
+[0:03:13] we can train it using human judgments
+[0:03:15] about which of its responses are better.
+[0:03:18] That approach played a major role
+[0:03:20] in making large language models useful
+[0:03:22] and making them behave more like the helpful assistants that they are today.
+[0:03:26] But Paul also understood that this was not a complete solution.
+[0:03:30] Getting a system to produce answers that humans like
+[0:03:32] is not the same as ensuring that it is pursuing the goals we intended.
+[0:03:37] And as AI systems become more capable,
+[0:03:39] it may become harder and harder for humans to judge whether their behaviour is actually safe.
+[0:03:44] Paul has worked on some of the most interesting approaches to this problem,
+[0:03:47] including iterated amplification and AI debate.
+[0:03:50] These approaches try to address iterated amplification and AI debate.

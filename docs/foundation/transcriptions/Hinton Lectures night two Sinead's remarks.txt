@@ -1,0 +1,208 @@
+# Hinton Lectures night two Sinead's remarks
+# source: Hinton Lectures night two Sinead's remarks.wav | duration 19.6 min | faster-whisper large-v3, machine transcription, unreviewed
+
+[0:00:07] Thanks to Paul for those eye-opening remarks.
+[0:00:10] And I'm actually very grateful that we have people like Paul who can conceptualize these risks for us.
+[0:00:15] If we continue down the path that we're on today, where might we end up?
+[0:00:21] And Paul really shed a light on that.
+[0:00:23] But I think it's really important to remember we aren't there.
+[0:00:26] Where are we today?
+[0:00:28] We aren't in a world yet with superintelligence or an intelligence explosion or uncontrolled recursive self-improvement.
+[0:00:37] We could go there, but a series of decisions, human decisions, happen between today and a world that Paul had displayed, a world with uncontrolled superintelligence that posed severe risk to humanity.
+[0:00:54] So what if we shined a light on some of those human decisions that happened in between?
+[0:00:58] And one of those decisions is, is this race towards superintelligence?
+[0:01:03] And why are labs running as fast as they can to develop systems in this way?
+[0:01:09] And a large part of it is profit, right?
+[0:01:12] If you look at the balance sheets of many of the labs,
+[0:01:14] don't look too great.
+[0:01:16] They owe a lot of people money,
+[0:01:17] so they're going to have to return some of that investment.
+[0:01:20] And then, of course, the market.
+[0:01:22] So a world in which you have a smarter AI than somebody else,
+[0:01:25] it's going to allow you to dominate the market.
+[0:01:28] but what if we're underestimating the complexity that the ai products would be landing in because
+[0:01:36] they're not racing towards super intelligence as we know and just confirmed they're racing towards
+[0:01:42] unsafe super intelligence the labs themselves know that they don't they haven't yet figured
+[0:01:48] out how to align and how to keep control of their ai models so there's a race towards unsafe super
+[0:01:55] intelligence, what publicly traded company is deploying guaranteed unsafe super intelligence?
+[0:02:03] What bank, what airline is going to sign off on that? Because these companies have have
+[0:02:11] fiduciary duties too, right? They're in the market. They have profit that they're trying to drive.
+[0:02:17] It's not just the AI labs. And it's going to become really challenging for a bank or an
+[0:02:22] an organization to make money if they keep getting sued because their AI breaks out and
+[0:02:26] let's say hacks a hospital or hacks a train station.
+[0:02:30] So I'm not so sure that the companies that we work for and the world that we live in
+[0:02:36] is so passive that we sign off on unsafe superintelligence that we can't control.
+[0:02:43] And that kind of makes it a little bit cloudy for the AI labs when it comes to the profit
+[0:02:47] that they're going to need to build for these products.
+[0:02:50] But there's another set of decisions that happens in this.
+[0:02:54] So if we're to go from where we are today to a world with unsafe superintelligence, and we know that at this point...
+[0:03:01] I'm going to pause on that first decision that she mentioned needs to be made, which is companies signing off on known unsafe superintelligence systems, and they're going to pay for them?
+[0:03:13] No, they're going to demand systemic accountability. And in this sense, we might need to grow to understand how distributed ownership of the systems we interact with and create value for by choosing to utilize them.
+[0:03:36] and in contrast by not or rather choosing not to use them taking value away from those systems
+[0:03:50] that is a powerful notion that us people retain and i'm going to rewind because i want to hear
+[0:04:00] how she said it again that exactly what the line that she said that made that sparked this thought
+[0:04:06] that I erupted into the drive, it's not just the AI labs. And
+[0:04:14] it's going to become a super intelligence. What publicly
+[0:04:17] traded company is deploying guaranteed unsafe, super
+[0:04:22] intelligence? What bank? What airline is going to sign off on
+[0:04:28] that? Because the these companies have have pretty
+[0:04:31] shady dudes to write, they're in the market, they have profit
+[0:04:35] that they're trying to drive it's not just the ai labs and it's going to become really challenging
+[0:04:40] for a bank or an organization to make money if they keep getting sued because their ai breaks
+[0:04:46] out and let's say hacks a hospital or hacks a train station so i'm not so sure that the companies
+[0:04:54] that we work for and the world that we live in is so passive that we sign off on unsafe super
+[0:05:01] intelligence that we can't control and that was the line her thought that she does not think that
+[0:05:09] the world the people the businesses that we are around today in this world are so
+[0:05:16] passive that we would sign off on something so frankly ludicrous as what ai labs are proposing
+[0:05:29] to do and actively doing without our consent okay back to her conversation and that kind of
+[0:05:38] makes it a little bit cloudy for the ai labs when it comes to to the profit that they're going to
+[0:05:42] need to build for these products but there's an there's another set of decision that that
+[0:05:47] that happens in this so if we're to go from where we are today to a world with unsafe super
+[0:05:53] intelligence and we know that at this point in time uh we don't know how to control these ai
+[0:05:58] models who's making those decisions to continue to push scale build and deploy and what if we had
+[0:06:07] a little bit more visibility into who specifically made the decision to keep going and we've seen
+[0:06:13] precedent for this right when there's some information asymmetry in 2002 we saw the enron
+[0:06:19] collapse and that whole nightmare and institutions as i had mentioned earlier aren't static
+[0:06:25] it's not just technology that can change we can change and institutions can change too and what
+[0:06:31] did they do in 2002 it was a nightmare for all cfos they implemented sarbanes-oxley in the us
+[0:06:37] and here we had our own version of it where a cfo and a ceo has to sign off that they agree on the
+[0:06:43] books they can verify that they had access to the required information that then goes out in their
+[0:06:50] financial books that they verify that to the best of their knowledge it is true and there's jail time
+[0:06:56] and there's charges that follow uh if that turns out to be fraudulent imagine we required just a
+[0:07:02] signature on the model one person to put their name beside the ai model before they release it
+[0:07:08] i sign off that this is probably safe who would do it and then imagine we just implemented that
+[0:07:16] on the other side on the businesses right people that are adopting and buying the intelligence
+[0:07:22] i sign off that um for this publicly traded bank that this unsafe uncontrolled ai is somehow okay
+[0:07:30] so we also ask for a signature on on the procurement side and of course this isn't
+[0:07:34] the solution we haven't solved rsi or alignment but it is an example of one of the many solutions
+[0:07:41] we haven't tried and there are a lot of things that give me hope but i think
+[0:07:45] the main thing that gives me hope we haven't tried anything anything and i know that there
+[0:07:54] are many computer scientists working really hard on the technical aspects of
+[0:07:57] these challenges which is true and and I really commend that research but on the
+[0:08:02] institutional side we haven't done a thing so I wonder what our conversation
+[0:08:07] would be like next year if we've implemented just one thing if we just
+[0:08:13] tried maybe it'd be a little different to help us shed light more on some of
+[0:08:18] these issues I'm thrilled to welcome Paul back to the back to the stage I
+[0:08:22] have many questions for him. Jody Wallace from Manulife, she's the Global Chief AI Officer,
+[0:08:27] and Locke, the Director of Trust and Stakeholder Engagement at TELUS for further conversation.
+[0:08:33] All right, welcome. Great to see you again, Paul, and I'll see you again tomorrow.
+[0:08:45] And let's start with you, Jody. So I have many questions for a company on this, as I had alluded
+[0:08:51] to. So how does a company approach governance and strategic planning if we're to take the world of
+[0:08:58] RSI and we don't know what the technology would be capable of next month maybe in six months
+[0:09:03] how does one a company plan for that and what does governance even mean in that situation if
+[0:09:07] you don't know what the model looks like eight months from now yeah well there's some things
+[0:09:12] that don't change so let's start with the things that don't change even though the technology is
+[0:09:16] changing when it comes to strategy what doesn't change is the outcomes and the value that we were
+[0:09:21] trying to drive making experiences better for customers delivering more more education to
+[0:09:28] advisors simplifying operations for colleagues those outcomes those desired outcomes don't change
+[0:09:36] so so if you start with that and then on the governance side what doesn't change what doesn't
+[0:09:42] change is first of all as a as an insurance company in Canada we are regulated by OSFI
+[0:09:47] OSFI E23 lays out all of the regulations that we need to follow in terms of AI model governance
+[0:09:54] so what doesn't change is we'll look at every AI use case every AI solution and evaluate its
+[0:10:00] materiality will it have an impact on consequential decisions or not and then decide how to proceed
+[0:10:07] from there so if you if you take those as things that don't change then you can focus on okay what
+[0:10:13] needs to change we need to develop a new muscle that allows us to react to these changes in the
+[0:10:21] technology the evolution of the technology quite quickly without losing sight of the things that
+[0:10:26] i just mentioned that really matter and so that's a muscle that um you know i think many large
+[0:10:32] organizations are developing for us we would call that uh kind of applied research applied ai
+[0:10:37] research where the things that are safe so take opus 4.6 or take gpt 56 when they when they do
+[0:10:45] come out looking at those and saying okay how are these relevant to the business outcomes we're
+[0:10:50] trying to drive here the benchmark tests don't actually help us that much because those are
+[0:10:55] what do you call those those are fake scenarios you call them something else paul um so we do
+[0:11:02] our own benchmark testing. And then we have to learn how to positively pivot very frequently.
+[0:11:09] Jeb is a great example. When Jeb came out kind of in the mainstream a few weeks ago,
+[0:11:13] we took a relook at everything we've implemented over the last two years and said,
+[0:11:17] where do we have systems that could benefit from system one type technologies, which actually are
+[0:11:23] much lower cost and give us more predictable outcomes. So long story short, a lot of things
+[0:11:29] don't change even though the technologies is moving faster but that muscle to be able to react
+[0:11:35] respond evaluate and then move that's the thing that we've got to work on and uh justin so i
+[0:11:43] wanted to ask or sorry i get justin that i want to ask you had talked earlier i think it was a couple
+[0:11:49] days ago we had talked actually about um co-design with ai models i know that that's really important
+[0:11:56] How does everybody actually get to participate in the building of these AI models, how they shape our lives, and so forth?
+[0:12:03] If we're to think about something like recursive self-improvement and AI models that are going to continue to potentially update themselves, what does co-design look like for humanity?
+[0:12:13] How does everybody get a seat at that table when the only thing at the table is AI?
+[0:12:18] Yes, thank you.
+[0:12:19] right? I think that's the heart of the challenge when it comes to RSI. People don't really want
+[0:12:26] technology to happen to them. There's a desire to work with AI and figure out how it will impact
+[0:12:35] their lives. And that's why dialogue and forums like this, where we explore the possibilities,
+[0:12:41] are so important. But as Jodi mentioned, technically the systems will learn on their
+[0:12:48] own as models but when it comes to a specific context or use case or product service experience
+[0:12:56] there's very different benchmarking that has to be done and for people to use it they want to be
+[0:13:03] able to trust it and that trust i think in our own lives it it includes respect and relationships and
+[0:13:12] And, you know, when we look at a lot of AI models and how they are trained on data from the past, that can tell really unhelpful stories like historical injustices, system inequities, systemic inequities, bias, and just automating those things without people's input can really contribute to the distrust we're seeing with AI and the unease.
+[0:13:38] And research from Edelman says that trust is actually the biggest barrier to using AI, not necessarily the technical skills.
+[0:13:45] I mean, it's really easy to use these days, but it's the motives, like what is it optimized for?
+[0:13:52] What interest is it serving?
+[0:13:54] These are really important questions if we want to have meaningful AI.
+[0:13:59] and I think co-design is a big part of how we can earn back that trust and an approach for doing
+[0:14:07] this can be through participation that's a that's a type of ethics we use that helps us mobilize
+[0:14:14] data for good help people understand how the future can be friendly together and and who's
+[0:14:20] at the table when we're doing that engagement is so important for addressing some of the issues
+[0:14:27] around bias and representation, and that takes intention. It really is important that we have
+[0:14:35] a relationship-centric approach to how we deploy AI, and that's maybe different than a general
+[0:14:41] purpose model. So in this era of AI doing its own thing, how do we keep people in the loop? I think
+[0:14:51] it comes down to intention and creating those opportunities for discussion and that's not going
+[0:14:58] to be a one-time fix that's got to be an ongoing activity and for it to be meaningful we need more
+[0:15:05] education and more understanding about how this technology really works where is it good what
+[0:15:12] capabilities is it going to knock out of the park and where do we need to be more careful and
+[0:15:16] cautious and what are the limits and when people use ai i think they see that really quickly and
+[0:15:22] and there is so much opportunity for literacy around ai to help bring more meaningful dialogue
+[0:15:29] and create that opportunity for co-design with intention and and really on purpose and and paul
+[0:15:39] so just beautiful just beautifully said the way i actually don't know her name
+[0:15:48] off the top of my head her i believe that was responsible data and ai enablement
+[0:16:01] well i'll double check but it was either jody wallace the global chief ai officer of manulife
+[0:16:07] or jesslyn daimon director of responsible data and ai enablement at telus t-e-l-u-s
+[0:16:19] but back to what she had said the methodology behind intentional design and relational design
+[0:16:28] is the foundation of indelible coordinating and creating a relation with people around
+[0:16:36] that notion and connecting the dots here from the ai alignment center and the hidden lectures
+[0:16:43] is excellent back to it going back to your presentation and connecting it with some of
+[0:16:50] the things that i shared do you think it's possible then that the the true constraint
+[0:16:56] on recursive self-improvement it doesn't end up being what the models are capable of because we
+[0:17:00] know that the companies are pushing forward but it actually turns out to be what the market's willing
+[0:17:04] to adopt if no one's going to be able to buy any of this how do they how do they stay alive as a
+[0:17:11] company i think in the in a good world the ai systems we build are systems that meet people's
+[0:17:17] needs and under the constraints that like people want in those ai systems and therefore the pace
+[0:17:23] of progress may be limited by the speed of diffusion and adoption i think you could if
+[0:17:29] we're in the world we have to build bigger and bigger data centers in order to make progress
+[0:17:33] Then I hopefully the market would help impose some of that discipline, right?
+[0:17:36] You need people to at least pay for your thing in order to build bigger and bigger data centers
+[0:17:40] There are still negative outcomes. You still may be in a world where even if systems are not good for people
+[0:17:45] They're still useful as tools of conflict and that can drive investment to levels that keep going. I
+[0:17:52] Think the most concerning scenario in general is the one where you don't have to keep building bigger and bigger data centers
+[0:17:58] Which I think looks reasonably plausible
+[0:18:01] that is that the pace of progress is such that even on existing infrastructure you could build
+[0:18:07] smarter and smarter AI systems and in that world the market doesn't really tether you to build
+[0:18:12] things that people actually do want or that serve needs or that right that is there is a drive to
+[0:18:18] build smarter systems for a variety of reasons even if they weren't useful for automating the
+[0:18:24] work of many enterprises and that would be a really bad scenario you're just building systems
+[0:18:28] that are smarter, better at automating research,
+[0:18:31] better at cyber operations,
+[0:18:32] better at controlling weapons of war and so on.
+[0:18:36] And I do think that that could occur
+[0:18:39] in a way that's decoupled.
+[0:18:39] And I think it would then require some form of policy
+[0:18:42] in order to say, actually,
+[0:18:43] we are gonna build these systems.
+[0:18:45] We're gonna make sure that when we build those systems,
+[0:18:46] we get them out into people's lives
+[0:18:48] and the systems that we build are ones that people trust
+[0:18:50] and are comfortable and you don't have a mismatch.
+[0:18:52] One of the worst scenarios is having a mismatch
+[0:18:55] between the AI systems that you actually can build
+[0:18:57] and people are comfortable trusting and adopting
+[0:18:59] versus systems that are built internally.
+[0:19:01] Hello.
+[0:19:02] Right, systems that are built and deployed internally
+[0:19:04] can pose risks.
+[0:19:06] They can get you to more.
+[0:19:08] Hold on.
+[0:19:09] Stay back, stay back.
+[0:19:14] Come.
+[0:19:15] Hi, babies.
+[0:19:15] Stop, Eddie, get back, please.
+[0:19:17] She's coming, she's coming, she's coming.
+[0:19:22] Hi, my boy.
+[0:19:23] Go back, this is your spot, just go back.
+[0:19:26] She's coming for you.
+[0:19:27] Hi.
+[0:19:28] I'm trying to talk to the stuck people.

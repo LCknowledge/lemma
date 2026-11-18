@@ -1,0 +1,485 @@
+# BTparadigm
+# source: BTparadigm.wav | duration 61.9 min | faster-whisper large-v3, machine transcription, unreviewed
+
+[0:00:01] Alright, so I'm reading through the BitTensor paradigm article in the about page on BitTensor.com to finally take significant and trackable steps into my understanding and building of knowledge and skill sets to work and build inside BitTensor.
+[0:00:26] So, I'm just going to read aloud, and I'll say what I'm talking out loud on my behalf, and I'll, otherwise, I'm reading, I'll delineate what I'm reading from the About Bit page.
+[0:00:45] BitTensor's vision, which is now.
+[0:00:47] BitTensor's vision for a decentralized AI company has captivated a large number of people
+[0:00:55] in the arenas of artificial intelligence and computer science, who have yearned for an
+[0:01:00] alternative to the top-down world being created by our current technology giants.
+[0:01:04] However, the promise of what BitTensor is and can be has been masked by large technical
+[0:01:09] barriers to understanding, and thus has not been well digested by non-technical audiences,
+[0:01:15] such as myself, now I'm speaking as myself clearly,
+[0:01:19] such as myself, as I've known about BitTensor,
+[0:01:22] and I've been on and off a mere investor back and forth
+[0:01:29] just on the TAO token, and I've been tracking it lightly,
+[0:01:34] understanding it's quite interesting and important,
+[0:01:37] but the technicality of the Discord channel
+[0:01:41] when I'm looking at it and all these types of docs
+[0:01:45] to really get through the coding I kind of always assumed I was incapable of understanding fully
+[0:01:54] myself which is not true and the purpose of this is to really probe both my understanding
+[0:02:03] currently where it needs to be and the gap between to ensure that I can create a plan
+[0:02:09] to close that gap and become a subnet builder as well as clearly meaning that I'm going to
+[0:02:17] need to define what it is that the subnet will operate about and I'm looking at doing so from
+[0:02:24] indelible's perspective not any particular indelible per se just indelible
+[0:02:34] this is a this is a merge point it seems to understand bit tensor in full to think about
+[0:02:42] All the different applications and points of constraint coordination that need solid inputs within both software and hardware-based physical AI systems.
+[0:02:58] All of these need to have trustworthy input data to make decisions and take actions on.
+[0:03:12] Therefore, we need to define exactly what makes records trustworthy, as I've been doing in Indelible's work across these areas, and we need to bring all this together now to see how I can orchestrate, well, first, I suppose, define very clearly what Indelible is doing, what our purpose is.
+[0:03:36] And at first thought, it's to be layer one of the epistemic stack that is necessary in today's digital markets economy, as well as just digital social lives and all these things.
+[0:03:54] So, indelible should be the epistemic infrastructure, layer one, where we essentially red team all input data, ensure that anything that can be broken is not stood upon, and then define the gaps of the current operational systems, both software and hardware, always.
+[0:04:25] and ensure that we're not leaving any trust implicit trust in the system and we're ensuring
+[0:04:33] that the trust is based on function and where gaps exist we organize and orchestrate to build
+[0:04:41] new software or hardware systems to ensure the archival science worthy
+[0:04:53] status of a trustworthy record okay i'm going to get back into reading the article now
+[0:05:02] that we have the base understanding of what I'm coming into the article,
+[0:05:08] what preconceptions and preconceived purposes I think I have at the moment coming into this
+[0:05:15] article. Back to the article. The purpose of this article is to answer why BitTensor matters to the
+[0:05:25] world, why you should care, and why we need to build it together. These are core questions and
+[0:05:30] each of them will require that we delve into the history of cryptocurrency and how BitTensor is
+[0:05:36] uniquely positioned to play a significant role in the future that is being written today.
+[0:05:40] The Summary
+[0:05:44] The invention of Bitcoin was a revolutionary moment for humanity because it introduced two
+[0:05:49] simultaneously united yet distinct technological innovations, reshaping the way that humans
+[0:05:54] organize themselves. Primarily, it was the first ever decentralized currency, which gave humanity
+[0:05:59] a shared value system one that could not be mutated by vested or centralized interests
+[0:06:05] with this bitcoin promised a future of fair anti-fiat finance secondly and to achieve
+[0:06:14] the same it birthed the original disseminated and permissionless digital commodity market
+[0:06:20] this second point has not been overlooked by anyone who has been watching closely
+[0:06:24] the bitcoin network's computational power measured in raw hashing power has blast past the potential
+[0:06:30] of any company or government. BitTensor is essentially a language for writing numerous
+[0:06:35] decentralized commodity markets, or subnets, situated under a unified token system. These
+[0:06:42] distinct markets function through BitTensor's blockchain, allowing each to interact and join
+[0:06:47] into a singular computing infrastructure. By analogy, BitTensor brings the same type of
+[0:06:52] abstraction which Ethereum added to Bitcoin for running decentralized contracts, but onto Bitcoin's
+[0:06:58] inverse innovation digital markets compared to bitcoin and other cryptocurrencies
+[0:07:11] attempting to leverage the digital marketplace bit tensor has built a framework that provides
+[0:07:15] the ease for creating these viable and enormously powerful systems however its genius lies in the
+[0:07:21] fact that every one of these inter-networked markets is connectable and available to the whole
+[0:07:27] building a hierarchical web of resources ultimately culminating in the production of
+[0:07:32] intelligence intelligence leverages computation which leverages data which leverages storage
+[0:07:41] then finally leveraging oracles and data procurement and into infinity all within the
+[0:07:47] same ecosystem pausing to speak on behalf of myself and indelible that right there seems key
+[0:07:54] to define where indelible is that layer
+[0:07:58] for the production of intelligence, as described,
+[0:08:03] where intelligence leverages computation,
+[0:08:05] and using that computation, leveraging data.
+[0:08:10] We are the input layer for data
+[0:08:13] to ensure what...
+[0:08:18] I don't know how to describe what it is that
+[0:08:22] the purpose of ensuring the trustworthiness of data in any form it comes i'm not totally sure
+[0:08:41] how to say what it is that indelible does to ensure that input data is trustworthy because
+[0:08:55] it will take many, many forms over time and it'll be like frontier security research and
+[0:09:01] red teaming to uncover vulnerabilities, to define the gaps that exist and create plans
+[0:09:09] to then prototype to close the gaps.
+[0:09:11] So yeah, I think that's a big part of why I'm struggling to get indelible off the ground
+[0:09:19] As a research lab, primarily being an individual, yeah, hopefully BitTensor will be a part of the, by Indelible being able to define a measurable process for ensuring the trustworthiness of the data coming into the BitTensor network through any of the subnets use cases.
+[0:09:50] we want to ensure that that data all has a shared state of trust that is equally to bit tensor and
+[0:09:59] bitcoin permissionless decentralized and owned by the inter-networked market participants rather
+[0:10:10] than single business owners i think that all makes sense okay back to the article this is
+[0:10:28] BitTensor's overarching vision, directing the power of digital markets towards society's most
+[0:10:33] important digital commodity, artificial intelligence, not only to build the most
+[0:10:39] powerful intelligence network, but also to ensure that the benefits and the ownership
+[0:10:44] of machine intelligence are in the hands of mere mortals, bottom-up rather than top-down.
+[0:10:52] BitTensor's goal and function of this technological foundation has several implications.
+[0:10:56] For developers, a language to write markets for bespoke commodities, such as compute, allowing them to take advantage of the enormous size, cost efficiency, and natural functionality of decentralized market systems.
+[0:11:11] For front-end customers, BidTensor offers access to resources at a cheaper price and without intermediary, unclosable, not falsely self-proclaimed as open.
+[0:11:26] for the BitTensor network as a whole to create machine intelligence in an open and equitable
+[0:11:38] manner on top of ordered and dependent sub-markets. And finally, for the world, to ensure that the
+[0:11:46] supremely important commodity of intelligence is owned by everyone. Pause back over to my own
+[0:11:55] thoughts on behalf of Indelible. I think that the supremely important commodity of intelligence
+[0:12:04] being owned by everyone has a parallel or resonance with how indelible's trustworthy data
+[0:12:16] creation mechanisms are also by function owned by the individual at the small scale
+[0:12:34] yet everyone on the large collective scale of the tau network as a whole
+[0:12:41] because indelible will likely have a role to play
+[0:12:48] as the trustworthy data creation mechanisms
+[0:12:53] for all of the subnets that are in operation
+[0:12:56] across all of their data types as we move through developing.
+[0:13:01] And therefore, people creating the data on the ground,
+[0:13:10] on their individual devices,
+[0:13:11] get to play a participatory and ownership role
+[0:13:17] that gives them a say in the development
+[0:13:21] as well as earns them rather economic value
+[0:13:27] in exchange for the usage of the data
+[0:13:31] that they give to the inputs across all the subnets.
+[0:13:36] I'm not sure exactly where that thought was leading me,
+[0:13:48] But it seems important, so I'll leave it there for now.
+[0:13:52] Come back around.
+[0:13:54] I'm going to go jump back into reading through the article.
+[0:13:58] Back to the article.
+[0:14:06] BitTensor is, in a similar way, also a computer,
+[0:14:11] albeit one with differing problems, such as market misalignments,
+[0:14:17] but one that is programmable,
+[0:14:19] with the potential to become the most powerful ever created.
+[0:14:22] And it is a shared computer, not directly owned by any single entity, and available for anyone's use, to run, govern, contribute to, and importantly, profit from the technological products it produces.
+[0:14:36] that's a good closing
+[0:14:41] sorry this is me talking
+[0:14:44] that's a good closing
+[0:14:45] sentence to the summary
+[0:14:49] or rather
+[0:14:50] little paragraph to the summary
+[0:14:52] section that
+[0:14:54] really validates and doubles down
+[0:14:57] on what I had just said
+[0:14:58] in my prior speaking bit
+[0:15:00] let's make sure that we keep
+[0:15:02] that connection
+[0:15:04] in the forefront of
+[0:15:06] analyzing its
+[0:15:08] parallels in relation. Please and thank you. Okay, back to the article. Next section,
+[0:15:17] understanding BitTensor. Understanding BitTensor is difficult for the exact same reason that it
+[0:15:23] is powerful. This is because the majority of BitTensor's computational power is not concretely
+[0:15:28] defined, but instead abstracted underneath markets. For instance, BitTensor leverages
+[0:15:35] machine learning models to produce intelligence products, but BitTensor also leverages physical
+[0:15:40] storage to create storage products. Meanwhile, it does not define the specifics of how these
+[0:15:47] resources are produced. Instead, BitTensor simply defines the market, which will reward those
+[0:15:53] commodities for becoming available to the network. Abstractions like this are the crucial element to
+[0:16:02] how BitTensor is able to leverage enormous swaths of resources without defining the way in which a
+[0:16:08] computer interacts with BitTensor markets. The market leaves space for innovation around how
+[0:16:13] that problem will be solved. In other words, without directly purchasing or inventing the
+[0:16:19] computers that plug themselves into the network, that problem is left to thousands of incredibly
+[0:16:26] talented individuals all across the earth who achieve that aim in various and creative ways.
+[0:16:31] Okay, I'm going to read that section once more.
+[0:16:53] Abstractions like this are the crucial element to how BitTensor is able to leverage enormous swaths of resources.
+[0:17:00] Without defining the way in which a computer interacts with BitTensor's markets, the market leaves space for innovation around how that problem will be solved.
+[0:17:11] okay, in my own words, which has been defined by each individual subnet owner.
+[0:17:21] They have defined a market, opened it up to the BitTensor network,
+[0:17:31] of which there are computers all over the world operating,
+[0:17:37] some human-driven, some machine-driven,
+[0:17:41] some both human and machine working together as a unit driven, and all those players can
+[0:17:54] submit their proposed solution or product that's built utilizing the computational resources of
+[0:18:06] the BitTensor network, culminating in the production of a deliverable which was defined
+[0:18:15] by the subnet owner. Then that's measured and validated against the competition verification
+[0:18:26] phase of the commodity creation process, at which point value is created because a usable
+[0:18:38] digital commodity is now available on the open market and anyone may utilize that digital
+[0:18:45] commodity that has an internet connection furthermore anybody participating in the varied
+[0:18:53] ways within the bit tensor network or ecosystem as a whole like rather rather to say anybody
+[0:19:03] participating in any of the varied ways available to individuals and organizations to engage or
+[0:19:11] participate at different levels in BitTensor's network and ecosystem, those folks all are also
+[0:19:18] rewarded in economic value in return from people utilizing those openly available digital
+[0:19:31] commodities, such as computer services that people use every day. Okay, I'm going to go back to the
+[0:19:44] article. BitTensor versus Bitcoin section. As a good starting point for understanding how the
+[0:19:56] rubber hits the road, we can start by comparing BitTensor to Bitcoin. We use Bitcoin as it is
+[0:20:02] the ultimate example of digital markets in action and has the benefit of being well understood by
+[0:20:07] many already. Bitcoin is secured by a game theoretic equilibrium whereby it is much more
+[0:20:14] profitable for miners to accurately and truthfully replicate the state of Bitcoin's account balances
+[0:20:21] rather than diverge or create false histories. Bitcoin achieves this equilibrium by distributing
+[0:20:29] rewards to its network in rough proportion to the quantity of compute a network participant
+[0:20:34] brings to the network, thus creating a market for compute power. Bitcoin itself, i.e. the code of
+[0:20:51] protocol which stitches this equilibrium together, does not itself run any computers,
+[0:20:58] nor in recent years does it even define the way in which computing power proves its existence
+[0:21:04] to the network. Rather, it defines the way in which computing power is validated, that is,
+[0:21:14] the manner in which the computers in the system agree together who has the most computing power
+[0:21:19] and thus the most reward in the system this is a digital commodity incentive mechanism
+[0:21:27] that's bolded digital commodity incentive mechanism it's a pivotal concept to
+[0:21:35] be able to clearly explain in simple terms to others ensuring i understand sorry back to reading
+[0:21:45] i'm gonna reread that section bitcoin itself the code of the protocol which stitches this
+[0:21:51] This equilibrium together does not itself run any computers, nor in recent years does it even define the way in which computing power proves its existence to the network.
+[0:22:02] Rather, it defines the way in which computing power is validated.
+[0:22:05] That is, the manner in which the computers and the system agree together seems like that right there has some aspect that can be relevant to the design of indelible as the layer one infrastructure element of the epistemic stack in digital commodity incentive mechanisms and markets.
+[0:22:39] Back to the article.
+[0:22:46] The effects of this abstraction have dazzled many.
+[0:22:50] Over the last 12 years, Bitcoin's provable computing power has exceeded 1,000 times the equivalent potential of the trillion-dollar company Google
+[0:23:01] and is set to consume more electricity than the entire nation of Australia.
+[0:23:06] But how did Bitcoin achieve this?
+[0:23:08] In summary, digital commodity incentive mechanisms are the perfect markets, and perfect markets have the amazing quality that, when aligned, they are unstoppable and unequivocally powerful.
+[0:23:34] For instance, Bitcoin miners worldwide continuously and aggressively find ways to reduce the cost to mine Bitcoin by purchasing cheap hardware or finding unused lakes of available energy.
+[0:23:45] The system is anti-fragile, constantly killing off bad competition. It is unclosable.
+[0:23:51] Anyone can join, no questions asked, and contributions get paid directly and continuously.
+[0:23:57] No contracts, no HR department.
+[0:23:59] This is capitalism in its purest form.
+[0:24:06] BitTensor is like Bitcoin in many ways.
+[0:24:08] It has a transferable and censorship-resistant token, TAO, which runs on a 24-7 decentralized blockchain substrate, which is auditable and transparent.
+[0:24:20] BitTensor is also run by miners, like Bitcoin, who can exist globally and anonymously.
+[0:24:27] Importantly, and conversely, BitTensor utilizes these same advantages of Bitcoin, which has incentivized its compute network to grow enormously.
+[0:24:45] For instance, when a market is defined on BitTensor, miners worldwide continuously and aggressively find ways of reducing the cost to mine Tau on that market.
+[0:24:54] They purchase hardware, stay up all night, and find every way to reduce costs, procuring all available resources, whether from their own home or from data centers worldwide, both known and unknown, all to create the digital product of intelligence, or anything and everything the network defines.
+[0:25:19] In essence, we leverage the same killer app, where BitTensor differs primarily as the product.
+[0:25:34] Whilst Bitcoin focuses exclusively on the importance of ensuring Bitcoin's total resistance to exterior actors and the immutability of its token economic system, BitTensor focuses primarily on building value-creating markets.
+[0:25:51] Focusing here, the BitTensor paradigm is about being a network, computer, and language for writing systems alongside the market which created Bitcoin's gargantuan size.
+[0:26:21] Once more, focusing here, the BitTensor paradigm is about being a network, computer, and language for writing systems alongside the market, which created Bitcoin's gargantuan size.
+[0:26:38] However, they fundamentally differ in how they use these resources, where Bitcoin simply secures its network by creating one trivial product, namely SHA-256 hashes, which are unusable and not readily transferable into any real problem.
+[0:26:55] BitTensor doubles down, allowing the building of multiple intertwined and complementary sub-incentive systems which build out commodities, like data or bandwidth, with real-world applicable value, culminating ultimately in intelligence.
+[0:27:28] Hmm, that's the close of that section in the article.
+[0:27:48] BitTensor's Core Tech Section
+[0:27:50] Arguably, BitTensor's core technological innovation is the separation of the chain's core functioning
+[0:27:58] transferring funds, etc. from the running of the validation systems
+[0:28:05] which define the markets for its digital commodity creation
+[0:28:09] This is distinct from Bitcoin, Ethereum, Filecoin, and most every digital commodity system on the market today
+[0:28:18] let me read through that once more arguably bit tensor's core technological innovation is
+[0:28:33] the separation of the chain's core functioning which is transferring funds
+[0:28:39] from the running of the validation systems which define the markets for its digital commodity
+[0:28:46] creation because of this separation bit tensor does not need to have a special purpose language
+[0:28:55] for writing these validation systems.
+[0:28:58] They can be written in Rust, Python, C++, or any other programming language.
+[0:29:07] Furthermore, all of the tools required for validating the subnet mechanisms
+[0:29:11] remain off-chain,
+[0:29:14] allowing them to be potentially extremely data-heavy and compute-intensive.
+[0:29:22] That also seemed critical. I'm going to reread that.
+[0:29:25] This is getting denser.
+[0:29:27] Because of the separation from the movement of funds, i.e. TAO tokens or TAO subnet tokens,
+[0:29:46] which is moving economic value around in a permissionless manner
+[0:29:53] by which multiple parties are agreeing at all times
+[0:29:59] to ensure the security of the status or state of the network
+[0:30:04] and that is a separate function from the validation systems
+[0:30:15] themselves operating on the BitTensor compute network
+[0:30:19] or utilizing the available compute from the BitTensor supercomputer, essentially.
+[0:30:26] Those validation systems running, i.e. subnets, are what define the markets for its digital commodity creation.
+[0:30:42] So the definition of the validation system is the mechanism which defines what the digital commodity to be created is utilizing the BitTensor compute.
+[0:31:12] And because of that separation, you can write in any programming language.
+[0:31:18] i suppose i don't necessarily understand why that means any i guess it's just the way that
+[0:31:28] they design the framework that it can operate well yeah often these programming languages are
+[0:31:37] siloed in functionality to my understanding to some extent there is crosstalk and stuff so
+[0:31:43] i'll have to understand more deeply the inner connections between different types of programming
+[0:31:50] languages and how that functions or how they function uh you know across differences effectively
+[0:31:57] furthermore all of the tools required for validating the subnet mechanisms remain off
+[0:32:09] chain allowing them to be potentially extremely data heavy and compute intensive because
+[0:32:19] the tools required for validating subnets
+[0:32:23] to find mechanism by which digital commodities are created
+[0:32:30] and then measured against that definition,
+[0:32:36] those tools or other bits of heavier code base
+[0:32:42] running protocols or mechanisms,
+[0:32:47] those can be off-chain.
+[0:32:49] I'm assuming on nodes that are operating or rather on compute that are onboarded and operating as a node, validator node on the BitTensor network.
+[0:33:03] on those individual computing hardware devices that is where these heavier potentially heavier
+[0:33:15] and compute intensive workloads or mechanisms live rather than always running against an on-chain
+[0:33:26] stored mechanism i suppose i'll have to understand that a bit more but i i get i think what it's
+[0:33:32] saying the important part to take away is clearly that you can run you know a lot of people when i
+[0:33:38] talk to them and say something about doing anything in blockchain they don't understand
+[0:33:42] that you can put heavy data itself on the blockchain they think you can just reference
+[0:33:46] hashes but they don't understand that you can actually run compute intensive workloads you can
+[0:33:54] store data of imagery and spatial data sets and and you know satellite data sets things that start
+[0:34:02] getting heavy things that indelible are starting to work with you know and i want to explore other
+[0:34:07] more machine learning and algorithmic design type workflows to particularly with quantum computing
+[0:34:15] and such crypto quantum cryptography all those things i need to understand how you know those
+[0:34:21] will be core mechanisms i would imagine of how indelible could potentially define
+[0:34:25] a digital commodity and its measurement for trustworthiness to be then and worthy of
+[0:34:35] entering the bit tensor ecosystem yeah okay reading on for instance in bit tensors flagship
+[0:34:43] commodity market subnet one intelligence providers are validated for answering queries using a
+[0:34:50] machine learning model those outputs are themselves validated using machine learning models
+[0:35:03] expensive and large ones which can subsequently learn and be adapted without any information
+[0:35:10] moving between the validator set and the chain this would be impossible on nearly any available
+[0:35:16] blockchain okay i was just about to start questioning things but the next paragraph
+[0:35:26] looks like it's getting into it so i'll just keep reading what makes this possible i.e the
+[0:35:34] fact that no information moves between validator sets and the chain being impossible
+[0:35:46] on other available blockchain networks.
+[0:35:50] What's making that possible is the Yuma consensus, or YC.
+[0:35:56] Yuma consensus is the mechanism BitTensor runs on its chain
+[0:35:59] to enforce that there is agreement between the validators
+[0:36:03] of the individual sub-mechanisms in BitTensor's network.
+[0:36:09] Isn't that right?
+[0:36:26] By analogy, Yuma consensus is the central processing unit of BitTensor.
+[0:36:32] hmm yc takes the varying incentive mechanisms written by developers and transforms them into
+[0:36:41] an incentive landscape whereby agreement is reached and miners are forced to act in the way
+[0:36:48] defined by the people who write the consensus mechanisms for the individual subnets
+[0:36:54] i'm gonna have to reread that a bit and unpack it more so subnet one is an intelligence provider
+[0:37:08] are being validated or measured
+[0:37:12] for the answering queries
+[0:37:16] for answering a query using a machine learning model.
+[0:37:20] The outputs of that machine learning model
+[0:37:24] from their node, the miner's node
+[0:37:28] gives to the
+[0:37:32] validator to validate. Those outputs are themselves validated
+[0:37:36] using the ML models, expensive and large ones,
+[0:37:40] which can subsequently learn and be adapted.
+[0:37:43] Does that have any information
+[0:37:44] moving between the validator set and the chain?
+[0:37:48] So there's agreement between the validators
+[0:38:02] of the individual sub-mechanisms in the network.
+[0:38:05] Euma consensus is essentially the CPU of BitTensor,
+[0:38:08] taking the varying incentive mechanisms
+[0:38:11] written by developers and transforms them
+[0:38:14] into an incentive landscape,
+[0:38:15] whereby agreement is reached
+[0:38:16] and minors are forced to act in the way
+[0:38:18] defined by the people who write the consensus
+[0:38:20] mechanisms for the individual
+[0:38:22] subnets, they must all agree
+[0:38:24] to the human consensus
+[0:38:26] and function
+[0:38:27] on top of them.
+[0:38:32] After reading the article itself,
+[0:38:35] the unique innovation
+[0:38:37] of YC,
+[0:38:38] or human consensus,
+[0:38:39] is that it is agnostic
+[0:38:43] to what is being measured.
+[0:38:45] All bold.
+[0:38:48] Pivotal for
+[0:38:49] indelible, I assume.
+[0:38:50] agnostic to what is being measured and allows for fuzzy consensus around probabilistic truths
+[0:38:57] truths like intelligence indeed yc was essential for the validation of intelligence
+[0:39:09] given the nature of that amorphous information theoretic commodity what the we need to define
+[0:39:20] I need to define for myself a Morphous Information Theoretic Commodity.
+[0:39:27] And Morphous, like, it's not, it's always changing, not a definable shape or style of information.
+[0:39:49] YC is what makes BitTensor fundamentally distinct from various other blockchain projects,
+[0:39:54] most of which write their validation systems directly into their chain
+[0:40:00] and thus make the problem being solved, or the way it is solved, immutable down the road.
+[0:40:11] Yuma Consensus has no such limitations.
+[0:40:15] It's moldable because as we're redefining measure validation metrics
+[0:40:21] to point it at different problems,
+[0:40:30] it allows an open-ended competition to unfold
+[0:40:37] across the global scale of people with internet connections
+[0:40:40] to constantly be pointing the BitTensor intelligence network
+[0:40:48] at different specific problem statements
+[0:40:53] with no care as to how someone, i.e. a miner,
+[0:41:01] solves the problem presented to them by the subnet owner.
+[0:41:06] It doesn't matter how they solve the problem.
+[0:41:08] It just matters that the validation set, i.e. the metrics and measurements by which the subnet owner defines what is a successful deliverable or digital commodity in this case, qualifies as.
+[0:41:36] And as long as what the minor or participant provides measures up against that validation system, they get it.
+[0:41:49] So the point being that if problems are solved or stagnate, they can always continue competition to create better solutions.
+[0:41:59] And we can define better by an array of metrics.
+[0:42:04] And then if solutions have stagnated on the fact that the problem has now been quelched, then that subnet no longer is really making use of the BitTensor intelligence network or computational power that is available within the BitTensor ecosystem to solve problems.
+[0:42:40] And therefore, that solution is now openly and permissionlessly available to all users globally.
+[0:42:49] Again, all these people participating are earning value from that commodity that's now available.
+[0:42:56] And furthermore, the BitTensor computational power can now be redirected through a subnet owner redefining a problem and measurements, validation sets.
+[0:43:09] thereby sparking new competition solving more and more problems yeah i'm curious if my understanding
+[0:43:19] is on point or not here i think it is we'll have to do some deep analysis of this whole
+[0:43:26] converse read along slash conversation to my self but for now i'm going to continue on
+[0:43:33] reading the next section of the article because that closed the yc
+[0:43:41] core tech section. Why should business people care is the next section. The ability to write
+[0:43:51] a multiplicity of BitTensor incentive systems and have them concurrently run within a single
+[0:43:57] token ecosystem is not just cool. It's absolutely essential for building decentralized organizations
+[0:44:04] which can compete with large corporations. Google has an AI team backed by a storage team
+[0:44:11] plus a compute team all under one roof,
+[0:44:13] whilst you, without BitTensor,
+[0:44:15] are forced to use 10 different token economic markets
+[0:44:18] on 10 different chains.
+[0:44:25] BitTensor gives you all of it,
+[0:44:26] an AI team, a storage team, a compute team,
+[0:44:29] and anything else that can be dreamed of,
+[0:44:31] all under a single token framework,
+[0:44:33] turning Tau holders into effective,
+[0:44:37] decentralized cloud providers,
+[0:44:41] backed by an incentivized,
+[0:44:43] adapting and ever-improving infrastructure.
+[0:44:49] Tau is the bridge between clients and this mega-computer, plus the resources that are being created through various sub-network mechanisms.
+[0:45:01] In BitTensor, this is the main functionality of Tau.
+[0:45:06] Functionality, which hitherto was only within the reach of immense super-corporations like OpenAI, is now accessible in one non-permissioned place.
+[0:45:17] BitTensor's technology was built for developers primarily, but just like any information technology, BitTensor enables business opportunities.
+[0:45:33] Whilst its initial support is vastly driven by a community of technologists, BitTensor's impact will multiply once business professionals also understand the potential of decentralizing applications powered by intelligence.
+[0:45:46] Close of the Why Should Business People Care section.
+[0:45:50] and then into the what's in it for developers section rereading and looking at the tau token
+[0:47:04] sorry um all right what's in it for developers the exercise is now to find old applications that
+[0:47:12] are slow expensive archaic highly permissioned or not meeting the required needs and figure out if
+[0:47:18] they could be rethought via incentive mechanisms for the same things developers must learn about
+[0:47:24] digital commodity markets and ask if old processes can be replaced by open ones. If you fall in one
+[0:47:33] of these categories, you are in an excellent position to start diving into BitTensor.
+[0:47:38] Machine learning engineers, intelligence companies, trading firms, network infrastructure companies,
+[0:48:11] data acquisition companies oracles infrastructure providers mining teams for all of the above
+[0:48:20] anyone who wants to have a say in the future of technology bit tensor is open to innovators and
+[0:48:30] for the first time developers have the opportunity to monetize their ideas for the grand resource
+[0:48:36] allocation system that they want drawing together huge quantities of resources under incentive
+[0:48:43] driven compute systems without the need to engage in the creation of an entirely new chain.
+[0:48:50] BitTensor provides a platform to build these systems in one place. It thus provides a one-stop
+[0:48:56] shop for those seeking all the compute requirements for building unstoppable applications on top of
+[0:49:02] an incentivized infrastructure. Okay, now I'm speaking. That seems highly aligned to Indelible
+[0:49:09] as a network infrastructure company
+[0:49:11] or infrastructure provider company,
+[0:49:14] as well as creating mining teams
+[0:49:16] for all the above, as it said,
+[0:49:18] and the fact that we want to have a strong say
+[0:49:20] in the future of technology.
+[0:49:23] Oh, wonderful.
+[0:49:24] Also trading firms,
+[0:49:25] because we are effectively operating.
+[0:49:28] Well, it can become,
+[0:49:32] Alvera Protocol can play a role potentially
+[0:49:38] on the side of like being a trading firm,
+[0:49:43] quote unquote,
+[0:49:43] And looking at correlations between myself outside of Indelible as an Alvera basket manager, fund basket manager.
+[0:49:53] Or, yeah, and see if, what the correlations are between being a trading firm on a DeFi protocol that's in growing phases from the Ethereum network on.
+[0:50:09] soon to also encompass
+[0:50:15] BNB, it also has BASE already
+[0:50:19] talk about Solana to come, etc. Eventually maybe they
+[0:50:24] tie into the TAO network
+[0:50:26] and particularly maybe because I am an Alvera Protocol
+[0:50:32] Basket Manager and have been since the beta testing
+[0:50:36] of the protocol and platform and continue to remain
+[0:50:40] an active participant with five baskets active there might be some opportunity for me to help
+[0:50:50] connect other protocol to the tau economic and digital commodity markets
+[0:50:58] i.e through the call to action of trading firms okay back to reading the article now open markets
+[0:51:19] open ownership section. At its core, BitTensor is a horizontally scalable cryptography-based
+[0:51:39] resource allocation protocol that is also open to contribution. However,
+[0:51:45] what makes it so powerful from a technical standpoint is what makes it equally attractive
+[0:51:51] from a humanistic perspective. That's because the inverse of BitTensor's ability to attract
+[0:51:58] resources from the wider world is its ability to distribute real visceral ownership back out to
+[0:52:06] that same world pause for my thought that is a pivotal component of indelible's core purpose
+[0:52:17] humanistic technology development and design to serve human flourishing and i would even
+[0:52:27] incorporate living systems flourishing as humans are in relation with all living systems
+[0:52:43] and recognition of that would serve the betterment of it in my opinion okay back to it
+[0:52:58] in essence bit tensor's permeability to contribution is its permeability to control
+[0:53:07] You can own the network in the same manner I, as a long-term developer of BitTensor, can own it.
+[0:53:18] This is a quality of open ownership systems, which, like its predecessor, open source software, re-evaluates what makes things good.
+[0:53:30] In open source, we give the code away.
+[0:53:32] In open ownership, we give the control away, to the same effect and from the same principle.
+[0:53:37] that which is the most open to contribution and control is the most open to innovation
+[0:53:45] and therefore most likely to align with the largest group of people is a pivotal component
+[0:53:52] of what makes well this is my words this is a pivot i find that to be a pivotal component
+[0:53:58] of redefining what makes things good on top of those historic open source
+[0:54:06] notions and ideologies okay back to this article this is as simultaneously vital
+[0:54:20] the only thing capable of competing with the largest corporations is the unity of everyone
+[0:54:29] as it is ethical hold up let me see that again this is as simultaneously vital the only
+[0:54:51] wait wait this is simultaneously vital the only thing capable of competing with the largest
+[0:55:15] corporations is the unity of everyone as it is ethical the excessive centralization of control
+[0:55:21] especially around ai poses the greatest risk to the human race the concentration of power
+[0:55:27] inevitably creates biased decision making controlled access to benefits and significant
+[0:55:33] abuse satoshi understood that the centralization of power over money inevitably creates corruption
+[0:55:43] that is the reason that bitcoin sought to decentralize finance this truth maps self
+[0:55:49] evidently onto humankind's most valuable digital resources ai must not be owned by the few for the
+[0:55:56] same and exponentially more dangerous threat because centralization of power inevitably
+[0:56:10] creates corruption with money we've seen the damage imagine the damage of i mean we don't
+[0:56:18] even have to imagine we're already seeing but yeah geez i must not be owned by the few
+[0:56:23] and in conclusion it is important to revisit that there is often a parallel between what should be
+[0:56:35] for technological reasons and what should be for bigger issues facing the human race
+[0:56:41] That is worth unpacking.
+[0:56:51] All right, back to just reading the conclusion.
+[0:56:53] It is important to revisit that there is often a parallel between what should be for technological reasons and what should be for bigger issues facing the human race.
+[0:57:04] Technologically, BitTensor makes sense.
+[0:57:07] Abstracted computing markets are the most powerful tool humanity has ever had for aligning digital resources.
+[0:57:13] And humanistically, open ownership systems are tools for the bottom-up placing of these resources directly into people's hands.
+[0:57:32] BitTensor is the ecosystem, and Tau is the mycelial network connecting humanity with the future of artificial intelligence,
+[0:57:40] such that its control can be ethically united with a life-affirming and truly democratic future for humanity alongside machines.
+[0:57:49] We are approaching a forking point for mankind. Down one road is the centralization of power
+[0:58:00] and resources in large regulated industries who have entrenched and overbearing access to the
+[0:58:06] best-in-class intelligence and computers. Down the other road is the potential for sharing these
+[0:58:13] resources through open protocols via technological foundations which enable global participation
+[0:58:19] and ownership. BitTensor finds itself at the precipice of a completely new age of computing,
+[0:58:28] supercomputers via abstracted markets. This precedence shines forth by taking the greatest
+[0:58:37] financial innovation our planet has ever seen, then wedding it to the real world. Bitcoin meets
+[0:58:44] artificial intelligence. We can do it. We have the people, we have the desire, and we have the
+[0:58:49] technology the end but tensor runs it oh wow okay abstracted computing markets
+[0:59:03] okay indelible clearly has a role to play inside of the age of computing whereby abstracted markets
+[0:59:22] create supercomputing capability if they're if bit tensor is to have supercomputer capability
+[0:59:29] which it already does to be fair
+[0:59:31] and I've already seen a subnet
+[0:59:34] offering up quantum computing resources
+[0:59:38] to the global BitTensor network
+[0:59:41] and that's just incredible
+[0:59:44] so if we're going to have all this power
+[0:59:47] on BitTensor for intelligence
+[0:59:50] taking action, making decisions
+[0:59:53] and even taking physical actions
+[0:59:57] through human, sorry, through robotics of any kind
+[1:00:01] or other physical AI systems, quote unquote.
+[1:00:09] Indelible has a role to play to ensure
+[1:00:10] that all the data input into the BitTensor network,
+[1:00:17] which to take it a next step further is,
+[1:00:23] like, what does that mean Indelible needs to do?
+[1:00:25] It means that Indelible needs to be exploring
+[1:00:29] the frontier of breaking all of these systems
+[1:00:33] or just showing that people have broken these systems in reliably reproducible ways
+[1:00:41] so that we know what data should and should not be trusted.
+[1:00:47] And when we find data that should not be trusted due to its vulnerabilities or available threat surface,
+[1:00:57] well that's where indelible prototypes solutions to close the gap and create trust by the function
+[1:01:06] of that system such that now it can be stood upon within the massive supercomputer that is
+[1:01:12] bit tensor owned by the people of the planet it's a big call to action indelible has been working
+[1:01:19] in its own big call to action.
+[1:01:28] It seems like this is the merge we've been looking for.
+[1:01:32] So I'm going to continue down exploring this road
+[1:01:35] and next is the white paper.
+[1:01:39] But yeah, save this and we'll analyze it in pieces
+[1:01:43] as I go through each of these documents
+[1:01:45] and conversational like this.
+[1:01:47] So I'm going to close this up.
+[1:01:49] I'll start a new one for the white paper.

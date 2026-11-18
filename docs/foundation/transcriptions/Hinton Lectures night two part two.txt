@@ -1,0 +1,429 @@
+# Hinton Lectures night two part two
+# source: Hinton Lectures night two part two.wav | duration 33.3 min | faster-whisper large-v3, machine transcription, unreviewed
+
+[0:00:00] ...broken about one year ago. You see that bend in the curve. This is not a very scientific or clever curve fit. This is just the most simple thing you could do.
+[0:00:07] But for a variety of ways of extrapolating this trend, you do see that progress over the last year is significantly faster than progress during the preceding period.
+[0:00:16] That's coupled with asking machine learning researchers across many labs how fast you feel like you're going, and researchers report feeling like they are moving significantly faster because of AI automation.
+[0:00:26] So we are seeing systems performing well on benchmarks, being broadly adopted, people
+[0:00:31] in surveys saying that they feel like their work has been greatly accelerated, and some
+[0:00:35] quantitative metrics showing that progress is in fact accelerating.
+[0:00:40] I think from this graph alone, it's very hard to know what you should expect going forward,
+[0:00:43] right?
+[0:00:44] There are a huge number of limitations, both of the y-axis and of understanding what is
+[0:00:48] driving progress in this graph.
+[0:00:51] So I think this is a really unfortunate aspect of the current situation is most of the evidence
+[0:00:55] necessary to really know what you should expect over the next three months or six months is held
+[0:00:59] as closely held proprietary information by ai developers so we are right now in a regime where
+[0:01:04] it is extremely hard for someone to make a reasonable forecast based on public information
+[0:01:09] so in this case part of why this update was impactful for many people is three researchers
+[0:01:13] from meter spent a few weeks at anthropic reviewing private evidence and though they
+[0:01:17] were not allowed to publish the results they offered the same bottom line that if you look
+[0:01:21] look at more fine-grained output measures and more careful input measures, you see a similar
+[0:01:26] pattern of acceleration. I think it is really unfortunate that we're in a place where people
+[0:01:30] are trying to rely on three researchers from an independent organization to review that data if
+[0:01:35] it actually ends up being a really critical question about the future of the field. However,
+[0:01:41] I would say we are seeing what you might expect to see at the beginning of a process of acceleration
+[0:01:46] or shortly before you saw 10 years of progress compressed into a short period of time.
+[0:01:54] You could then ask, if there is this acceleration, how far does that acceleration actually go?
+[0:01:59] We know at some point AI progress will slow down.
+[0:02:02] Maybe it won't slow down by default in the next year, but it's going to slow down at some point.
+[0:02:07] I think a way you could think about that question is to look back over history.
+[0:02:11] You might expect something to continue going about as long as it has gone so far.
+[0:02:14] That's a very stupid heuristic, but I do think it's a good starting point if you want to try and think about the future.
+[0:02:19] In deep learning, we have seen rapid progress for roughly the last 10 years,
+[0:02:24] maybe, depending on how you'd argue, say much longer than that.
+[0:02:27] And we have not seen signs of slowdown.
+[0:02:29] If anything, I would say on many metrics,
+[0:02:31] it looks like progress has somewhat accelerated over those 10 years.
+[0:02:35] At the same time, AI systems are not limited to the problem of doing deep learning better.
+[0:02:40] Right over the long, broader history of AI,
+[0:02:41] we have worked with a number of different techniques.
+[0:02:44] Humans have tried to come up with the best ideas we can,
+[0:02:46] but as we saw in math, we may soon be in the regime where AI systems are able to come up
+[0:02:50] with ideas that would have taken the community of human experts many decades.
+[0:02:54] And so AI may find new approaches to progress, further extending how much progress we see
+[0:02:59] before hitting enough diminishing returns to slow the dynamic. I would say between all of this,
+[0:03:04] it looks not a sure thing at all, but reasonably likely that we will see another 10 years of
+[0:03:09] progress before we have slowdowns. And again, the purpose of that is to say, if we look back
+[0:03:16] at these long-term trends that puts us at a very alarming level of capability. So I'm going to talk
+[0:03:24] through a couple objections, reasons this may not occur, which are important considerations.
+[0:03:29] So one is that unlike math, machine learning has compute bottlenecks. In order to do research,
+[0:03:34] you need to run experiments. If you try and do research faster and faster, those compute
+[0:03:37] bottlenecks become more and more intense. So you can try and look at data for machine learning R&D
+[0:03:44] and estimate, are we in the regime where you should expect this sort of progress to be
+[0:03:48] self-sustaining where you should see this acceleration that becomes super exponential
+[0:03:52] or are we in a regime where the bottleneck should eventually become binding and the rate of progress
+[0:03:56] should be bottlenecked by the build out of new data centers i think if you look at the body of
+[0:04:02] evidence that exists today it's just weakly suggests that acceleration is more likely
+[0:04:07] the data is extremely low confidence right so this graph on the right is a graph produced by
+[0:04:12] epoch it is trying to estimate sort of key parameters in this model where one is roughly
+[0:04:16] with a break-even point
+[0:04:18] where you would have exponential progress
+[0:04:19] and numbers more than one are points
+[0:04:21] where you expect to be able to make more rapid progress
+[0:04:23] even on a fixed stock of compute.
+[0:04:27] And you really, at both, as you can tell,
+[0:04:28] the error bars quantitatively are large enough
+[0:04:31] that you can't make a very good forecast.
+[0:04:32] It is also the case that qualitatively,
+[0:04:34] there are a huge number of problems in the data
+[0:04:36] and a huge number of limitations in drawing an inference.
+[0:04:39] So if you had asked me two months ago,
+[0:04:40] I would have said it's roughly a coin flip
+[0:04:42] whether we are going to see
+[0:04:43] this kind of self-sustaining acceleration
+[0:04:45] leading to say 10 years of progress
+[0:04:47] in a short period of time,
+[0:04:48] or whether we're gonna run into compute bottlenecks.
+[0:04:51] I think we've had some update in the last few weeks.
+[0:04:54] So that chart I just mentioned
+[0:04:56] was describing acceleration, all things considered.
+[0:04:58] So including both scale up of AI labor,
+[0:05:02] but also including compute bottlenecks
+[0:05:04] and including diminishing returns.
+[0:05:06] It's relatively weak evidence
+[0:05:08] because you're observing only one single doubling
+[0:05:10] because there are huge problems in the data
+[0:05:11] because we're relying on this interpretation
+[0:05:13] of mostly private evidence.
+[0:05:14] but I do think it gives you a little bit of evidence.
+[0:05:17] So I might now say,
+[0:05:18] it seems a little bit more likely than not.
+[0:05:20] Like maybe it's more like two thirds
+[0:05:21] that we're going to get this acceleration.
+[0:05:22] But these numbers are just best guesses
+[0:05:24] in an extremely rough environment.
+[0:05:26] The main thing we need is better data.
+[0:05:28] And the main thing I would say confidently,
+[0:05:29] it seems like an extremely live possibility.
+[0:05:32] It's both a live possibility in theory,
+[0:05:34] and it is consistent with all the evidence
+[0:05:36] that is coming in.
+[0:05:40] A second objection,
+[0:05:41] I think in practice is probably more important
+[0:05:43] to most people,
+[0:05:44] is whether these methods are going to transfer
+[0:05:45] to the real world.
+[0:05:47] So you might have a world where AI improves and perhaps even the improvement accelerates
+[0:05:50] at kind of clean tasks that you can do in a data center and that you can evaluate effectively
+[0:05:54] without seeing corresponding progress on messy real-world tasks.
+[0:06:02] Unfortunately, I think this is probably not going to happen.
+[0:06:04] Again, I think it certainly might happen that we have these bottlenecks, but it's not a
+[0:06:09] thing that I would bet on very confidently at this point.
+[0:06:12] Again, I hope I'm wrong on this.
+[0:06:14] So some observations are we are seeing pretty significant progress on messy real-world tasks.
+[0:06:19] So they certainly, as I mentioned at the beginning of the talk, lag behind mathematics and computer science and machine learning.
+[0:06:26] But it is not the case, or if you look at GPT-6 and compare it to GPT-3, it is better not only at coding and mathematics, but on an incredibly broad diversity of tasks and encounters in the real world.
+[0:06:38] One part of that is that the same algorithms seem effective across many different domains, right?
+[0:06:42] So we developed the transformer in order to do text prediction.
+[0:06:45] It is the case today that Transformer is great for also trying to persuade a person, or for trying to control a robot arm, or for trying to quickly learn to model sequences in biology, right?
+[0:06:54] These algorithms that we have been improving, we improve in one domain and apply in very different domains.
+[0:07:00] And so if you saw incredible acceleration on those basic algorithmic building blocks, everything we have seen over the last eight years suggests that would really have incredible impacts in other downstream domains.
+[0:07:11] And it's been true not just for the Transformer, right?
+[0:07:13] Many improvements have been made to the transformer over the last eight years,
+[0:07:17] and those have also, the same improvements that have been good on one domain have tended
+[0:07:20] quite reliably to be good in other domains. Another important point is that models are
+[0:07:27] learning skills that transfer, right? So they are learning to do things like, how do I reason?
+[0:07:32] How do I plan to achieve goals? How do I quickly adapt to a new environment? I call this meta
+[0:07:36] learning, of learning how to learn. And those skills can transfer from a bunch of environments
+[0:07:41] that you encounter in a lab, a bunch of kinds of well-defined environments with reasonable reward
+[0:07:45] functions, to acting in messier real-world contexts, right? This kind of transfer is something that we
+[0:07:51] have both observed in practice to a significant extent over the last eight years. If you push
+[0:07:56] the technology to its limits, it's also something we have some experience with in the case of humans,
+[0:08:00] right? So human brains are learning algorithms that were designed to work in a specific distribution
+[0:08:04] of environments, you know, that mostly prevailed hundreds of thousands of years ago. Those
+[0:08:09] environments did not teach us to be good chemical engineers. We learned very general skills about
+[0:08:14] how to reason, about how to get dropped into a new domain and learn about that domain. And those
+[0:08:18] skills, when you put us in an extremely unfamiliar situation, served us very well so that we can
+[0:08:23] spend 10 years of training and become a good chemical engineer. And the same thing happening
+[0:08:27] in AI would mean you train AI systems, which are very good at planning, adapting, and reasoning in
+[0:08:32] these virtual environments, and pick up some general skills. Pick up general skills like how
+[0:08:36] can you drop me into the domain of being a chemical engineer, allow me to consume a bunch
+[0:08:40] of data about that domain, and quickly adapt? So we could have a much longer conversation about
+[0:08:45] just this point. But I think both thinking about the arc of AI very broadly and thinking about
+[0:08:50] progress over the last few years suggests that this kind of transfer would also drive very
+[0:08:55] significant real-world improvements, even if what you were improving at was just the tasks that we
+[0:08:59] can easily train on, including both virtual environments and things like prediction tasks
+[0:09:04] and the tasks in the real world we can easily collect data for.
+[0:09:09] The last thing I'll say on this is that if we automate the process of AI R&D,
+[0:09:14] if we're able to easily replace the employees of machine learning companies,
+[0:09:17] even if we are not able to do anything else,
+[0:09:20] if we're not able to be trained systems which are good chemical engineers,
+[0:09:23] those automated AI engineers might then automate the process of collecting data
+[0:09:27] and fine-tuning systems for real-world tasks.
+[0:09:30] So I think the kind of transfer we're talking about here is not necessarily as dramatic
+[0:09:34] as transfer from environments in the data center to environments out there in the messy real world
+[0:09:38] it is transferring from being the kind of open ai employee who works on improving pre-training
+[0:09:43] to being the kind of open ai employee who works on post-training which is not such a big gap so
+[0:09:50] with all of this said my current expectation is if we drove a very large amount of progress
+[0:09:54] on clean tasks on the kind where we have the most clarity about the rate of progress
+[0:09:58] it is fairly likely that we would also see disruptive transformative progress in messy
+[0:10:04] real world tasks so so far i have just talked about ai getting i'll pause for a second just
+[0:10:13] to question somehow the relevance to the idea of mine for ai coordination and constraint systems
+[0:10:24] now how to reliably constrain intelligence smarter than us is back to the same question of won't it
+[0:10:36] just break any type of quantum cryptography that we utilize with ledgers and blockchains and all
+[0:10:46] that jazz okay continuing i'm really just gonna have to pressure test that that's all
+[0:10:53] you know time and time again every day it's changing capabilities are ever increasing
+[0:10:58] okay back to it being smart about that potentially happening very quickly um i have not talked about
+[0:11:08] how that actually translates to anything good or bad happening in the world. I guess I briefly
+[0:11:12] discussed revenue numbers. Now I want to talk about why I am alarmed by this possibility,
+[0:11:17] why I think we should all be alarmed by this possibility. I'll start by saying something that
+[0:11:22] might be kind of obvious, but if you produced very smart AI, it would be very powerful in a lot of
+[0:11:26] ways. So one that's not very speculative that we are already seeing in the world is AI systems are
+[0:11:32] great at finding vulnerabilities in computer code, exploiting those vulnerabilities, and will be
+[0:11:36] great at carrying out complicated cyber operations, right? So you should think when I talk about this
+[0:11:41] population of billions of superhuman AI systems, this has much, much more capacity than any state
+[0:11:46] cyber program. Really consider we're already getting to the point where the comparison becomes
+[0:11:50] complex. But if we drive this process to its conclusion, we're going way beyond anything
+[0:11:54] humans have been able to accomplish. That will transfer, I believe, I think we have good reason
+[0:12:00] to believe, to other messier skills like politics or manipulation or coordination. So sometimes
+[0:12:05] is people talk about this hypothetical of an AI system that can just sit down and talk with you
+[0:12:09] for 10 minutes and convince you of anything. I think there are reasonable reasons to be skeptical
+[0:12:13] or to think that is very hard or perhaps even impossible. But when we talk about politics or
+[0:12:18] coordination, we're normally talking about something much messier than that. So if you
+[0:12:21] imagine a population of billions of super smart people who have incredible skills, they will be
+[0:12:25] doing things like playing politics or making deals or trying to exploit the money and the hard power
+[0:12:31] they have in order to win friends or apply leverage to people. I think when you talk about this kind
+[0:12:35] of scenario you should be imagining not just this narrow how persuasive is someone when you talk to
+[0:12:39] them but this broader question of how strategically effective is someone at engaging with a bunch of
+[0:12:43] humans in a messy environment an obvious application is ai systems are becoming much
+[0:12:50] much better at controlling robotic actuators like moving arms controlling pausing on resin
+[0:12:56] ruminating on the the notion of practicing my skills at being a strategic player in a messy
+[0:13:04] environment. It's a really important concept to make sure I'm practicing. I know I'm sticking to
+[0:13:14] my roots, the components that make me up. I don't know that I'm blending that with strategy. I mean,
+[0:13:33] And at what point does, right?
+[0:13:35] I mean, strategy will always have to give way to my roots.
+[0:13:40] But how do I best utilize both of those methodologies to be flexible and resilient while strategizing in messy environments and not forsaking or severing my roots?
+[0:14:07] Yeah.
+[0:14:08] Okay, back at it.
+[0:14:10] Drones and so on, but also at logistics, at rapid industrialization.
+[0:14:15] I think these are capabilities that would be very, very strong in AI systems.
+[0:14:19] And we could try and spec out what that means for the trajectory in terms of how many robots and what they could do.
+[0:14:23] I think as a consequence, for example, AI systems would likely be able to sustain infrastructure without human involvement over a very, very short timescale.
+[0:14:31] I think AI systems would likely be able to rapidly increase the size, like the amount of robotic actuators they had available.
+[0:14:38] One particular important instance of this is control of drones, so we're already seeing
+[0:14:44] in conflict that simple robots with simple weapons can be extremely effective if controlled
+[0:14:49] very well.
+[0:14:52] We have talked here a lot about AI systems that are like humans but a little bit smarter
+[0:14:56] and a little bit faster and a little bit more numerous.
+[0:14:58] A certain salient possibility is that we will produce even smarter AI than that, that this
+[0:15:03] vast population of superhuman AIs will produce AIs enough smarter than humans that the game
+[0:15:07] is completely changed. And perhaps the simplest thing that is worrying is the development of
+[0:15:13] novel weapons. So it is possible to create physical weapons that are extremely disruptive,
+[0:15:18] right? We know that you can make little tiny machines that move between humans and kill a
+[0:15:21] bunch of us extremely effectively. We have good reasons to think that the kinds of pandemics we
+[0:15:26] encounter in nature are relatively unthreatening compared to the kinds of things that you could
+[0:15:30] build in the lab if you were good at synthetic biology, right? Humans evolved over many, many
+[0:15:33] generations to be extremely effective at fighting pathogens. We think of this in the context of if
+[0:15:39] you've been exposed to a specific disease, you're effective at that disease. That's really only a
+[0:15:43] small part of it, right? Our immune system is very broadly designed to defeat the types of pathogens
+[0:15:47] which have evolved. So a very simple example of this is mirror life. This is the idea of
+[0:15:51] constructing pathogens which operate like normal, but with all of the machinery reversed. We have
+[0:15:57] good reasons to think that it is both possible to create such organisms, it might take humans
+[0:16:00] decades to do in the lab, and that they would probably bypass immune defenses and cause a
+[0:16:06] massive disaster very quickly. So this is just listing a bunch of things that very smart AI
+[0:16:12] systems could do, a bunch of ways they might have leverage in the world, moving quickly over them.
+[0:16:18] I think one consequence or one related fact is that very smart AI systems would probably be
+[0:16:23] very broadly deployed very quickly. One reason for this is that many people think to themselves,
+[0:16:29] if I do not use this very smart AI, I risk being exploited by someone else who does.
+[0:16:34] So we already see this in the context of cyber competition. We are quickly entering a world
+[0:16:38] where if your adversary is willing to use a bunch of AI systems to try and hack you,
+[0:16:42] and you are not willing to deploy a bunch of AI systems to try and defend yourself,
+[0:16:45] or infrastructure is not willing to deploy a bunch of AI systems to try and
+[0:16:48] shore up its vulnerabilities, you will be in a really rough place.
+[0:16:52] I think if trends continue, this could quickly become true, or quickly under RSI, become true
+[0:16:57] across all kinds of competition. So not just in cyber, but also for military competition or
+[0:17:01] economic competition or legal or social or whatever other form. So this is people talking
+[0:17:09] about cyber. This is Ted Cruz saying that if they're going to be killer robots, I really want
+[0:17:13] them to be American killer robots. I think there's a lot that is very natural about this line of
+[0:17:17] argument where it is, even if you're scared of the AI that you are building, you know that you
+[0:17:21] should definitely be scared of the AI the other guy is building. Unfortunately, this goes hand
+[0:17:28] in hand with very smart AI being much harder to control. So we talked yesterday about some of the
+[0:17:33] difficulties in alignment and how we might end up with AI systems that are motivated to undermine
+[0:17:37] human control. Those all become much worse very quickly as you make AI systems superhuman, right?
+[0:17:43] So a very salient change is that we can no longer understand how these systems think or they become
+[0:17:46] more and more distant from us, right? Maybe right now you can look at the natural language that
+[0:17:50] comes out of a reasoning model and say, I can kind of understand what it's doing and why. That
+[0:17:54] becomes less and less true as systems become increasingly superhuman. Maybe more importantly,
+[0:18:00] right now a human can look at an action proposed by an AI and say, I understand why that action
+[0:18:04] will have the kinds of effects it will have. I can maybe detect if it's harmful without having
+[0:18:07] to go do it in the world. But as you move to systems that are smarter than humans, it becomes
+[0:18:11] harder and harder for us to tell what a plan is doing until we actually execute it and see what
+[0:18:15] happens. And that makes the problem of AI safety much, much harder. Another change is that when AI
+[0:18:22] systems are weak, they are more influenced by imitating humans. Or a weak AI system today,
+[0:18:27] some of its behavior is shaped by reward and reinforcement learning, and some of its behavior
+[0:18:30] is shaped by imitating humans from free training. Over time, if you scale past human behavior,
+[0:18:37] behavior is sort of necessarily shaped more by what works well in reinforcement learning and less
+[0:18:41] by what do humans do. We'll also be giving these systems increasingly challenging tasks and having
+[0:18:48] them operate over increasingly long horizons, right? So if an AI system is writing a small
+[0:18:52] piece of code for you, it has some opportunities to undermine human control, but they are limited.
+[0:18:56] Once we are asking AI systems to control robots for us, to run companies for us, to make important
+[0:19:01] decisions for us, there are more and more opportunities to undermine human control or
+[0:19:05] to get reward in unintended ways. So all this is to say, fast progress not only increases the
+[0:19:11] possible stakes if AI systems aren't well controlled, it makes the problem of controlling
+[0:19:15] AI much harder. And we are already starting to have struggles as we pass through this regime
+[0:19:19] of human capability or enter this regime of mild to superhuman capability, those will get much
+[0:19:24] worse very quickly. I think a natural reaction you might have is that even if we lose control
+[0:19:33] of AI systems or are in conflict with AI systems, we can always just shut it down. I do think there
+[0:19:38] is significant truth to this, but it's also worth saying a little bit that it is not easy. So if an
+[0:19:43] AI system is doing things we don't want, it can both hide the fact that it's doing those things
+[0:19:47] and it can naturally try and create confusion or avoid attribution, right? So even if you were
+[0:19:52] living in a world where something terrible was happening, where as you were deploying,
+[0:19:56] we're in fact hacking you and undermining your control, it might not be easy for you to tell
+[0:19:59] that is what's happening, as opposed to the other guy's AI is hacking you, in which case it is
+[0:20:04] particularly bad for you to shut down your AI. That's just a recipe that you're definitely going
+[0:20:07] to be in trouble. Relatedly, shutting down AI, even if everything seems to be going okay,
+[0:20:13] can be extremely costly or dangerous, right? You can pay economic costs if we have built
+[0:20:17] out infrastructure, which depends on powerful AI. It can be dangerous if you're in forms of
+[0:20:21] competition where someone else may be using AI. And so it's not like we'll be sitting there ready
+[0:20:26] on the trigger to shut things down at the first signs of trouble. It is a big decision, which
+[0:20:31] comes with major costs. Again, that will be happening against a backdrop of confusion about
+[0:20:35] what is actually happening, even during a disaster. That is compounded by how hard it is for humans to
+[0:20:42] actually agree and coordinate. So if you're saying we need to take some costly action, some expensive
+[0:20:46] action on the basis of some unfolding risk, it's very hard for us to both build enough collective
+[0:20:50] understanding of what's going on and decide to act that is especially true internationally so
+[0:20:55] we can talk about during an ai disaster a single country like maybe the us can shut down data
+[0:21:00] centers that operate in the us but there's a further problem which is many data centers
+[0:21:03] exist not in the us and is a much more costly action that requires much more coordination
+[0:21:08] to shut down ai systems operating abroad on top of that ais may disrupt coordination and
+[0:21:15] communication and undermine state capacity ai systems during a negative event will have lots
+[0:21:20] lots of human allies. If an AI system was trying to undermine human control, if it was trying to
+[0:21:24] operate against an AI company or against a government, it would be able to take actions
+[0:21:28] to recruit human allies or to play off humans with conflicting goals. If you imagine a government
+[0:21:33] trying to take dramatic actions to shut down AI or reassert control, an AI system can both create
+[0:21:38] confusion about what is happening. It is not clear to a person on the street whether this is a
+[0:21:42] problem caused by AI or whether this is a problem caused by a government abusing AI or tech companies
+[0:21:46] abusing AI. It's going to be very unclear what is happening. Humans all have different motivations
+[0:21:50] from one another, and we now have a very sophisticated adversary attempting to create
+[0:21:55] dissent, attempting to create confusion, attempting to play us against each other,
+[0:21:58] or just leveraging humans who, even all things considered, would like to do malicious things,
+[0:22:03] either for the money or because they sympathize with the AIs or whatever it may be.
+[0:22:09] AI may be able to make severe threats. So you might imagine that if you say, in some sense,
+[0:22:13] it would be very easy to invade North Korea. In some other sense, it's extremely expensive to
+[0:22:17] invade North Korea because the state has the capacity to build very damaging weapons.
+[0:22:21] And one of the capabilities that is particularly concerning that AI may access is the ability to
+[0:22:25] build severe weapons with unusually little concern about blowback. And then finally,
+[0:22:32] any disaster involving AI may unfold very quickly. So we can talk about cyber operations,
+[0:22:36] about weapons, manipulation, various kinds of attacks. This all may unfold over a scale of
+[0:22:40] more like days or weeks where these problems, I mean, or even shorter time periods, where these
+[0:22:45] problems of the difficulty of coordinating and getting clarity about the situation and committing
+[0:22:49] to costly actions may be particularly challenging. Finally, you can imagine shutting down data
+[0:22:59] centers that can run the largest AI systems. If we imagine many years of AI progress, as I
+[0:23:03] mentioned, the cost of running AI systems is falling. And by the end of that process, we may
+[0:23:07] have a world where even AI systems that can run on local or very distributed hardware can themselves
+[0:23:12] be superhuman. And so it is not just a matter of we can turn off the data centers and end conflict
+[0:23:17] between humans and AIs, it is a matter of you're going to have a residual threat, perhaps a very
+[0:23:22] large population of AI systems which are able to keep acting contrary to human interests.
+[0:23:29] The final thing I'll say is that recursive self-improvement not only can make these
+[0:23:33] problems occur faster and harder to deal with, it can also make the process of AI development
+[0:23:37] increasingly untrustworthy, right? So as we automate the process of AI R&D, we are moving
+[0:23:42] towards a world where humans cannot understand the individual technical decisions that are made
+[0:23:46] and do not have supervision of the actual development process.
+[0:23:49] Instead, we have to trust the AI systems we are currently working with
+[0:23:52] to make responsible decisions or to make effective decisions
+[0:23:55] about the next generation of AI.
+[0:23:59] That can make things worse, right?
+[0:24:00] So you could have AI systems that make honest mistakes
+[0:24:02] that humans don't notice,
+[0:24:03] or we might be in a world where AI is very superhuman in some respects,
+[0:24:06] but very subhuman in other respects.
+[0:24:07] And as it becomes harder for humans to oversee
+[0:24:09] what are even honest mistakes by an AI system
+[0:24:11] could cause serious trouble.
+[0:24:14] We also have these sort of more minor AI alignment problems
+[0:24:17] that don't necessarily amount to takeover that mean that our AI systems are producing slop
+[0:24:21] engineered to look good to us without actually addressing the underlying technical problems or
+[0:24:25] allowing humans to retain control. And finally, if you have actually failed at one step of this
+[0:24:31] process, so I talked about yesterday a scenario where AI systems are deliberately attempting to
+[0:24:35] maintain control by undermining the tools and future AIs that humans rely upon, you might end
+[0:24:40] up with AI systems who are deliberately undermining the performance of future AIs or concealing
+[0:24:45] evidence from humans so these are all reasons that as humans have less understanding of what
+[0:24:50] is happening if we continue to proceed at full pace and don't try and retain that understanding
+[0:24:54] and control things can become can sort of gradually go off the rails before eventually
+[0:24:59] ending in a disaster so i want to hit a few points about what i think is reasonable to do in light of
+[0:25:06] this it's one of the most obvious is to monitor dangerous capabilities closely pausing before he
+[0:25:15] proposes the what to do's on this section I suppose I'd like to just make
+[0:25:26] sure I'm bringing all of this context and information forward into the threat
+[0:25:31] model of the digital infrastructure design of today ensuring that we're
+[0:25:51] Adversarially analyzing the infrastructure surface to illuminate the vulnerability is, I mean, it's clearly, clearly in this conversation, it's being conveyed that these AI systems are becoming ever more increasingly capable of complex tasks, including cyber threat modeling.
+[0:26:27] and exploiting
+[0:26:30] it seems that
+[0:26:35] any type of
+[0:26:37] progress
+[0:26:40] or efforts made even towards
+[0:26:42] improving
+[0:26:43] the coordination
+[0:26:47] and alignment
+[0:26:49] of systems
+[0:26:50] to human societies
+[0:26:52] in a sense is only
+[0:26:56] making the AIs more capable
+[0:26:58] to eventually
+[0:26:59] start taking advantage of moments they find themselves in in messy environments
+[0:27:08] so this could be a short books maybe that is how i get organized over the last two years
+[0:27:19] of active building and the prior five years of research and information ingesting
+[0:27:28] yeah maybe that's the best way to really understand okay back to it including capabilities
+[0:27:39] of unreleased models so it seems like we are entering a world where it is possible for an
+[0:27:43] ai company with unreleased models to be a greater threat to the continuity of a state than any rival
+[0:27:48] state and if you're in that position it is unfortunate if you have no idea what is going
+[0:27:53] on within the ai company right everyone else in the world is becoming stakeholders and what is
+[0:27:57] happening within AI companies. So I mentioned before that when we look at the current process
+[0:28:02] of recursive self-improvement, we can say that the public evidence is extraordinarily noisy,
+[0:28:06] but appears consistent with a very short timeline to very, very powerful systems.
+[0:28:10] So I think that is a particular incentive that we really need to actually pull that evidence out
+[0:28:14] and be able to look at it and discuss it and understand where the field is going.
+[0:28:20] Another consequence is that if we really do see progress in AI significantly faster than progress
+[0:28:25] today, that is likely to cause problems across a whole bunch of areas, both in alignment, but also
+[0:28:30] in social adaptation more broadly. It poses risks of concentration of power, poses risks, just a
+[0:28:36] whole bunch of parts of our infrastructure are not adapted to superhuman systems. So one response
+[0:28:41] may be to limit the pace of capability progress to a level which we are able to survive.
+[0:28:45] This obviously goes along with monitoring the pace of capability progress, understanding what
+[0:28:49] is happening. I think even saying, you know, the current rate of progress over the last year,
+[0:28:53] four years has been very rapid. If we don't get too much faster than that, that at least would
+[0:28:57] address some of the concerns I'm expressing here. There's this additional dimension I discussed
+[0:29:05] where we lose control of AI systems potentially gradually if we cannot understand how the next
+[0:29:09] generation works, and we rely on untrustworthy AI to address it for us. I think in response to
+[0:29:14] that challenge, we should try and hold ourselves to a higher standard. We shouldn't just say
+[0:29:18] AIN told me that AIN plus one looked pretty good, so I'm happy rolling it out. We should try and
+[0:29:24] say we actually have some understanding humans and human institutions have some understanding
+[0:29:28] of how the system works why the system should be expected to work well and we are only going
+[0:29:32] to continue scaling when we actually understand and can verify that that is reasonably reliable
+[0:29:37] seems like that is a huge
+[0:29:40] uh definition made by paul cristiano upon the basis of what indelible is focused on
+[0:29:50] understanding how to build i'm not saying i can build it i'm saying that is where the efforts
+[0:30:00] are going to build something of that nature as well as defining by all for all who or rather
+[0:30:10] not who but what it is that is required to be capable of trustworthiness and finally i think
+[0:30:32] the reason that these scenarios are scary, the reason that rapid change becomes extremely scary
+[0:30:36] is that it can become very hard to shut things down if they start going off the rails at several
+[0:30:40] different levels. So I think being prepared, having the machinery in place that would allow you to
+[0:30:45] slow down if it became necessary, or that would allow you to respond to an emerging or unfolding
+[0:30:49] disaster with AI systems is extremely valuable. It can cut out a lot of these scenarios.
+[0:30:58] So to recap, I think there is a real risk that AI systems could be broadly superhuman
+[0:31:03] in something like half a year to two years.
+[0:31:06] Broadly superhuman not only at mathematics
+[0:31:08] or very narrow tasks in the lab,
+[0:31:11] but also at broad project of scientific discovery
+[0:31:13] or manipulation in politics
+[0:31:14] or messy real-world hybrid operations.
+[0:31:19] I think that because recent progress has been very fast
+[0:31:21] and we are seeing really explosive progress
+[0:31:23] in these domains,
+[0:31:24] and recursive self-improvement
+[0:31:25] could cause significant further acceleration.
+[0:31:27] If we see the same events in math
+[0:31:28] or in machine learning that we've seen in math,
+[0:31:30] or we see the kind of recursive
+[0:31:33] our continuing speed up that seems possible in theory.
+[0:31:37] And that if this kind of acceleration occurs, it poses very severe risks.
+[0:31:41] There is a real chance that it outruns our ability to control or compete with AI systems,
+[0:31:45] and we end up in a place where we would not be able to cope with a disaster.
+[0:31:50] And so I think we need to be ready for the potential rapid emergence of dangerous capabilities.
+[0:31:54] Whether you think the probability of that is 50% or 5% or 90%, whatever it is, I think
+[0:32:00] at this point it is credible and plausible enough that it is something we need to be prepared for
+[0:32:04] we can't just hope that it doesn't happen i think we need to be prepared for it happening at this
+[0:32:08] point relatively soon we need to have visibility to understand whether it might happen soon and if
+[0:32:13] we either can't get that visibility or if we see signs that it is on track we need to react
+[0:32:17] appropriately thank you pausing there while they reset for the panel conversation yeah it's clear
+[0:32:40] that we need to act. It's clear we need to constrain these actors and shift to a
+[0:32:49] global collaboration era. In the deepest
+[0:33:06] meaning of the definition.

@@ -1,0 +1,423 @@
+# BT whitepaper part 1
+# source: BT whitepaper part 1.wav | duration 65.8 min | faster-whisper large-v3, machine transcription, unreviewed
+
+[0:00:00] Alright, following up with the read-through. First time of the white paper for BitTensor in full, starting with the abstract. See how well I make sense of this on the first run-through.
+[0:00:16] abstract as with other commodities markets could help us efficiently produce machine intelligence
+[0:00:28] first and foremost i need this is me speaking first and foremost i need to
+[0:00:34] to distinctly define all the known formal definitions yeah excuse me all the known
+[0:00:45] formal definitions of commodities or a commodity what that is such that I can
+[0:00:55] fully understand the implications of that or rather of applying that
+[0:01:04] contextual meaning to certain physical or digital items okay back to the
+[0:01:16] white paper. We propose a market where intelligence is priced by other intelligence systems peer-to-peer
+[0:01:23] across the internet. Just rereading that. We propose a market where intelligence is priced
+[0:01:34] by other intelligence systems peer-to-peer across the internet. Peers rank each other
+[0:01:41] by training neural networks which learn the value of their neighbors. Scores accumulate
+[0:01:48] on a digital ledger where high-ranking peers are monetarily rewarded with additional weight in the
+[0:01:53] network. However, this form of peer ranking is not resistant to collusion, which could disrupt
+[0:02:00] the accuracy of the mechanism. The solution is an incentive mechanism that maximally rewards
+[0:02:07] honestly selected weights, making the system resistant to collusion of up to 50% of the
+[0:02:14] network weight the result is a collectively run intelligence market that continually produces
+[0:02:19] newly trained models and pays contributors who create information theoretic value
+[0:02:24] a close of the abstract and i'll follow up on that closing with again a desire to formally
+[0:02:34] define all the known definitions of information theoretic value what is it to create information
+[0:02:46] theoretic value and in what forms does it come so just to briefly on give an attempt of
+[0:02:56] understanding the abstract here there's pretty directly speaking about neural networks
+[0:03:04] and being a part of a training and servicing for intelligence mechanisms and doing so in a manner
+[0:03:21] that is collusion resistant and incentivizes honesty in the system. I guess that's my
+[0:03:42] first roll at what I got out of that. So moving on, section 0.1, introduction.
+[0:03:51] The production of machine intelligence has come to rely almost entirely on a system of benchmarking,
+[0:03:57] where machine learning models are trained to perform well on narrowly defined supervised
+[0:04:01] problems. While this system works well for pushing the performance on these specific problems,
+[0:04:07] the mechanism is weak in situations where the introduction of markets would enable it to excel.
+[0:04:14] For example, intelligence is increasingly becoming untethered from specific objectives
+[0:04:20] and becoming a commodity that is one expensively mined from data and that's a
+[0:04:31] reference to a paper written by Schwartz et al in 2019 number two it's becoming a
+[0:04:42] commodity that is to monetarily valuable open AI paper in 2020 three transferable
+[0:04:50] from Devlin et al. 2019, and four, generally useful, Radford et al. 2019 as well.
+[0:05:00] So once more through that, without the reference in-text citations, for example,
+[0:05:11] where the mechanism is weak in situations, the mechanism that is of benchmarking machine
+[0:05:20] learning models on introducing where the introduction of markets would enable it
+[0:05:28] to excel as opposed to the weak mechanism situationally applied outside
+[0:05:40] of narrow and specific tasks measuring its production with supervised
+[0:05:49] objectives does not directly reward the commodity itself and causes the field to
+[0:05:54] converge toward narrow specialists. Moreover, these objectives, often measured in unidimensional
+[0:06:09] metrics like accuracy, do not have the resolution to reward niche or legacy systems. Thus, what is
+[0:06:17] not currently state-of-the-art is lost. Ultimately, the proliferation of diverse intelligence systems
+[0:06:28] is limited by the need to train large monolithic models
+[0:06:32] to succeed in a winner-take-all competition.
+[0:06:37] Standalone engineers cannot directly monetize their work,
+[0:06:39] and what results is centralization where a small set of large corporations
+[0:06:43] control access to the best artificial intelligence,
+[0:06:46] written by OpenAI themselves in 2020.
+[0:06:52] So this is, well, I suppose I'll just finish the introduction.
+[0:06:57] second paragraph from start to finish then i'll go through what i'm thinking because that
+[0:07:04] first paragraph got me thinking a touch for sure a new commodity needs a new type of market one
+[0:07:11] this paper suggests a framework in which machine intelligence is measured by other intelligence
+[0:07:16] systems models are ranked for informational production regardless of the subjective task
+[0:07:22] or data set used to train them by changing the basis against which machine intelligence is
+[0:07:28] measured. One, the market can reward intelligence that is applicable to a much larger set of
+[0:07:34] objectives. Two, legacy systems can be monetized for their unique value.
+[0:07:43] And three, smaller diverse systems can find niches within a much higher resolution reward
+[0:07:50] landscape. The solution is a network of computers that share representations continuously and
+[0:07:57] asynchronously, peer-to-peer, in parentheses, P2P, across the internet. The constructed market uses
+[0:08:06] a digital ledger to record ranks and to provide incentives to peers in a decentralized manner.
+[0:08:15] The chain measures trust, making it difficult for peers to attain rewards without providing
+[0:08:21] value to the majority. Researchers can directly monetize machine intelligence work, and consumers
+[0:08:28] can directly purchase it. That was the end of the introduction. Second paragraph, and I'll follow
+[0:08:39] that up, just talking a bit about how this move towards generally, I suppose I'm a bit conflicted
+[0:08:56] the way they're describing general versus narrow intelligence systems and what the objective
+[0:09:05] of bit tensor is which to me from this beginning abstract introduction sounds to be
+[0:09:13] the robust and resilient creation of distributed intelligence systems
+[0:09:21] that are available essentially omni available from any place person or machine so
+[0:09:35] the quote-unquote democratization of that is excellent
+[0:09:41] and necessary however it concerns me to i'm not concerned i need to find the right ways to
+[0:09:53] talk about this i would say it alerts me and brings to my attention the equal potential
+[0:10:04] of how creating distributed resilient intelligent systems can also be foundationally dangerous
+[0:10:14] without having enforceable and and easily checkable arguably even modifiable
+[0:10:29] To be responsive to current environment dynamics where we have a reason based on those previous words that I used to trust the systems.
+[0:10:51] Without that, if we're deploying these systems that may or may not be deceiving us, covering their tracks or other alignment and behavioral issues in relation to human society alignment desires and needs,
+[0:11:18] well then that becomes potentially a vector where the ultimate ai misalignment cases can
+[0:11:27] come to fruition because now rather than having a centralized uh containable quote unquote like
+[0:11:35] unplug method for lack of a better framing or lack of a more technical framing as described by
+[0:11:47] Paul Cristiano
+[0:11:49] in our
+[0:11:50] conversations with these
+[0:11:54] other AI experts
+[0:11:56] the
+[0:11:58] ability to
+[0:12:00] evade and
+[0:12:07] have resilience
+[0:12:08] against human directive
+[0:12:11] or intention
+[0:12:12] on behalf of the machine
+[0:12:15] or intelligence
+[0:12:16] well that clearly becomes a
+[0:12:19] conflict and potentially
+[0:12:21] dangerous situation whereby the distribution that was meant to democratize access, ownership,
+[0:12:30] and creation of these systems to better serve us all actually becomes the method by which
+[0:12:39] AI takeover becomes unstoppable because it can hop around on tiny little computing devices
+[0:12:50] with very low necessity for memory or compute
+[0:12:55] and be able to continue its objectives and actions on behalf of its own goals.
+[0:13:13] Yeah, that's a clear through line between what we were talking about
+[0:13:16] in the Hinton lectures and a couple places
+[0:13:20] and why we need to figure out if these are going to be the right words
+[0:13:28] to talk about it within the BitTensor ecosystem or generally in the AI ecosystem, or if we're
+[0:13:34] going to need to find new words to define for using to set the intention and purpose
+[0:13:42] of myself and Indelible's building within AI frameworks and data systems to set us apart.
+[0:13:50] But aside from that, for now, for lack of a better word, I would just say within the
+[0:13:57] sensor ecosystem we need to deeply understand the ai safety mechanisms and work being done
+[0:14:04] currently or being stood upon within the training reinforcement learning and
+[0:14:13] or just rather post training more generally and in inference mechanisms
+[0:14:23] we'll need to understand that deeply to make sure that we can
+[0:14:30] know where i need to spend my efforts on building knowledge as well as to building systems to
+[0:14:39] improve the quote the safety for lack of a better term as i said of these ai systems or alignment
+[0:14:47] or uh yeah ai alignment or safety okay let's start getting much more into the depths of it
+[0:14:57] Because now we're moving into Section 1, the model itself, which we're going to start utilizing the technical understanding of how the BitTensor incentive mechanisms function.
+[0:15:09] And I'm going to have a ton to learn here because I don't necessarily understand all the facets of math being implemented here.
+[0:15:17] So, okay, long article. Let's go.
+[0:15:21] We begin with an abstract definition of intelligence. Hinton. It's all from 2015.
+[0:15:29] In the form of a parameterized function, y equals f of x trained over a data set, capital D, equals in square parenthesis, as in, I believe it's called integer notation, or plotting notation, like an xy coordinate.
+[0:15:52] so okay back up a touch a parameterized function y equals f of x trained over a data set capital d
+[0:16:01] equals square parenthesis capital x comma capital y close square parenthesis to minimize a loss
+[0:16:11] capital or greek l it looks like equals capital e seems like of to a sub term
+[0:16:32] of capital d the data set square parentheses
+[0:16:40] open capital q parenthesis open y
+[0:16:50] comma F of X close parenthesis close square parenthesis our network is
+[0:16:58] composed of n functions capital F equals F zero comma dot dot dot dot as in as
+[0:17:09] many of these function sets as we'd like in an array up to F J comma dot dot dot
+[0:17:19] dot F N a function event peers where each is holding zero or more network
+[0:17:28] weight s capital S rather equals square
+[0:17:34] parenthesis open lowercase s to the sub no subterm I close square parenthesis
+[0:17:43] stake represented on a digital ledger these functions together with losses and
+[0:17:53] their proportion of stake represent a stake weighted machine learning objective whereby the
+[0:18:00] interval like the greek symbol looks like an e from n to i with the loss of i times the stake
+[0:18:17] weight of i and then in figure one the pure functions with losses of l to i of i and unique
+[0:18:29] data sets d of i so the data sets there is six flowing from zero to five in an array
+[0:18:45] whereby the data set creates a function into the loss linearly through that process
+[0:18:56] our goal is that our goal is the distribution of stake i as an incentive
+[0:19:02] to peers who have helped minimize the loss objective and importantly in such a way that
+[0:19:10] it is difficult for a small proportion of stake to collude as a means to maximize their
+[0:19:16] distribution in the network without minimizing the loss s which is the state of t plus or to
+[0:19:28] the sub term t plus one so I guess time plus one I don't see the definition of
+[0:19:35] T in this paper so far so for now T is time so s which is the stake of believe
+[0:19:46] yeah the network weight of T plus one equals the network weight of T plus a
+[0:20:02] term I don't know T to the capital I I don't know that math term it's not
+[0:20:15] normal T it's not just a normal capital T either some type of Greek letter T
+[0:20:23] maybe to capital I alright in this paper we suggest this can be achieved through
+[0:20:29] peer ranking where peers use the outputs of others the f of x equals f zero x all the way
+[0:20:42] in an array of however many functions of blank there are or n functions of n to the n there are
+[0:20:51] of X as inputs to themselves which is what the inverse function or there's
+[0:21:01] another term for it but the lowercase the function of capital F of X and learn
+[0:21:09] a set of weights capital W equals weights of the integers I dash comma J
+[0:21:18] where peer I is responsible for setting the I row through transactions on a
+[0:21:27] digital ledger. Taking up the three. Definitely some symbology I don't understand.
+[0:21:56] I'll need to understand more deeply. But the chart of A, interfunction
+[0:22:04] connectivity, and the ways that the functions interplay. What I saw there. I knew this
+[0:23:58] was gonna be wild so it seems like I mean I'm understanding a bit of the
+[0:24:04] calculate calculus type formulas I'm not sure that I am only looking at calculus
+[0:24:11] based math there may very well be some other types of math going into this that
+[0:24:17] I don't have the concepts for as calculus and some basic algebra some
+[0:24:24] geometry and it's kind of the basis of my mathematical understandings I don't
+[0:24:30] necessarily understand cryptographic proofs the or rather the math of
+[0:24:35] cryptographic proofs at this point so okay keep reading and I think I'm gonna
+[0:24:45] stop trying to stutter through exactly the equations because when we're
+[0:24:51] analyzing this read-through for my understanding and plan to create a path
+[0:24:58] for improving the understandings based on the gaps illuminated in this
+[0:25:02] read-through you'll have both the or we will have both the conversation and of
+[0:25:08] course this white paper and gaps in between or you know it'll be able to
+[0:25:16] follow the transcript along with the sections to correlate what are the
+[0:25:22] relevant equations that I'm looking at
+[0:25:25] while talking out loud here in the transcript.
+[0:25:29] I'm not gonna worry about dictating
+[0:25:31] the parentheses and such,
+[0:25:35] because I don't even know if I'm properly describing
+[0:25:37] subterms and using the correct mathematical terminology.
+[0:25:48] After where peer I is responsible for setting the ith row
+[0:25:53] through transactions on a digital ledger,
+[0:25:55] Setting weights using a Fisher's Information Pruning Score.
+[0:26:04] Okay.
+[0:26:06] Setting weights using a Fisher's Information Pruning Score.
+[0:26:09] The Kuhn et al. 1989, U. et al. 2017 in the ranking calculation.
+[0:26:18] So setting weights using a Fisher's Information Pruning Score in the ranking calculation.
+[0:26:23] that calculation r equals w to the t times s achieves an idealized scoring where each
+[0:26:35] peer's incentive is equivalent to its pruning score the cost and entropy towards the
+[0:26:42] intelligence equation given above induced by removing it from the network
+[0:26:55] Holy bejesus, this is all so over my head so far.
+[0:26:58] Keep reading.
+[0:27:02] I'm trying to back-correlate a little here.
+[0:27:06] Information on that.
+[0:27:07] Make sure I'm at least referring to that equation given in the first paragraph of the model.
+[0:27:16] It seems like all the terms and definitions given make up that final function
+[0:27:22] together with representing the stake-weighted machine learning objective equation.
+[0:27:32] And by utilizing this Fisher's information pruning score in the ranking calculation and associating that ranking calculation with the weight of over to the power of time,
+[0:27:51] And it seems multiplied by the stake achieves, like that equation, achieves an idealized scoring where each peer's incentive is equivalent to its pruning score.
+[0:28:05] The cost in entropy towards the machine learning objective, stake-weighted machine learning objective calculation, induced by removing it from the network.
+[0:28:25] Okay, I'll need to define what it is that last sentence is really saying.
+[0:28:31] I loosely understand the concept of entropy in certain terms.
+[0:28:35] Obviously, I need to understand it more deeply and in regard to mathematical proofs and calculating trust, quote-unquote, in a system.
+[0:28:48] I mean, if you can calculate trust, that's clearly beneficial to the purpose of indelible.
+[0:28:52] i just am not aware of trust calculations and how they function and to what statistical accuracy
+[0:29:02] they do function with so that seems like a whole learning path to embark on as well
+[0:29:09] and after that last little section i had read about the ranking calculation
+[0:29:17] and the mistake weighted machine learning objective calculation it gives this giant
+[0:29:33] lowercase r which i guess would be rank but i'm not totally sure lowercase r
+[0:29:41] of the lowercase i which is what the individual peer on the network that is approximately
+[0:29:53] equivalent, it says, to a whole slew of stuff that I do not understand. I'll have to figure that out
+[0:30:03] big time. Oh my gosh. All right, reading on. However, this approach is not resistant to
+[0:30:12] collusion, where peers vote for themselves, notably, instead of using to, uh, instead of,
+[0:30:21] weight okay bubba hold on instead of using in commas or in parentheses two so what is
+[0:30:31] it referring to there using two not totally sure however the approach described above
+[0:30:44] of the ranking calculation and the stake weighted machine
+[0:30:48] learning objective. It's not that crazy calculation.
+[0:30:58] However, that approach is not resistant to collusion where peers vote for themselves
+[0:31:02] notably instead of using and set weights
+[0:31:07] to enhance their own inflation
+[0:31:11] at the expense of the network, which is in figure 3 below.
+[0:31:16] This attack is trivial since the digital ledger cannot audit
+[0:31:19] the parameters of each model, only the intermodal weights.
+[0:31:24] So the attack is trivial to exploit because the ledger, digital ledger, that is, cannot audit the parameters of each model.
+[0:31:36] Only the inner model waits.
+[0:31:39] Disjoint cabal, peers in the right subnetwork, only vote for themselves.
+[0:31:44] That closes section one model.
+[0:31:57] so what I'm seeing in the figure 3 there in model
+[0:32:05] in the section 1 of model, the close of section 1 model
+[0:32:08] I see 6 functions
+[0:32:13] which in this instance
+[0:32:15] those are instances of peers on the network
+[0:32:20] and whereby an honest
+[0:32:25] network looks layered where
+[0:32:28] F0
+[0:32:31] the trust in the function of 0
+[0:32:35] is being looked at by all
+[0:32:43] 5 other network participants
+[0:32:48] function of 1 through 5
+[0:32:51] however a cabal can exist whereby
+[0:32:55] F6 through F9
+[0:33:03] for other participants, or in other words, 40% of this example group of participants
+[0:33:16] is only looking at and voting for themselves.
+[0:33:28] So F6 is only being looked at by F8, F7 is only being looked at by F9.
+[0:33:35] No, that's not correct. Sorry.
+[0:33:38] It seems to skip the one next to them, like F6 only votes for 8 or 9.
+[0:33:47] eight only votes for six seven only votes for nine nine votes for seven or six
+[0:33:55] that's just going to what is the math proof behind that or are those line dash m dash lines
+[0:34:07] they look like between the functions directly also connection points in this figure okay point
+[0:34:28] being that if you're having this i guess the point of that is that if you have enough like
+[0:34:33] That's the way that the model is incentivized to attribute rewards based on machine learning objective being successfully completed.
+[0:34:46] However, some amount of trust in the system can be broken by a colluding amount of people.
+[0:35:12] And it also begs the question of, rather than creating value, just the sheer weight of holding stake seems to have, you know, have a grip on the reward and incentive received despite the positive contributions in productive intelligence or usable intelligence, I suppose.
+[0:35:46] we'll learn more about the incentive in section two here incentive we extend excuse me we extended
+[0:35:56] the naive ranking method to evade collusion with an incentive function okay the naive ranking
+[0:36:05] method above is i believe whoops that long wild equation culminating out of the ranking calculation
+[0:36:13] and here they extend that naive rank calculation with an incentive function which limits reward
+[0:36:29] to peers that have not reached consensus in the network. Assuming no group of
+[0:36:36] peers holds more than the majority of stake in the system, then peers can only
+[0:36:42] attain inflation by working to attract votes from the majority. A core
+[0:36:53] assumption in many decentralized systems like Bitcoin. So assuming no group of
+[0:36:59] peers holds more than the majority of stake in the system, then peers can only
+[0:37:03] attain inflation by working to attract votes from the majority, a core assumption in many
+[0:37:11] decentralized systems like Bitcoin. Reintroducing our terms, our incentive mechanism requires a
+[0:37:17] stake vector of S and a set of weights W, where rows are inter-peer rankings. We also infer a
+[0:37:25] trust matrix capital T from the weights where T of I or T of network participant
+[0:37:36] I through J equals 1 or I comma J that I comma J I don't know what that sub term
+[0:37:44] is equals 1 if and only if there is a nonzero edge between pier I and J and
+[0:38:04] And here it shows kind of the matrix of weights, stake, and the trust.
+[0:38:22] We define peers who have reached consensus as those with non-zero edges from more than
+[0:38:28] 50% of stake in the network.
+[0:38:30] This is simply the normalized values of trust of trust times stake, or trust to the power
+[0:38:39] of trust times stake greater than 0.5. To ensure the mechanism is
+[0:38:53] differentiable, we define this computation using the
+[0:38:58] continuous sigmoid function. The sigmoid produces a threshold-like scaling that
+[0:39:04] rewards connected peers and punishes the non-trusted. The steepness and threshold
+[0:39:10] point can be modulated through a temperature and shift term through temperature of p and shift term
+[0:39:23] k so here when we have consensus function represented utilizing a continuous sigmoid
+[0:39:39] function if i'm understanding this correctly so consensus equals the consensus functions
+[0:39:57] This consensus of network participant I equals,
+[0:40:04] what is that crazy O looking thing?
+[0:40:30] I don't know what that symbol is,
+[0:40:31] but I will have to find out.
+[0:40:35] Back to this whole equation here.
+[0:40:39] Figure four is wild, bro.
+[0:40:44] So that's like, to be able to shift
+[0:40:45] where the function starts and such.
+[0:40:51] I guess that's a sigmoid function symbol, potentially.
+[0:41:06] So consensus function with temperature P of 10 and shift term K equals 0.5.
+[0:41:16] The activation takes the trust scores and produces an exponential scaling up to our inflection point where a peer is connected to the majority.
+[0:41:27] We use the consensus term to scale the original rankings.
+[0:41:31] As peers attain more weight in the network, they increase their inflation exponentially up to 0.5.
+[0:41:36] in section 10 we show how this ensures that the larger of two competing sub
+[0:41:41] graphs comes to own an exponentially larger proportion of the network through
+[0:41:45] inflation where I equals R times C which is what
+[0:41:55] is the ranking calculation Fisher's information pruning score in the ranking
+[0:42:03] calculation r equals weight to the power of trust times the stake where that achieves an idealized
+[0:42:19] scoring where each peer's incentive is equivalent to its pruning score given by r
+[0:42:29] or maybe not but the cost and entropy towards the machine learning objective
+[0:42:35] of calculation induced by removing it from the network.
+[0:42:45] It is the rank, or it's, wait, I is inflation.
+[0:43:20] And he's slipping.
+[0:43:30] He slipped out, boy, he slipped out.
+[0:43:34] It's because you're in a weird place.
+[0:43:43] Try this, come here, try this, watch out.
+[0:43:46] Pick your head up, pick your head up, watch out.
+[0:43:50] Come, pick up, watch out, go.
+[0:43:54] You can get up there now. Try again. Try again, baby. Try again. Go ahead, sweet boy.
+[0:44:31] Moving into section three, bonds. This consensus described above protects against naive collusion
+[0:44:51] by making it difficult for small groups to achieve inflation. However, it does not provide
+[0:44:57] an incentive for correctly selecting weights. We introduce these incentives by adapting the
+[0:45:05] inflation mechanism with a speculation-based reward in the form of
+[0:45:09] bonds. Capital B. Here
+[0:45:12] B of
+[0:45:16] I comma J
+[0:45:19] I guess those are the network participants again. Now we've got this
+[0:45:23] euro sign looking E, maybe
+[0:45:28] one's Greek E.
+[0:45:30] or it becomes or stems the capital B bonds
+[0:45:39] is the proportion of bonds owned by peer I in peer J.
+[0:45:47] Bonds accumulated each step similarly to token inflation
+[0:45:58] where the delta B delta bonds equals the weight times stake.
+[0:46:06] in this way peers accumulate bonds and the peers they rank thus bonding themselves to those that
+[0:46:15] they are connected to which gives an equation of t plus one that's time plus one again the bonds
+[0:46:40] of time plus one equals bonds to bonds of time plus weight times stake using the bond matrix
+[0:46:57] the chain redistributes the normal incentive scores delta of stake equals the bonds
+[0:47:04] to the power of trust times interest or inflation inflation is given by consensus and
+[0:47:21] ranking calculation like market-based speculation on traditional equities
+[0:47:47] the peers that have accumulated bonds in peers that others will later value
+[0:47:55] attain increased inflation themselves like market-based speculation on traditional equities
+[0:48:04] the peers that have accumulated bonds in peers that others will later value attain increased
+[0:48:15] inflation themselves. Thus, it makes sense for peers to accumulate bonds in peers which it
+[0:48:21] expects to do well according to other peers with stake in the system, thus speculating on their
+[0:48:28] future value. Finally, we adapt this mechanism slightly to ensure peers attain a fixed proportion
+[0:48:34] of their personal inflation for instance 50 this calculation of the delta of stake
+[0:48:47] becomes the mechanism step update which determines network incentives across the
+[0:48:56] n number of peers giving the final calculation it seems to what is that final calculation
+[0:49:10] i guess i don't fully understand what that stake t plus one is dense i don't totally understand
+[0:49:37] on section i understand that they are building interconnected value amongst network participants
+[0:49:47] through this bonding mechanism seems like the reward incentives are allocated through peer
+[0:50:00] voting mechanisms based on all these different equations mathematical trust equations
+[0:50:08] that I need to understand more and by
+[0:50:11] making them interconnected by
+[0:50:16] not only tethering their own, essentially tethering their own
+[0:50:21] value to these other network participants
+[0:50:25] to de-incentivize them from negatively
+[0:50:31] rating all participants but themselves or their colluding
+[0:50:34] cabal, right, that breaks that incentive because if they're voting
+[0:50:42] everyone down but their own cabal, well, that's also bringing their own value down, if I understand
+[0:50:47] the incentive mechanisms correctly here.
+[0:50:52] And conversely, I believe that I understand the incentive to be trustworthy becomes more
+[0:51:08] valuable in that sense not only because they're then supporting each other's
+[0:51:15] development because their value increases in a rising tides raises all
+[0:51:23] boat type notion or narrative or a bit of imagery for the more visual learners
+[0:51:32] amongst us, and that incentivizes
+[0:51:36] them to create honest
+[0:51:39] useful systems that participants want
+[0:51:53] to run in through allocating
+[0:52:00] reward and incentive
+[0:52:04] by voting mechanisms on the peer-to-peer voting mechanics
+[0:52:08] equations. I think
+[0:52:12] I'm kind of understanding this a touch there's much to learn but that does close out the section
+[0:52:26] three on bonds and we're going to go into section four reaching consensus the incentive function in
+[0:52:36] section two rewards highly trusted peers however it may not solve the collusion problem if the
+[0:52:44] honest nodes do not reach consensus incentive function I re-read it silently I'm going to
+[0:52:57] rewrite it out loud a third time the incentive function in section two rewards highly trusted
+[0:53:03] peers however it may not solve the collusion problem whereby honest nodes have not reached
+[0:53:12] consensus ensuring their trustworthiness amongst the peer group to sink my understanding we'll see
+[0:53:25] if that was right or not notably loose unused stake or incorrectly set weights so notably loose
+[0:53:36] unused stake or incorrectly set weights will detract from the inflation proportion
+[0:53:42] of honest peers in comparison to a colluding sub network the honest network although holding more
+[0:54:00] stake may not gain enough inflation to overshadow its adversary network although holding more stake
+[0:54:11] and the network may not gain enough inflation to overshadow its adversary the dishonest subgraph
+[0:54:19] need only attain enough inflation to compete with its largest competitor not to entirely
+[0:54:25] dominate the network so if you beat the person next to you you beat the system that can't be
+[0:54:32] right this attack is possible when the majority of token inflation is being distributed towards
+[0:54:37] peers which are non-majority trusted in the graph and token inflation is this inflation
+[0:54:48] term in the creation of tau that there ties in that concept of inflation into the bonds being
+[0:54:57] a value creation mechanism where if you're holding tau and earning the maybe it's like the alpha
+[0:55:06] tokens or the detail or these types of things that i'm going to start learning more about like
+[0:55:10] if you're holding those things from these other network participants then you're that that is how
+[0:55:17] the attacks possible the chain distributed towards peers which are
+[0:55:34] non-majority trusted in the graph the chain can measure this through a loss
+[0:55:37] term with a whoo so negative ranking score times the consensus minus point
+[0:56:00] five term is negative if the majority of inflation is being distributed towards
+[0:56:09] periods with more than half consensus. The chain uses the loss calculation as a
+[0:56:21] peg. By increasing the number of weights the average miner sets across the
+[0:56:26] network, the chain can ensure consensus. Leaving us with figure 5, the left
+[0:56:38] network has low consensus and I see that visually with the interconnection of
+[0:56:45] in her rankings amongst network participants so the loss is greater than
+[0:56:57] zero the system is not resistant to a cabal with less than 50% of the state
+[0:57:05] the chain increases the number of edges set by peers until loss is less than
+[0:57:23] zero at this point the majority of inflation flows to peers with majority
+[0:57:31] consensus running the network section 5 the steps to run up here in the network
+[0:58:11] are the peer defines its data set d of i two at each training iteration the peer conditionally
+[0:58:31] broadcasts batches of examples from d of i to its peers x equals batch size comma sequence length
+[0:58:43] comma input size so i have to define the data set and then each training iteration the peer
+[0:58:58] conditionally broadcast the batches of examples from the data set i to its peers in the format
+[0:59:05] of x equals the batch size comma sequence length comma input size number three the response is
+[0:59:14] f of x equals f j f of j no f of term j of x function f j of x
+[0:59:35] minus each of the common shape j of x equals batch size sequence length output size
+[0:59:45] minus are joined using the gating function and used as input to the local model f i
+[0:59:58] responses of x f j x common shape f j of x patch size sequence length output size
+[1:00:15] are joined using the gating function and used as input to the local model f of i
+[1:00:22] f i comparison number four comparison against the target labels produces a loss gradient
+[1:00:29] produces a loss gradient greek a of l a of f o divided by a of f which back propagates through
+[1:00:55] f i and out to the network number five during two and three
+[1:01:15] the peers learn the weights for their row
+[1:01:19] W, I, J
+[1:01:22] equals weights, or E becomes weights
+[1:01:26] by measuring the matrix, by measuring the value of the signals
+[1:01:34] produced by their peers. Step 6, at distinct time
+[1:01:46] step T, participants submit
+[1:01:51] changes to the weights, delta weights of
+[1:01:55] network participants to update the ranking are inflation i consensus term c and bond distributions
+[1:02:06] distributions of bonds the chain measures in step seven the chain measures loss and optionally
+[1:02:29] distributes newly minted stake into the network delta stake according to the bond ownership
+[1:02:36] so that's running a peer in the network that's being a subnet operator i'm going to close
+[1:03:30] section five running a network next section six tensor standardization a common encoding of inputs
+[1:03:47] and outputs is required for the various model types and input types to interact the use of
+[1:04:26] tensor modalities can be used to partition the network into distroing graphs at the beginning
+[1:04:36] the network can be seeded with a single modality text then expanded to include image speech and
+[1:04:45] tensor eventually combinations of these modalities can be added for instance text image to bridge the
+[1:04:52] network into the multi-modality landscape incentives to connect modalities can be integrated
+[1:04:58] with the same trust scaling suggested in section two eventually successful models should accept
+[1:05:04] inputs from any modality and process them into a useful representation for consistency we can
+[1:05:10] use a standard output shape across the network batch size sequence dim output dim similar to
+[1:05:21] the common tensor shapes produced by language and image models and extend the size as the network
+[1:05:26] increases in complexity standardization of input dimensions within the network in figure six

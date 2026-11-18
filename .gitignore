@@ -25,3 +25,8 @@ __pycache__/
 venv/
 
 # OS and Windows download markers
+
+# Source audio for the listening-session transcripts. Raw recordings of the
+# Steward's thinking (3.7 GB on 17 November 2026); the .txt transcripts and the
+# analysis are committed, the audio never is.
+docs/foundation/transcriptions/*.wav

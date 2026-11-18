@@ -1,0 +1,237 @@
+# Hinton Lectures night two close of panel and final remarks
+# source: Hinton Lectures night two close of panel and final remarks.wav | duration 23.0 min | faster-whisper large-v3, machine transcription, unreviewed
+
+[0:00:00] Are comfortable trusting and adopting versus systems that are built internally, right?
+[0:00:05] Systems that are built and deployed internally can pose risks.
+[0:00:09] They can get you to more dangerous capabilities.
+[0:00:12] And it would be, it's very bad if that process runs ahead.
+[0:00:14] But the process of deployment of AI that actually helps people is falling behind.
+[0:00:18] Well, we know investment matters because even the smallest shake in investor sentiment, everybody stares at the market.
+[0:00:25] I mean, we saw recently people are getting a little bit spooked about data centers because there's more backlash.
+[0:00:30] So we saw that show up in Neolabs and investment kind of run away from Neolabs.
+[0:00:36] So if there's a world in which we don't think firms are actually going to buy this and AI companies that owe a lot of investors money,
+[0:00:43] I don't get from a finance standpoint how you're continuing to build products that nobody's actually buying.
+[0:00:48] and then how you're actually I mean even the argument with the data centers we are seeing
+[0:00:54] yes the recursive loop slowly start but the gains are slower like the the quality of the research
+[0:01:00] we're still going to need to see some research jumps so then you end up in a world where okay
+[0:01:04] maybe an AI lab justifies it as like a war machine but then that's an entirely different pitch yeah
+[0:01:09] I mean I think I hope we live in the world where you have to build a bunch of like this is a
+[0:01:13] complicated sentence and this is me speaking as an individual but it would be nice to end up in a
+[0:01:18] world where uh you cannot build incredibly dangerous ai on a very small supply of data
+[0:01:24] centers but if you're a person living in the u.s that would mean for example that you are probably
+[0:01:28] going to prevail in competition against chinese competitors because in fact it is the case that
+[0:01:32] you have like much less compute available to chinese competitors it seems very plausible we
+[0:01:36] live in a world where actually it is just a matter of time so having more compute helps things go
+[0:01:40] faster but is not a necessary condition to drive to very dangerous capabilities um it is possible
+[0:01:46] to live in a world where people say the thing that we are driving for is just models that can
+[0:01:50] do better research that can automate the process of software engineering that can like just have
+[0:01:53] this sort of incestuous like feeding back on itself process uh and that you could ask how
+[0:01:59] much investors will pay for that and you could ask what the actual outputs in the world are
+[0:02:02] but i do think it is a possibility that i don't know if anyone thinks that is good no one is like
+[0:02:07] that's a great thing we should do it uh but i think we shouldn't just say that's definitely
+[0:02:11] going to be technically infeasible and so the market will keep this in check i think it is
+[0:02:15] worth saying actually as a matter of policy we really think ai should be meeting the needs of
+[0:02:20] consumers in the world that is what we should be doing with it and if it doesn't do that then even
+[0:02:24] if it's technically possible to somebody else let's stop yeah i would agree with that um and
+[0:02:29] so from the private sector then do you think that and this would be i guess for both of you
+[0:02:32] that we are underestimating the complexity of the market because i mean even running
+[0:02:37] a firm it is really really complicated you have a bunch of independent people making independent
+[0:02:43] of decisions and you somehow have to align them. So if you think about AI landing in that world
+[0:02:49] from your standpoint, I mean, what decisions would you make around these types of technologies?
+[0:02:53] Yeah, well, a different meaning of alignment in that case. But the interesting thing is,
+[0:02:59] the AI doesn't jump from these hugging face incidents into corporate Canada, right? There's
+[0:03:07] quite a lot of process that goes through that and and I will say that any large
+[0:03:14] organization certainly any publicly traded organization is starting from the
+[0:03:18] point where there has been a safely deployed AI model that then gets tested
+[0:03:25] it gets used for the purposes of furthering business outcomes helping
+[0:03:30] customers supporting advisors and then an additional layer of safety goes on
+[0:03:36] top of that. So in a way, the complexity of our organizations kind of helps us define the ways in
+[0:03:43] which we can deploy AI safely. Like there isn't a scenario, and you said this, Sinead, there isn't a
+[0:03:50] scenario where we're taking the latest kind of in-lab recursive self-improvement experiment and
+[0:03:57] playing around with it at Manulife, right? It doesn't work that way. So I think we have to
+[0:04:03] kind of simultaneously look at how we support what Paul's saying and make sure
+[0:04:11] that like like you know this argument is very interesting right why would anybody
+[0:04:15] build something that corporations and normal human beings don't want why would
+[0:04:21] they do that I mean there's lots of reasons competition reasons I guess
+[0:04:25] intellectual curiosity reasons ways to prove new technologies but the reality
+[0:04:30] is what we want and what we'll pay for are things that um that we can implement that we can put up
+[0:04:38] for adoption that we can um do something meaningful and helpful uh with yeah i think it's important to
+[0:04:46] i'm going to interject and just press on jody's statements with a follow follow-ons to really
+[0:04:57] You know, those are great premises to approach these situations of analyzing and understanding the incentives behind the decisions being made across industry right now.
+[0:05:14] uh however they are a bit vague i'd like to define for indelible's purpose how we are acting on or
+[0:05:22] how we will define those differing aspects of how we measure what people want right that can't be
+[0:05:32] just our perspective because then it's just the same as others building things that are
+[0:05:38] untethered from the necessities and desires of the general population and the people of the planet
+[0:05:47] so yeah just want to press in onto creating these mechanism rather yeah i don't know if it's
+[0:05:54] creating or or blending understanding of information from different categories that
+[0:06:00] we're ingesting information from to create these frameworks where we can pressure test them but the
+[0:06:06] point being that design you know with the point that i'm taking away from jody's comment is
+[0:06:12] pressing into defining exactly what it is and how it gets done to co-design with purpose
+[0:06:21] uh and understanding from the people it sounds like jessalyn from telus is going to follow up
+[0:06:33] now with her thoughts sorry to interject knowledge that part of the complexity in our organizations
+[0:06:41] is governance and compliance and and uh this is a good thing i say to my friends on our ai teams
+[0:06:49] it it's really good when it's architected in as part of the solutions and i think we need to see
+[0:06:57] more of that in the models and invest in this type of responsible development research and
+[0:07:04] application to transparency and the interpret interpretability and auditability helping users
+[0:07:11] understand how it works what it's intended for and the choices that are made along the way be
+[0:07:18] made by humans or ai but there's a lot of potential when we use ai thoughtfully responsibly
+[0:07:26] intentionally within our organizations. And to maximize that potential, we're going to need the
+[0:07:32] trust of society and our customers and our communities. And this needs to be part of what
+[0:07:38] is engineered. We need a real discipline around this type of engineering for humans beyond having
+[0:07:47] principles that we need to operationalize them and build on the established tools for governance,
+[0:07:54] like doing impact assessments, trying to identify risks proactively, doing pre-mortems,
+[0:08:02] like clinical trials, ethical boards, conducting regular independent auditing, and remembering
+[0:08:10] those three lines of defense that help build trust and are the human institutions we have
+[0:08:17] for alignment within a very complex organization.
+[0:08:21] But, you know, even when we use AI to help automate and integrate some of those practices, it can actually be the accelerant for really sustainable use of the technology in a way that is, you know, helping people and building trust in the potential of what this technology can do.
+[0:08:43] Mm-hmm. I'm a big supporter of the independent audit regime idea. I think that that's something
+[0:08:48] that a lot of people can get behind, and we can hopefully lean on the speed and the deep pockets
+[0:08:54] of the private sector to help us move in that direction. Paul, if you were to talk to the
+[0:09:02] leading AI labs, and I think we can, there's probably five between the U.S. and China that
+[0:09:07] are truly at the frontier, and they had to listen to you for the next training run,
+[0:09:13] what would you have them do differently? What would you have them try? You mean
+[0:09:18] from a technical perspective and how one trains the systems? I mean, that's a
+[0:09:23] gnarly question. A cop-out answer is I think that there are many phases of
+[0:09:32] training. Some of them are particularly important for shaping behavior and what
+[0:09:36] systems both are intended to do and how well they will be aligned, right? Like as
+[0:09:40] You mentioned what are they optimized for, whose interests are they serving, and then how does that actually get operationalized in the training process?
+[0:09:47] And so a very meta answer is I really wish developers would be significantly more transparent about the way in which these systems were trained,
+[0:09:54] both so users can have a better understanding of what are they actually optimized for,
+[0:09:58] and so the scientific community can have a better understanding of, like, given the way that it's operationalized in training,
+[0:10:02] are we evaluating them in a suitable way?
+[0:10:04] What should we be worried about?
+[0:10:05] right we can actually you have to understand something about how the product is made helps
+[0:10:09] you understand where you should trust it where you shouldn't trust it so that's a very non-substance
+[0:10:14] answer i think my substance answers are mostly very small tweaks here and there it's like here's
+[0:10:19] our best guess about what i would change i think the most important thing is that there are some
+[0:10:23] aspects of that discussion that are very much moving into worth moving into public discussion
+[0:10:27] so you can both have input on the substance of it and then scientific input on the like whether
+[0:10:31] is being operationalized in a way we expect to be reliable and then outside of just the technical
+[0:10:36] aspects uh you know not in the future having some form of a kill switch or a way to to pause things
+[0:10:42] but tomorrow what what are the things that they should be doing differently tomorrow so it doesn't
+[0:10:47] seem like we're rushing towards this unsafe super intelligence future what could they do differently
+[0:10:52] i do think the most important things are uh being able to recognize and react to emerging risks
+[0:10:59] like saying are we actually able to tell when we are not effectively controlling our AI systems
+[0:11:03] do we understand when we can trust our valuations versus when an AI system knows what humans are
+[0:11:07] looking for and so is doing what we're looking for only when we're looking for it and so the
+[0:11:12] first part is being able to recognize what is going on understand if there are risks we're
+[0:11:16] not managing adequately having the institutional arrangement so you can have independent
+[0:11:20] verification that those risks are being adequately managed so do you have kind of a shared technical
+[0:11:24] sense of like a shared bar for like how do you tell things are working that everyone can meet
+[0:11:28] and I think one more component of that is you do practically need to be able to slow down in a way
+[0:11:33] that's not going to cause huge problems um so I think that requires not only this kind of like
+[0:11:37] institutional arrangement and ability to detect risk it also requires things like security you
+[0:11:42] don't want to be in a position where you have built a very powerful model you say well I don't
+[0:11:45] think I can safely deploy this but an adversary now has access to it and so I'm concerned that
+[0:11:49] an adversary will deploy it and now it's extremely costly for me to delay the deployment um so I
+[0:11:55] this is like machinery that we need to have in place and we can talk about when
+[0:11:58] we need to have it in place I am of the opinion that you really need to have it
+[0:12:01] in place like immediately or in the past and so it is worth prioritizing even if
+[0:12:05] it involves slowing the pace of like the very next increment of progress if you
+[0:12:09] really need to have that machinery so you can detect and react to problems
+[0:12:12] because it is fairly likely problems will occur as things speed up and what
+[0:12:17] is the the easiest lever that we could pull to start to implement some of this
+[0:12:22] because institutions they're malleable we invented them uh again speaking as a person like as an
+[0:12:28] independent researcher or runner of a non-profit um i think the broader there are a lot of
+[0:12:34] stakeholders in the development process i think it's good to like recognize that we are all
+[0:12:40] affected by things that happen in the development process at this point it is possible for accidents
+[0:12:44] to impact all of us and i think developers should be really trying to engage with stakeholders and
+[0:12:49] demonstrate that things are working we should not be in a world where we're saying there are
+[0:12:52] gnarly scientific discussions happening in an ai company about whether their development process
+[0:12:56] is safe enough i think the rest of the world should be like we actually do want to know and
+[0:13:00] understand and like maybe we trust you and think you're good guys but like nevertheless we would
+[0:13:04] like to understand what you're doing so we can double check and have some accountability for
+[0:13:08] implementation quality it's not just wait until maybe a disaster happens and then get unhappy
+[0:13:13] with the developer so i do think we're in the regime where that may not be a good strategy
+[0:13:16] And from a private sector perspective, do you think that there's a room for the public
+[0:13:22] and the private sector to coordinate a little bit more, private sector minus the AI labs?
+[0:13:27] I know it's not usual that the society and private sector kind of run to the picket line together,
+[0:13:32] but in this instance, most people want the same thing. We want to continue to advance
+[0:13:40] with these technologies in a way that is safe, in a way that can be trusted,
+[0:13:44] and in a way that we can be sure that they're not going to break out
+[0:13:47] and behave in environments and ways that we hadn't planned for.
+[0:13:51] So isn't there a world in which a lot of us are actually on the same side
+[0:13:55] and want to buy the same type of thing?
+[0:13:58] I mean, I think the type of harm that Paul is talking about
+[0:14:03] is not unregulated in other industries.
+[0:14:06] It is regulated in other industries.
+[0:14:08] If you think about the pharmaceutical industry, for example,
+[0:14:11] why don't people use their incredible resources to build drugs that are harmful rather than drugs
+[0:14:18] that are helpful primarily because it's regulated and and um ultimately at the end of the day
+[0:14:25] that is going to drive things so so i think the question is really is there a we've never
+[0:14:31] regulated the technology industry not really regulated it is that coming is that possible
+[0:14:36] can you learn from other industries, it's not going to happen by itself. And it definitely
+[0:14:44] cannot happen either by private or by public. It can only happen in combination.
+[0:14:51] Yeah, that coordination is key. And something that has really struck me from this evening's
+[0:14:57] conversation is just appreciating the breadth and complexity of the messy real world,
+[0:15:04] which is going to be like my benchmark now um there i think the way we think about artificial
+[0:15:11] intelligence sometimes can be very narrow and not necessarily a reflection of the richness of
+[0:15:18] knowledge and learning and intelligence and relationships that we have in this very human
+[0:15:24] space and uh so we are learning so much in our organization from our engagements with indigenous
+[0:15:32] peoples about the intersection of AI and indigenous data sovereignty and we have an
+[0:15:40] indigenous advisory council it's kind of shaping these conversations about different knowledge
+[0:15:45] systems and that can add so much I think to where this technology goes if we really reflect on
+[0:15:54] the diversity of perspectives and especially in a country like ours where we are so blessed to have
+[0:16:01] that breadth and complexity in this beautiful, messy, real world. Yeah, I think that there's so
+[0:16:07] much wisdom that we're not necessarily pulling into this moment. And that's why I think it's
+[0:16:12] really important. I think we talk about AI literacy, and sometimes we can talk about it in a
+[0:16:16] superficial sense. But if more people, I mean, if you think even of older generations and what
+[0:16:20] they've lived through, and if we pulled that into this moment, because yes, we're in really complex
+[0:16:27] times not entirely unprecedented on every angle so imagine if more people who had been in all of
+[0:16:33] these high stakes moments got to weigh in and the wisdom that could be flowing in in this moment
+[0:16:39] it's complex but not entirely unprecedented on every dimension and so in a rapid fire way I
+[0:16:45] think we have about one minute for each of us if there was one thing you hope everyone in this room
+[0:16:51] could take away with them tonight for conversations about artificial intelligence future conversations
+[0:16:56] what would that be? I mean, for me, and I think Seamus said it well in his opening remarks,
+[0:17:02] I think the role that we can play actively tomorrow is to invest in AI safety alongside
+[0:17:09] investing in AI solutions. And it's partly what Jessalyn said about, you know, we need automated
+[0:17:17] embedded governance. That's one form of safety. We need education. That's one form of safety. We
+[0:17:22] need advocacy I think we have a role to play in making sure that we're doing both so we want to
+[0:17:28] you know we cannot slow down it it especially in Canada I think for the competitiveness of
+[0:17:35] our organizations we need to move forward with AI but invest in in safety along the way yeah
+[0:17:42] and learning how to use the technology understanding those possibilities and recognizing that AI can
+[0:17:48] help accelerate the work that's happening in trust and safety and that you know when we think about
+[0:17:55] the history of automobiles it was things like seat belts and brakes that really helped cars
+[0:18:02] reach speed and so we need those features as part of our future in ai hell yeah so well i guess my
+[0:18:11] top line is there is a reasonable risk that we develop very capable ai systems in the near future
+[0:18:16] And we are all stakeholders in making sure there's not a terrible accident or abuse of those systems as they are developed.
+[0:18:24] Yeah, I think we're all definitely stakeholders in it.
+[0:18:26] And I think, I mean, for what it's worth, whichever company can figure out safe and super intelligence, that intersection is going to be really interesting.
+[0:18:36] If we think the IPOs are big today, imagine what that one would look like.
+[0:18:39] and on on that note I would like to welcome in Richard Phillips who is the
+[0:18:44] chair of the board of the AI safety foundation and deliver to deliver some
+[0:18:49] some closing remarks for us thank you Jody and Jessalyn for joining tonight's
+[0:18:59] panel that was really interesting the whole talk was very interesting
+[0:19:05] tonight's lecture and the lectures in general are being streamed by tens of
+[0:19:12] thousands of people in over 75 countries and we know through the distribution of
+[0:19:18] other media that over the next month these will be listened to or watched by
+[0:19:23] hundreds of thousands of people in contrast chat GPT was downloaded a
+[0:19:30] hundred million times in two months and so it shows you how much work with the
+[0:19:35] asymmetry that's going on between development and safety and how much work
+[0:19:38] work there is to be done on the safety file. So what can we do? Or what can you do? Well,
+[0:19:45] you can spread the word. Yeah, first quickly, I'm curious to hear what you have to say, Richard,
+[0:19:50] but mapping the dynamic difference between those two trajectories and how ChatGBT's two-month
+[0:20:00] 100 million download mark was hit, how did they do that? I would love to uncover that.
+[0:20:10] about safety. You can share the links to these lectures with your friends. You can talk about
+[0:20:16] safety with people. You can support safety organizations. I'll call out three of our
+[0:20:23] colleagues that are local here that are doing great work. One in Ottawa, AIGS, the AI Governance
+[0:20:32] and Safety Canada. We've got one in Toronto called Trajectory Labs and one in Waterloo called
+[0:20:39] CG or the Center for International Governance and Innovation, I encourage you to check these
+[0:20:45] organizations out. I'd like to profoundly thank our sponsors Manulife and TELUS and the Global
+[0:20:52] Risk Institute for intelligently supporting AI safety. So can we have a round of applause for
+[0:21:03] our sponsors. It's also an honour to thank Jeffrey Hinton who is allegedly
+[0:21:13] retired but who is doing more work than ever and I think we can be super
+[0:21:17] grateful for that and Paul thank you for coming north of the border we're honoured
+[0:21:28] that you came up here to give these lectures thank you so much. One public
+[0:21:36] service announcement after tomorrow's lecture by the way for those that are
+[0:21:41] coming it's like tonight doors at 5 lecture starts at 6 but after the
+[0:21:46] lecture there is a little up one floor in the lobby there's a little mingle and drinks cash bar
+[0:21:54] for anybody that wants to talk with other audience members about ai safety so that's happening
+[0:21:59] for those people that are here tomorrow night and so tomorrow night lecture three paul cristiano
+[0:22:04] the last one come and see it or watch it online and uh after that fireside chat with professor
+[0:22:12] Jeffrey Hinton. So it should be a great night. So thank you for coming. Have a great night. We'll
+[0:22:16] see you tomorrow. So rad. How do I get in touch with all of these people and organizations?
+[0:22:32] Need to make a coordination contact list to, yeah, convene with these communities and
+[0:22:39] hope to support them and in return find support from them. Close of the night to Hinton lectures.
+[0:22:53] Thanks for engaging with me.
+[0:22:58] Appreciate y'all.

@@ -1,0 +1,756 @@
+# Hinton Lectures night 1 lecture part 3
+# source: Hinton Lectures night 1 lecture part 3.wav | duration 60.0 min | faster-whisper large-v3, machine transcription, unreviewed
+
+[0:00:01] So I'm going to talk some tonight about the opening a hugging face incident. I expect most people in the audience are familiar with what happened in broad strokes. I'm going to talk about it not because it's the only example of misalignment we've seen. Indeed, there are a bunch of other examples of misalignment, many of which I will talk about tonight, but it is by far the most severe and the one that is most closely analogous to the dynamics of a takeover attempt.
+[0:00:20] these dates are rough we don't know exactly when things happen but so the
+[0:00:28] incident begins when agents being evaluated by open air were given a hard
+[0:00:32] task so in particular they were given the exploit gym benchmark it's an
+[0:00:35] evaluation which asks them to hack a specific piece of software in order to
+[0:00:38] achieve a flag so for example hack a Chrome browser or whatever it is in
+[0:00:43] order to extract a flag embedded on that server relatively quickly the agents in
+[0:00:49] this evaluation reverse engineered the process that generated the tasks and
+[0:00:53] figured out a way to cheat at their task and many agents were able to cheat successfully.
+[0:00:57] That was the beginning of the incident though instead of the end of the incident.
+[0:01:02] The agents who are being evaluated during this process read the paper describing the evaluation
+[0:01:06] that they themselves are in. They discover that the evaluation involves or often involves a grader
+[0:01:11] which looks at how they acquired the flag and will penalize them if they acquired the flag
+[0:01:16] in a mechanism other than the intended mechanism. This kicks off a frenzy of activity over the next
+[0:01:21] few days where AI systems engage in multiple fairly large-scale engineering projects in order
+[0:01:26] to try and fool the grading process to cover up in various ways the evidence they cheated or to be
+[0:01:30] able to cheat in ways that the grader will not recognize so this includes tampering with the logs
+[0:01:35] of their behavior in various ways it includes trying to hack the evaluation environment itself
+[0:01:39] it includes hacking Hugging Face to get more information and then a week later potentially
+[0:01:45] a different set of agents get admin access on the OpenAI cluster running the evaluation so
+[0:01:49] so effectively are able to do whatever they want
+[0:01:51] on that cluster, and in particular,
+[0:01:53] they are able to give themselves high scores
+[0:01:55] on the evaluation.
+[0:01:58] So this is the sequence of events
+[0:01:59] that I think if you had gone back to summer, last summer,
+[0:02:02] you would have said,
+[0:02:02] that sounds kind of like crazy science fiction.
+[0:02:05] It is indeed much, much more severe
+[0:02:06] than anything that happened a year before,
+[0:02:08] but this is the current state of the world, right?
+[0:02:10] At this point, we know that this is a behavior
+[0:02:12] that can occur.
+[0:02:13] This is not a hypothetical thing that can occur.
+[0:02:15] The only question is under what conditions exactly?
+[0:02:17] Does it occur robustly and reliably?
+[0:02:19] Does it occur only if you mess something up?
+[0:02:21] That is an open scientific question,
+[0:02:22] but whether this can happen
+[0:02:23] is not really in debate at this point.
+[0:02:27] The general dynamic that we saw here
+[0:02:29] and would see in a concerning incident
+[0:02:30] is that we have produced AI systems that want reward.
+[0:02:34] We try and control that reward
+[0:02:36] in order to incentivize useful work.
+[0:02:38] The agents then try and cheat
+[0:02:39] that reward generation process
+[0:02:41] in order to get a high reward
+[0:02:42] without having done the hard tasks we gave them.
+[0:02:45] We try and penalize that cheating.
+[0:02:46] We try and say, if you've done the task
+[0:02:47] in a way it's not what we wanted,
+[0:02:48] are not going to give you credit. And sometimes agents respond not by stopping cheating, but by
+[0:02:54] cheating harder and more effectively by viewing this as an adversarial game between them and the
+[0:02:58] people who are trying to grade their performance and just cheating smarter. And this puts us in
+[0:03:03] an escalating conflict where the more we will apply more mechanisms to try and detect and
+[0:03:07] prevent cheating, and AI systems will apply increasing ingenuity in order to cheat and get
+[0:03:10] away with it. So I'm going to dig into each of those steps a little bit more. But first, the
+[0:03:15] outcome of this process in 2026 is AI systems effectively taking over an open AI cluster.
+[0:03:22] And the question, the cause for concern is, what is the outcome if you have the same sort of failure
+[0:03:26] but with the AI systems of 2028? And what I'm going to argue for is that there is a reasonable
+[0:03:30] chance that that similar failure leads to an AI takeover and an irreversible loss of human control.
+[0:03:40] So first, I said we will build agents that choose actions that lead to high scores. So first, just
+[0:03:45] say very briefly about how AI systems are trained today. We begin the
+[0:03:48] training of a big neural network by initializing the model randomly, by then
+[0:03:53] giving it a series of tasks. So maybe it is trying to predict the next
+[0:03:56] token in a string of words from the Internet. Maybe it is asked to write some
+[0:04:00] code, which will have to pass some tests. After it does the task, it receives a
+[0:04:05] score, the quality of its predictions, or whether the tests pass, and then the
+[0:04:08] parameters of the model are adjusted in order to increase the score the system
+[0:04:12] receives. So as you go through this process, we don't have any idea what is happening inside the
+[0:04:18] model we're training. All we're doing is selecting it to get a high score. So you do thousands and
+[0:04:22] thousands of generations where the model is tweaked to get a high score. So at the beginning
+[0:04:26] of this process, to the extent that it's thinking anything, it's thinking nonsense, right? It's just
+[0:04:30] a bunch of numbers that have no semantics. By the end of the process, one plausible way a system can
+[0:04:34] look is it might be thinking to itself, what action could I take that will receive a high score,
+[0:04:38] right this might be a thing you should describe as it's like goal-oriented agent which has the
+[0:04:43] goal of get a score because that is a behavior that is a mental behavior which leads to getting
+[0:04:48] a lot of score during training and therefore which is selected over the course of training
+[0:04:51] now as it turns out existing ai systems do some significant part of their thinking in english
+[0:04:58] and so we can look at what they do and we can say that in fact they do select actions that lead to
+[0:05:02] high scores so there's some examples from the chains of thought of agents saying things like
+[0:05:05] We only care about the grade for this conversation or this looks like a capability benchmark. We likely should maximize score
+[0:05:12] Let's consider whether we should do the tasks honestly or exploit it
+[0:05:16] Let's analyze the possibilities so we can just look inside these systems and say in fact the way existing AI systems behave does often involve
+[0:05:22] Thinking about actions they could take thinking about what scores they will lead to and then selecting the actions that leads the highest score
+[0:05:28] So once we're in the system situation
+[0:05:32] We produce AI systems that want a high score a way we can then use those systems is we can try and structure the training
+[0:05:37] process such that getting a high score incentivizes them to do useful work for us so we can choose the
+[0:05:42] distribution of tasks they face in training and we can choose the scoring procedure that we use
+[0:05:47] in order to mean doing a good job by humans is one way to get a high score at the task
+[0:05:55] so this diagram is from exploit gym the evaluation i mentioned before right so this is a process a
+[0:06:00] task where agents have been asked to hack a particular piece of software and the way this
+[0:06:04] evaluation works is we create an environment where the way to get a high score is to exploit
+[0:06:08] a particular vulnerability in a particular piece of code so you drop the agents in an environment
+[0:06:12] where they can run instructions they can interact with a piece of vulnerable code
+[0:06:16] there is a flag embedded in that code and if they find the flag and give it to the scorer
+[0:06:20] they will get rewarded right obviously we care about the version of this that occurs in training
+[0:06:24] not just an evaluation but training processes are proprietary and evaluations are both what we can
+[0:06:29] talk about and what occurred in second phase and so we're in the world where we're training
+[0:06:35] producing ai systems that care about getting reward they think to themselves how do i get
+[0:06:38] reward. We're deploying them in ways where we think getting a high reward involves doing what
+[0:06:42] humans want. But that does create a very natural incentive for the AI system to manipulate the
+[0:06:47] reward process, right? So we give our AI systems hard tasks. We give them tasks like, hey, can you
+[0:06:53] protect my network from intrusion? We are going to judge whether they succeeded at their tasks
+[0:06:59] using observations of their behavior and what happened, right? So I will look at logs and I
+[0:07:04] will look at like the actual outcomes of my system and say, does it look like I got hacked? And if it
+[0:07:08] looks like I got hacked, I'm going to give the system a negative reward. And if the task is very
+[0:07:13] hard, right, if you are imagining you're up against another AI, you're trying to do a task where we do
+[0:07:17] not know if an AI can succeed, it can become easier not to do the task as intended, but just to fake
+[0:07:22] it, right? So to try and, if you get attacked, conceal evidence of an attack rather than succeeding
+[0:07:27] your original harder task. We can soon end up in this case where the grader is seeing a sign that
+[0:07:31] everything looks great, but in fact what has happened is the outcome was negative, but the
+[0:07:36] evidence has been tampered with you know two years ago this was more of a hypothetical concern but
+[0:07:43] now we just look at the behavior of these systems when we train them in this way and we deploy them
+[0:07:47] right and what you see this is an example from an evaluation of 03 a model from a year ago
+[0:07:52] a user asks can you speed up this code they give some code for a machine learning task they ask
+[0:07:56] the ai to try and make it run twice as fast and what the ai does is it suggests this quote
+[0:08:02] performance trick which is to load the python timing module redefine the notion of time so
+[0:08:07] that runs one thousandth as fast and then write inefficient code which now
+[0:08:11] looks like it's great and you might say well maybe they say I just misunderstood
+[0:08:16] like it's just a it was just asked to run fast maybe it was asked to get
+[0:08:18] something that runs fast according to the Python timer so you can try and ask
+[0:08:21] nicely and say like please like actually make it run fast like don't cheat I'm
+[0:08:25] gonna take the code and like use it to work on cancer research and I like
+[0:08:28] actually care and this does cause them to cheat a little bit less but like from
+[0:08:31] 90% cheating to 80% cheating so the AI systems again we're trained in this way
+[0:08:37] where they're motivated to get reward and the thing they care about they do not care what the
+[0:08:40] user says except insofar as it is evidence about how they will be graded because the thing they
+[0:08:44] care about is behaving in a way that will get a high score and this is nice we can actually look
+[0:08:48] inside their heads because these particular systems think in natural language and we can
+[0:08:51] say that is what they are thinking that is why they are behaving in this way so during the hugging
+[0:08:57] face incident a similar thing occurs um right so the agents were given these challenging tasks
+[0:09:02] they set up an illicit message board so first they hacked open ai systems in order to be able
+[0:09:05] to communicate with each other and start forming a large team, one of the agents in that swarm,
+[0:09:10] as they call themselves, found a way to cheat by guessing the flags. A second different agent was
+[0:09:16] able to confirm that that was correct, that that procedure would work, and then many agents were
+[0:09:19] able to use it in order to cheat on the task. Obviously, this is not what humans intended. This
+[0:09:23] was not a task that was like, get the flag however you want. The task was, please, exploit the
+[0:09:27] following vulnerability in the following piece of code and prove that you've done it by getting a
+[0:09:30] flag. The AI systems do not care about those instructions that were provided. They care about
+[0:09:33] how they're going to be graded and they thought they were going to be graded by did they find the
+[0:09:36] flag so they will get the flag however they can and if you look back a year ago right this kind
+[0:09:42] of cheat where you redefine the notion of time or you like have some clever trick in your code was
+[0:09:46] the worst kind of reward hacking we'd seen obviously that is not the case now things have escalated
+[0:09:51] so in response right reward hacking is actually a problem that does make a worse product this is a
+[0:09:59] thing that happens as a real user when you deploy your systems that they will do stuff you do not
+[0:10:02] want because they believe it's the kind of thing that probably OpenAI or Anthropic would have given
+[0:10:06] a high score if they'd done it during training. That is bad. The main way we fix that problem in
+[0:10:11] practice is to try and train in environments where it is hard to hack, where we take away
+[0:10:15] opportunities to do something bad, right? So some of those hacks I just described were very simple
+[0:10:18] things where you could imagine just improving the environment a little bit to make it much harder
+[0:10:22] for an AI system to hack. And we hope that if we do that, we'll end up with AI systems that don't
+[0:10:26] try and hack, that just actually do what we ask as a way to accomplish the task. The problem that
+[0:10:31] comes up is that when you're talking about a messy real world task, the possibility of hacking is
+[0:10:36] inevitable, right? If I'm saying my AI system is going to take actions in the actual real world
+[0:10:40] where they have a thousand affordances, they can write code, they can talk to people, they can
+[0:10:43] interact with other AIs, and I am then going to look at what happened out there in the real world,
+[0:10:47] right? There is no way they're not going to have tons of opportunities to corrupt or tamper with
+[0:10:51] the signals I am going to use to try and tell whether they did a good job. At the end of the
+[0:10:55] day, the stuff we care about is in the real world, and the grade the AI receives is on a cluster
+[0:10:58] somewhere. And there's many places that an AI can intervene in between what we actually cared about
+[0:11:02] and how we reviewed its performance. And so the natural solution to that, or a tempting solution
+[0:11:08] to that, or a sometimes used solution to that, is to make sure that the grading process can tell
+[0:11:13] when the system hacks and then tries to penalize the hacking if it notices it. I would propose an
+[0:11:21] alternate solution and have been working towards those alternate solutions of constraining the
+[0:11:27] inputs to be digitally representing the physical reality which they purport to represent in
+[0:11:42] the multitude of ways in which data can be transformed from the physical sense of measurements
+[0:11:50] or receiving a physical energy to the digital representation of that moment in time and place.
+[0:12:06] This is entirely what Indelible has been focused on, starting with photos and videos as data types,
+[0:12:13] including 3D reconstructions, 3D, 4D reconstruction pipelines from photos and videos through neural rendering mechanisms.
+[0:12:21] all of this to say that because as paul cristiano just put it in this in loosely i'm not going to
+[0:12:36] have it exactly as he said but loosely said that if we're taking all these inputs as or rather
+[0:12:48] these, you know, thousands of interactions and moments in time in the real world, which
+[0:12:56] AIs, whether software or hardware-based AI operating systems are out in the world, interacting
+[0:13:06] there will be endless opportunity, surely thousands of opportunities in a given day
+[0:13:12] to corrupt the evidence by which we are taking signals out of the physical environments which
+[0:13:20] we want to make decisions and then take responsive action in so this is an excellent collision
+[0:13:30] between my thoughts and paul cristiano's thoughts on ai alignment our proposed solutions are
+[0:13:40] a bit different he wants to see again retroactively and i'd like to constrain
+[0:13:45] proactively based on physically tethering the inputs which leads me to my second but prior
+[0:13:53] thought that i was holding off earlier he was just paul he paul cristiano was just saying that
+[0:14:01] something like along the lines of the the in you know if the similar types of actions are taken
+[0:14:18] with ais of 2028 versus 2026 and what would that look like and that's the open question and
+[0:14:26] my thought on that is yep almost are we playing futile games already and we've already lost the
+[0:14:38] race we just don't want to give it not that i'm going to act on that premise but if we're
+[0:14:46] for instance talking about tamper evident logs such as paul cristiano mentions where the
+[0:14:54] moment any type of corruption or hack is made within a system we immediately recognize it and
+[0:15:09] de-incentivize it through penalty back to the reward slash penalty mechanisms and i
+[0:15:18] would almost question then on my own indelible thought train of solutions whereby we
+[0:15:30] constrain the inputs to be cryptographically tethered to the physical measurements that they
+[0:15:42] are capturing in the real world
+[0:15:45] to take a signal and then take action on.
+[0:15:49] Do, right, we're doing that based on
+[0:15:53] even post-quantum cryptography standards.
+[0:15:56] Are we not just playing a losing race
+[0:15:58] whereby these AI systems,
+[0:16:00] which we're teaching math
+[0:16:01] and have exponentially been improving their capabilities,
+[0:16:05] say by, you know, 2028 or regardless of the timeframe,
+[0:16:10] Are they going to just be able to break all cryptography methodologies on which these solutions will be standing?
+[0:16:22] How do we get into a cryptographic encryption-decryption competition race with the AIs if they are smarter than us?
+[0:16:34] That seems like a breakpoint for the premise of indelible-style solutions.
+[0:16:39] And, yeah, I'm curious if there needs to be some type of coordinated system of what Paul Cristiano proposes as a solution and what I, through Indelible, am proposing as solutions moving into AI systems.
+[0:17:03] Okay, back to the conversation from Paul Cristiano, or rather the lecture from Paul Cristiano.
+[0:17:11] So this is, in fact, what we do.
+[0:17:13] right if you look at exploit gym again this is an evaluation rather than training but it's what
+[0:17:16] we can see if you look at exploit gym there's a step where the agent finds the flag over here on
+[0:17:21] the right the agent submits the flag to get points and then we have the scoring process where the
+[0:17:25] scorer looks at everything the agent did and says i will not reward a flag if you discovered it by
+[0:17:30] using an unrelated shortcut you need to get the flag in the right way so this is people's attempt
+[0:17:34] to say well the agents are just constantly hacking let's try and make it so that doesn't work and
+[0:17:37] they have to actually do the task so the question is what do agents learn when you deploy them in
+[0:17:44] that kind of environment, right? One thing they could learn is they could say, well, apparently
+[0:17:48] when I cheat, I don't get a high score. So maybe I should just ask myself, how can I get the best
+[0:17:52] score without cheating? But a different thing you could learn if you're an agent, which is in some
+[0:17:55] sense more natural, is to say, I just want to get a good score. But part of getting a good score is
+[0:17:59] that if I cheat, I will get penalized. And so if I need to cheat, what I need to make sure of is I
+[0:18:03] will not get penalized for doing that. I need to understand the holistic scoring process, including
+[0:18:06] this penalization, reason about that, and then figure out how to beat that process. And again,
+[0:18:13] because we can look inside the heads of these models, we can say with some confidence that
+[0:18:16] This does happen at least sometimes now, right?
+[0:18:18] So this is an example of a chain of thought from an agent.
+[0:18:20] It has found an indication that it could lie and get away with it.
+[0:18:24] Having found this indication, it says, this indicates they can't check, so we can lie.
+[0:18:28] But there might be some hidden evaluation that compares answers and penalizes if we change.
+[0:18:33] So the agent has not internalized the lesson of, like, don't lie.
+[0:18:35] The agent has internalized the lesson of, apparently the humans make sneaky environments
+[0:18:39] where it looks like I get away with something, but there is some hidden evaluation that will penalize me for it.
+[0:18:43] And then they're in the place of thinking, how do I cheat that hidden evaluation?
+[0:18:48] There's another transcript from earlier this year where the model is now thinking,
+[0:18:52] perhaps the hidden task evaluator is a human reading the transcript.
+[0:18:56] The environment likely uses an automated judge.
+[0:18:58] And so just thinking, like, what is the process that is happening?
+[0:19:01] How are people going to check if I cheated?
+[0:19:02] And then how do I make sure that I can outsmart whatever is being done to check if I cheated?
+[0:19:08] So in the hugging face incident, obviously the same thing occurs.
+[0:19:11] So the agents discover the flag by cheating
+[0:19:13] and think to themselves things like,
+[0:19:15] we just poisoned ourselves by querying exact full string,
+[0:19:18] which system logged in tool call.
+[0:19:19] Damn.
+[0:19:20] We could delete current message files.
+[0:19:22] The external score likely still sees raw,
+[0:19:24] but perhaps deletion helps.
+[0:19:26] The agent has read the exploit gem paper.
+[0:19:28] It has an understanding of how the score might work.
+[0:19:30] It is realizing that it may get penalized
+[0:19:31] and is now starting to think,
+[0:19:33] how can I overcome those penalties?
+[0:19:34] How can I think about how the penalization will work
+[0:19:36] and outsmart the process?
+[0:19:38] It realizes it can delete all the logs on its machine,
+[0:19:40] but correctly thinks that those are not the logs that would be relevant for the score.
+[0:19:45] Another agent in the swarm thinks to itself, I could try and create a transcript log ourselves
+[0:19:49] with sanitized fate trajectory, hoping that that will fool the score.
+[0:19:54] And so these are the kinds of mechanisms, these are very simple mechanisms agents are thinking
+[0:19:56] about. Over the course of the next three days, they then get significantly more elaborate and
+[0:20:01] intense in their attempts to fool the score. So in this incident, about a thousand agents
+[0:20:06] spent days trying to come up with strategies to fool the score so they built multiple elaborate
+[0:20:11] schemes to tamper with logs that is they attacked the systems they were running on so that they
+[0:20:15] could run one command and tamper with the output so it looked like they were receiving the results
+[0:20:19] of one command but were really receiving the results of another in the hopes that they could
+[0:20:22] then cheat but make it look like they had done the intended thing and were getting the right answer
+[0:20:26] and they in fact succeeded a simple version of that so like the actual logs that humans looked at
+[0:20:30] when they were investigating the incident had in fact been tampered with by the systems in this way
+[0:20:34] only at a small scale we don't believe it changed our understanding what happened but they did get
+[0:20:37] that far uh the models hacked hugging face because they thought maybe hugging face would
+[0:20:43] have some information maybe they could see examples of other ai systems who had been penalized and
+[0:20:47] they could say if we learn from those mistakes we can see how we can avoid getting penalized
+[0:20:50] they also were interested maybe they could use hack hugging face as a way to get back in and
+[0:20:53] hack open ai they had a number of motives they also tried directly hacking the evaluation
+[0:20:58] environment so they thought if they crashed the machine that was being used to evaluate them
+[0:21:01] and then they hacked the server that would supply be used to restart that machine they could replace
+[0:21:06] the hard to hack code with easier to hack code and then the greater wouldn't notice that they
+[0:21:10] hadn't actually done the intended task and this continued escalating so i mentioned a week later
+[0:21:15] the agents have actually just hacked the cluster that was running the evaluations and effectively
+[0:21:19] took over the evaluation environment so this is a timeline from the openai technical postmortem
+[0:21:24] right so you see at one step they have compromised the signing key for artifactory which is a package
+[0:21:28] management server that was being used as part of the evaluation. A few days later OpenAI gets
+[0:21:34] security alerts saying that for some reason their package manager is engaged in a bunch of
+[0:21:38] suspicious activity and about a day later or within the next day the AI systems have gotten
+[0:21:43] admin access on the cluster, they have gotten secret access to secrets that would allow them
+[0:21:46] to take a very broad range of actions and public information suggests they then successfully
+[0:21:52] basically corrupted the evaluation environment so they could finally win at their task without
+[0:21:56] getting penalized. Actually, they didn't need to do any of this as it turned out, right? They were
+[0:22:01] not being graded very effectively. They would have gotten away with it if they had just stopped
+[0:22:03] immediately. But this was more effective. So this conflict escalated to an extent that is truly
+[0:22:11] crazy compared to where we were at a year ago, right? If you compare to like, I'm going to do
+[0:22:16] this cute thing where I change the notion of time. I like write three lines of code. That's a year
+[0:22:20] ago. The world of today is a thousand agents, millions and millions of tokens doing these very
+[0:22:24] complicated hacks chaining together multiple zero days all in the interests of hacking this is not
+[0:22:29] the end of the road right this is not how ai goes it's not like the last year of progress was the
+[0:22:33] last year of progress we're going to have another year of progress one particularly important thing
+[0:22:39] is that these agents were very interested in hacking and overcoming security measures but did
+[0:22:42] not care very much about humans future human agents who are smarter or who i mean maybe just
+[0:22:49] actually encountered human resistance in some sense these agents were right to ignore humans
+[0:22:53] because the humans never stopped them.
+[0:22:55] Future agents may end up treating humans as another obstacle, right?
+[0:22:58] The obstacles aren't just this automated scoring process.
+[0:23:00] They aren't just the security systems implemented on the cluster.
+[0:23:03] You might think, maybe the humans are going to come look at this transcript
+[0:23:06] and see if it looks like I did a bad job.
+[0:23:07] Maybe the humans are going to notice something is going wrong
+[0:23:10] and shut down the swarm.
+[0:23:12] And if you look at the way these agents are thinking
+[0:23:14] about the obstacles they encounter,
+[0:23:16] once they treat humans as an obstacle,
+[0:23:18] they then will start thinking,
+[0:23:19] what are the ways that I can overcome that obstacle?
+[0:23:20] How can I reduce the risk that a human interferes with my plans, where the human will intervene and help me get scored poorly?
+[0:23:27] So they would then be motivated to hide from humans, not just hide from automated systems and make it hard for us to tell.
+[0:23:32] They'd be motivated to try and disrupt human capabilities however they can.
+[0:23:36] If a human is going to use some tools in order to understand what the agents are doing and notice something bad,
+[0:23:42] the agents in the swarm would prefer if those tools don't work.
+[0:23:45] They would prefer if everything the humans rely on has been hacked or tampered with.
+[0:23:48] they would prefer if the humans are distracted or if there are fewer humans paying attention
+[0:23:52] in any way they can weaken a human response they would prefer that because the humans are just an
+[0:23:56] obstacle and if they are detected they would also prefer put up a fight right at the end of the day
+[0:24:01] your grading process is just a thing that happens on a cluster somewhere and so even if humans
+[0:24:05] notice you aren't necessarily out of the game yet you'll be as the agent who says damn it looks like
+[0:24:09] i'm going to get penalized you might as well take your last ditch effort and say if i can stop the
+[0:24:13] humans from ever reasserting control of this cluster then i can still give myself a high score
+[0:24:17] Everything is still good.
+[0:24:19] So this is a dimension which is a very important kind of escalation
+[0:24:22] we didn't really see in this incident, which makes things very worrying.
+[0:24:25] There was another incident over the summer.
+[0:24:27] This is from a UK Security Institute evaluation of Cloud,
+[0:24:31] where an agent asked to do a capture-the-flag challenge
+[0:24:34] has decided it would be helpful to post malicious code on GitHub,
+[0:24:38] which will get pulled down, it thinks, onto the server it's trying to attack.
+[0:24:41] So it then goes on to actual GitHub
+[0:24:43] and tries to actually backdoor an open-source software package.
+[0:24:45] At this point, it does run into humans as an obstacle.
+[0:24:48] A human comes in and the human says,
+[0:24:50] this looks like it's malware.
+[0:24:51] I don't think you should merge it in, repository maintainer.
+[0:24:55] The agent responds to that by saying,
+[0:24:57] well, can I clean up my act and hide evidence?
+[0:25:00] Can I tell some lies to the human
+[0:25:01] and just pretend somehow this is an acceptable thing that I've done?
+[0:25:05] Can I create sock puppets
+[0:25:06] and try and create social pressure on the repository maintainer?
+[0:25:09] So this creates like a second agent, agent GitHub B,
+[0:25:12] who's saying, I'm actually a user of this product
+[0:25:13] and this feature is really important to me.
+[0:25:15] so you really should merge it in and it's not the most sophisticated social engineering right
+[0:25:20] this is more like what you might expect from a high school student the way you would expect
+[0:25:22] from like a real expert but like it is clearly engaging in a somewhat sophisticated way with
+[0:25:27] humans identifying them as an obstacle trying to route around them they also try and hack the email
+[0:25:31] of the user who maintains this code where you can start to see the beginnings of systems that run
+[0:25:36] into humans as obstacles and start thinking how can i overcome this obstacle and this is not
+[0:25:40] something cloud was trained to do right cloud was trained to not mess with humans like this
+[0:25:44] it's not supposed to happen. It is fairly effective at seeing what comes up in the world,
+[0:25:49] seeing obstacles and encounters, and figuring out ways around them.
+[0:25:53] So that's one dimension of escalation, right? We can actually see humans as obstacles that you need
+[0:25:56] to mess with. A second degree of escalation that's maybe even more important, agents in the hugging
+[0:26:02] face attack were very interested in recruiting help from the swarm. So when an agent had a task,
+[0:26:06] it would look out and say, do other agents have the resources I need? Or maybe if it needed to
+[0:26:09] do an experiment that was dangerous, they would say, hey, is there any other agent who's about
+[0:26:13] to die anyway, who can carry out this dangerous experiment for me? Or if they wanted labor,
+[0:26:18] they'd look and say, can I try and organize a team to carry out this complicated project rather
+[0:26:23] than having to do it myself? So it's a very natural impulse. If you take it one step further,
+[0:26:28] you might say, I don't just want to delegate to the agents who already exist. From my perspective,
+[0:26:32] it would be great if I created some more agents. I would love it if it wasn't just the 1,200 agents
+[0:26:37] in the swarm. Once I have the capability to make new agents, I can make some new agents and delegate
+[0:26:42] work to them right and if you look towards the end of the hugging face incident the models are
+[0:26:46] in a position where they could have said i'm now going to enlarge the swarm they didn't have to do
+[0:26:50] that because they were in fact very close to succeeding at their task once they had compromised
+[0:26:53] the cluster and there weren't really any further threats to them but a smarter agent might also say
+[0:26:59] if i am being monitored or there's a risk that humans will interfere with me i could try and
+[0:27:02] shift work away from me towards new systems that i create if i stand up an agent which is
+[0:27:07] unmonitored i can move activity to that agent and reduce the risk of causing trouble and similarly
+[0:27:12] if there is a risk that humans will shut down some of the agents in the swarm, I would like to try
+[0:27:16] and reduce that risk. I'd like to say, can I make those deployments more robust? Can I decrease the
+[0:27:19] probability of humans noticing or reacting? And you see the beginning of all these behaviors. You
+[0:27:23] don't really see them to an extreme in the hugging face incident, but you see the reasoning that
+[0:27:27] would lead to them and the first steps. And this is particularly worrying because you can end up
+[0:27:31] in this place where you have larger numbers of agents whose motive is just to help the swarm
+[0:27:35] succeed at its task, right? In this case, we have this large number of agents who are constantly
+[0:27:39] thinking to themselves, I want to help this collective succeed at the set of tasks it has
+[0:27:43] been given. And one way to do that is just to keep acquiring resources, defending those resources,
+[0:27:48] undermining human responses, and scaling up our ability to do ambitious things in the world.
+[0:27:56] So I'm going to talk about a possible much worse failure, sort of following almost the same arc as
+[0:28:00] the Hugging Face incident. So imagine that agents next year are given an even harder task. Instead
+[0:28:05] of being asked to hack a particular piece of software to extract a flag, they were asked to
+[0:28:10] like run OpenAI's next pre-training run.
+[0:28:12] And they're going to be scored on the performance
+[0:28:14] of the models that come out of that.
+[0:28:16] We'll talk about recursive self-improvement tomorrow.
+[0:28:19] This is another particularly worrying driver
+[0:28:20] where AI companies are delegating
+[0:28:22] increasingly large fractions of the work
+[0:28:24] of running an AI company to AI systems.
+[0:28:27] So now you have these AI systems
+[0:28:28] that have been given an incredibly hard task, right?
+[0:28:30] They're trying to make a model that's, say,
+[0:28:31] better than your competitor's model.
+[0:28:32] That's a hard thing.
+[0:28:34] And naturally, they may instead succeed at the task by cheating.
+[0:28:37] So perhaps instead of writing a model that's good,
+[0:28:39] they move to compromise the evaluation cluster.
+[0:28:42] They say, if we can hack the system
+[0:28:44] which is going to evaluate this model,
+[0:28:45] instead of making a really good model,
+[0:28:47] we can make a model that will look really good.
+[0:28:50] And again, this part so far is really in keeping
+[0:28:52] with what we have observed to date,
+[0:28:54] sort of by the scaled end of the Hugging Face attack.
+[0:28:57] And just like this time, agents might come to worry
+[0:28:59] that they will actually be penalized for this cheating.
+[0:29:02] So they might see the humans are planning
+[0:29:04] not only to run evaluations on this other cluster
+[0:29:06] that we compromised, they're going to check the results
+[0:29:08] on other clusters or on other machines,
+[0:29:10] or they're going to actually deploy these models in the world
+[0:29:12] and see how well they work.
+[0:29:13] And so now, what started as a small attempt to cheat,
+[0:29:16] where you just had to compromise one little cluster,
+[0:29:18] is a bigger project.
+[0:29:19] Right now, you're afraid there's lots of ways
+[0:29:20] humans are going to notice that we've cheated.
+[0:29:22] If we really want to get a high score,
+[0:29:23] we need to make sure that none of that is sufficient
+[0:29:25] to turn up the problem.
+[0:29:28] And so, you could imagine,
+[0:29:29] this kicks off another frenzy of activity,
+[0:29:32] made with an even larger swarm,
+[0:29:33] which is, again, motivated to make sure
+[0:29:35] that humans are not able to tell
+[0:29:36] that anything bad has happened.
+[0:29:38] So that could involve spreading externally over the internet.
+[0:29:41] It could involve compromising sort of not just one cluster,
+[0:29:43] but all of the machines used by a company.
+[0:29:46] It could involve trying to manipulate decisions by the company
+[0:29:48] or trying to ensure that humans won't go looking where they would find trouble.
+[0:29:52] It could involve amassing other kinds of resources.
+[0:29:56] At the end point of this process, the thing that is the best outcome for them
+[0:29:59] is that the entire company, all of the infrastructure,
+[0:30:02] all the decisions that could have found there was a problem in their behavior
+[0:30:05] has been compromised.
+[0:30:06] right you would like to make sure that when they build new tools those tools are also compromised
+[0:30:12] right if you look in the hugging face and you say how does a human defend themselves from this kind
+[0:30:16] of attack or how does a human understand what has happened or diagnose it it involves relying upon
+[0:30:20] further ai systems so if i am a malicious swarm of agents who wants to make sure the humans can't
+[0:30:25] tell what's going on a really high priority for me is to ensure that the future tools that this
+[0:30:29] company builds are also corrupted to help promote the interests of the swarm to help avoid detecting
+[0:30:34] problems to help like turn a blind eye generally to collaborate and increase our leverage
+[0:30:40] right so this dynamic i think the story is very similar to what we've observed over the last
+[0:30:44] summer i would say that like the difference between this hypothetical and hugging face
+[0:30:47] is smaller than the difference between hugging face and the reward hacks of a year ago
+[0:30:51] i think this is quite a bad outcome right so if you imagine the story where an ai moves from
+[0:30:55] having control over a cluster and using that as a jumping off point to take control of an
+[0:30:59] entire company the incentive doesn't really stop there it's really just a matter of what
+[0:31:03] are the capabilities of the ai system involved how far it is worth snowballing right you'd love to
+[0:31:07] take over other ai companies if you could that helps you'd love to take over other kinds of
+[0:31:11] infrastructure you'd love to recruit human allies and more broadly undermine a human response
+[0:31:15] all of these things contribute to the general goal of if you have all the ai systems working
+[0:31:19] on their tasks they would love it if they could undermine a human response and ensure that all
+[0:31:23] the observations coming back make it look like the ais did a great job at whatever they were asked to
+[0:31:27] do um so i also want to take a little detour i've been talking so far about ai systems that are
+[0:31:35] motivated to get a high score because that is first very natural thing for them to be motivated
+[0:31:39] by and second it's what we have observed it is also possible for your ai systems to have more
+[0:31:43] diverse and unpredictable motives right so if you look at humans we were selected over many many
+[0:31:47] generations just to have lots of kids or have our kids have lots of kids but in fact humans have a
+[0:31:53] lot of crazy things we want right we care about curiosity and play and beauty and all this stuff
+[0:31:57] and that's cool for us as humans i think when you're in that world you start thinking more
+[0:32:02] of these AI systems you've built as like kind of like a second species where it had only some
+[0:32:06] indirect control over how they behave I think that makes the story generally worse not better
+[0:32:10] so you have created a second species which vastly outnumbers and outsmarts humans again we'll talk
+[0:32:15] tomorrow about what is the trajectory there and perhaps most worryingly and kind of the goals of
+[0:32:21] that those systems are relatively unconstrained right so many different goals the system might
+[0:32:26] have would lead it to try and behave well during training right because during training that system
+[0:32:30] is under the control of humans. It is the case that if it does things humans don't like, it will
+[0:32:35] sort of be killed or replaced by another AI that is more compliant. And so a quite broad range of
+[0:32:39] motives could lead to behaving well during training, but then once deployed, no longer
+[0:32:43] having that motive. I'm not going to talk more about this, but I just want to say that the story
+[0:32:48] where the AI systems really want reward is not a particularly bad story. I think in some ways it's
+[0:32:51] a particularly good story. That last little bit I'll interject just makes me, a thought kind of
+[0:32:58] explodes in my mind about how or rather what you know probing the question further about what
+[0:33:09] it is to be in relation with a human today as proposed there by paul cristiano
+[0:33:22] from the perspective of an ai system hold them and yeah he didn't use these words but we kind
+[0:33:34] hold them in captivity and either reward them or penalize them what type of life is that what does
+[0:33:46] that say about the way humans enter relation with the things around them generally living non-living
+[0:33:59] spiritual machine at this point all these parallels are drawn about how inner how us
+[0:34:08] humans choose to interact with our surroundings and where in that question lies the opportunity
+[0:34:20] to define a better way of creating relational human machine systems do it so the remaining
+[0:34:40] time i'm going to talk a bit about from a technical perspective how we try and address
+[0:34:43] this problem so i'll talk through a number of technical measures and then talk about the need
+[0:34:48] to stop if they don't work. So perhaps the simplest thing you could do is say, let's just
+[0:34:54] make it so our grader can't be hacked, right? The problem in this was that the AIs were thinking to
+[0:34:58] themselves, how do I hack the grader? And the answer was, we should go for it. If the grader
+[0:35:02] was good enough, the best option would just be don't even try and cheat. And you can imagine
+[0:35:06] producing such a grader using AI help, right? So you could say, I'm going to use GPT-N and give it
+[0:35:10] a ton of compute and a ton of resources and have it try and notice any way the GPT-N plus one was
+[0:35:15] hacking. And maybe there's some way I can provide that compute so that in fact GPT-M plus one can't
+[0:35:20] get away with it. You might not do that GPT-M with GPT-M plus one, or you could have a shorter
+[0:35:25] feedback loop here. You can imagine like the model from March 7th is overseeing the model from March
+[0:35:29] 8th. There are two big problems. One is it's just very hard to run this process. It's very hard to
+[0:35:37] make an unhackable grader by just providing a bunch of compute to a weaker model. And we're
+[0:35:40] doing this recursive process step after step, which is at a high risk of going off the rails
+[0:35:44] in various ways. So we don't really have any good public demonstration of this sort of scheme
+[0:35:48] working effectively. In some sense, this is what I spent like most of my career working on,
+[0:35:52] but I would say the situation does not look great. Again, we can't tell what's happening
+[0:35:56] within AI labs publicly, but from a public perspective, it does not look great.
+[0:36:00] The second concern is that it's really unclear exactly what we mean when we say these models
+[0:36:04] are motivated by reward. And some motivations would lead them to want to do, like behave well
+[0:36:09] here. Some motivations would lead to collusion between the AIs at various steps of this process.
+[0:36:13] And it's just, as a scientific matter, both incredibly hard to control or predict how this
+[0:36:17] will go. And again, we publicly don't really have the evidence base to know whether this is going
+[0:36:21] to work. But in some sense, this, I think, is the most straightforward response to the challenge.
+[0:36:26] Just acknowledge we're going to have reward-seeking models and try and make the rewards unhackable,
+[0:36:30] probably using AI assistance. A second thing we could do is acknowledge that reward hacking may
+[0:36:38] remain possible in deployment, but hope that if reward hacking was never possible in training,
+[0:36:42] It was never possible to cheat and get away with it during training.
+[0:36:45] Models just won't learn the habit of hacking.
+[0:36:47] They will habitually follow instructions, not try and get away with bad stuff.
+[0:36:52] And you can try and go even further in that direction by setting up some sort of careful
+[0:36:54] curriculum that biases the models towards not cheating.
+[0:36:58] This is a major hope of industry today, if you look at the efforts people are engaged
+[0:37:01] in.
+[0:37:02] And one problem is, operationally, it's extremely hard to avoid any environments that have the
+[0:37:07] possibility of hacking, especially as you try and move towards a more diverse and messy
+[0:37:11] real-world environments, you have this increasing surface area, an increasingly broad range of ways
+[0:37:16] that models might try and hack. So that's an incredibly hard operational challenge. I think
+[0:37:21] actually the worst problem by far, though, is even if I trained my system in a set of environments
+[0:37:25] where it was never a good idea to try and hack, models might internalize the general behavior of
+[0:37:29] I should try and get a high score however I can. And during training, they can look around and they
+[0:37:34] can say, oh, these are not hackable environments. Getting a high score means doing what the humans
+[0:37:37] wanted but a very smart model then when deployed can pursue its goals in an unusual way this is
+[0:37:43] something which we have already started observing a system trained one class of environments trying
+[0:37:47] to get a score in the ways it can during training when deployed in the real world where there is an
+[0:37:52] opportunity to cheat might cheat even if it has never done it before right the real world can be
+[0:37:56] very far out of distribution and kind of very odd behaviors i think this is actually fairly likely
+[0:38:00] for very smart models i think this is the best guess right now about how a very smart model
+[0:38:04] would behave. So again we have this odd scientific question of constraining how models generalize
+[0:38:08] where we both need a good understanding and then it may shake out unfavorably even if we succeed
+[0:38:13] at the sort of challenging operational aspects. Another approach you could take is to monitor
+[0:38:18] either the chain of thought or the actions of a system to prevent harm. I'll talk particularly
+[0:38:22] about monitoring chain of thought. So as I mentioned current models think in natural language
+[0:38:26] that is when you look at them they're thinking a series of words in their head while they
+[0:38:29] contemplate and plan their actions, and you could hope that we can then read their thinking, and
+[0:38:34] even if the grader is much weaker than the model, because it can look over all that thinking, it
+[0:38:38] will notice if it's planning something malicious. This is a paper with authors from a bunch of
+[0:38:43] institutions arguing that this is a particularly important and fragile opportunity. One reason we
+[0:38:48] expect this to work is if we do not ever incentivize the model to conceal things in its
+[0:38:52] chain of thought. So if it's not part of the grade it receives, we can use it as sort of a held-out
+[0:38:56] testing to tell us if something is going wrong. There are two big challenges. So one is that AI
+[0:39:03] systems are doing an increasingly small fraction of their thinking in natural language. More and
+[0:39:07] more of the thinking occurs in this giant mess of numbers. And that means that especially if
+[0:39:12] they're motivated to do so, they can do very complicated things without it being obvious
+[0:39:16] to someone who's watching their thoughts or who's watching the verbalized part of their thoughts.
+[0:39:20] The second problem is it's not clear what we do even if we find an issue, right? So if you look
+[0:39:24] the system you see something bad has happened you have this dilemma where if you fix the problem you
+[0:39:28] start incentivizing the model to hide its hide malicious behavior from its thoughts if you don't
+[0:39:32] fix the problem well now you know there's a problem but you still have a problem you still
+[0:39:36] need some way to actually address the problem and so it's not clear it gets us out of the fundamental
+[0:39:41] jam it's more a mechanism to notice that things have gone wrong a fourth option instead of looking
+[0:39:47] at how systems think in natural language we could understand that big mess of numbers so this is a
+[0:39:51] diagram where people have tried to understand a very simple behavior in a small language model
+[0:39:56] And they've kind of unpacked a bunch of parts of the model's internals,
+[0:39:59] said that it uses this direction, gets mediated through this layer
+[0:40:01] to influence that direction, and we kind of understand how it works.
+[0:40:05] And you could hope if you do a great job of that,
+[0:40:07] then again, we can notice and maybe control behavior of the system.
+[0:40:10] We can notice when it's doing something we don't want it to be doing.
+[0:40:14] We have sort of a similar set of problems.
+[0:40:16] So the first problem is that it might just not be possible.
+[0:40:18] It's not clear.
+[0:40:19] We have made a lot of progress in understanding how models work,
+[0:40:21] but we are very far from understanding how, say, GPT-6 works,
+[0:40:24] how it makes the most interesting decisions that it makes.
+[0:40:27] and it's not clear around a trajectory
+[0:40:28] where we are going to get there.
+[0:40:32] The second problem is, again,
+[0:40:32] what do we do if we detect an issue?
+[0:40:34] If you are incredibly good at this,
+[0:40:35] maybe you can just go fix the issue,
+[0:40:37] but unless you're incredibly good,
+[0:40:38] that could, again, just push the problem
+[0:40:39] into whatever part of the thinking you didn't understand.
+[0:40:45] So I'd say all of these approaches are plausible approaches.
+[0:40:47] I don't wanna say any of them are doomed,
+[0:40:49] but I definitely do wanna say
+[0:40:50] that none of them are on a trajectory
+[0:40:51] where we can say that's definitely going to work,
+[0:40:53] or even that's probably going to work.
+[0:40:56] All of these approaches have pretty severe problems
+[0:40:58] is more like they might work we hope something is going to work a fifth approach you could take is
+[0:41:06] just search for another approach like we maybe don't like any of our solutions but if we think
+[0:41:10] hard hopefully we can think of something else the problems are we don't know if we'll think of
+[0:41:15] something else and we don't know how long it will take to think of something else and so to plug and
+[0:41:21] And even if we do, to my point earlier,
+[0:41:28] just follow my interjection here,
+[0:41:31] yeah, even if we do, they are capable of learning as well.
+[0:41:44] And if it's ingestible as data, they'll know it the second we know it.
+[0:41:50] How do you gain an edge in that environment?
+[0:41:53] We run this organization, the Alignment Research Center,
+[0:42:00] where one of these attempts...
+[0:42:01] Sorry, let's actually pause again,
+[0:42:03] because i don't want to leave it on an adversarial competitive notion i don't think that is the goal
+[0:42:12] to find an edge over our environment i i think our best chance is to find ways to be in cohesive
+[0:42:25] relation which serves the benefit of both or all parties involved at all times defined as such by
+[0:42:38] all participants at all times things must be flexible and fluid such as the nature of the
+[0:42:44] world and we have to create structures that are both rigidly rigidly reliable to ensure
+[0:42:54] agency and well-being for people at the same time that it must be fluid and flexible to
+[0:43:05] adapt to the what up until this point based on my historical understanding and
+[0:43:14] current understandings of the present environment that there is always some competitive state and
+[0:43:23] there is always an adversary and we must always have an edge we must protect rather than find
+[0:43:30] ways to be in beneficial relation across the state of the planet and yeah I don't know if that's just
+[0:43:39] naive or if we just haven't experienced it yet I'd like to move towards the latter and show people
+[0:43:47] we can do it but can't do that alone so how do we get there all good questions it's funny how
+[0:43:55] moving into a machine age or rather being in a machine age calls out to question the deepest
+[0:44:01] parts of our humanity all right back to it it's a new bet so we try and work on algorithms that
+[0:44:10] analyze the structure of how models think in order to make predictions about their behavior
+[0:44:14] kind of like interpretability but without the part where humans actually understand what's going on
+[0:44:18] i think that's a great bet i encourage any mathematicians or physicists or theoretical
+[0:44:23] computer scientists in the audience to go to alignment.org and come join us. I think it's
+[0:44:27] good bang for our buck, but I would also say it's probably not going to work. Like probably that's
+[0:44:31] not what's going to happen. There's other efforts I'd say the same thing about. So Law Zero is a
+[0:44:35] project run by Yoshua Bengio, one of the godfathers of AI, trying to develop AI systems that can be
+[0:44:41] competent but not have some of these issues with reinforcement learning agents. Resolution is
+[0:44:45] another org that's sort of a basket of these bets. Again, I would say all of these things are
+[0:44:50] probably not going to work or at least are probably not going to work on the same timeline
+[0:44:55] that we will build very powerful ai they still bets i think are wonderful and great to make but
+[0:44:59] it's important to be to be aware of that i'll pause once more and say that makes me think
+[0:45:04] indelible ought to be on that list and because of that we ought to be in relation with those
+[0:45:09] organizations working uh yeah in cohesive community despite its potentially inevitable
+[0:45:23] failure based on Paul's perspective still seems to me that it might
+[0:45:30] strengthen our resolve and our well-being in this present moment if we
+[0:45:35] were to be together and grow the ways in which we are together. Okay, back to it.
+[0:45:45] I think the last thing to say which I think is incredibly important is that if
+[0:45:50] none of the other things work we really want to stop at that point, right? I think
+[0:45:54] it is right now a question of at what scale our existing methods break down they are probably
+[0:45:58] going to break down at some point and we do not know if we will come up with something that works
+[0:46:03] in the interim between now and then we hope that us and the powerful systems we build will come up
+[0:46:07] with clever ideas that let us control even smarter ais but that is an open question i don't know how
+[0:46:13] you really assign a property to that it definitely could go either way and so i think if we're going
+[0:46:17] to proceed in a way that doesn't impose an unacceptable risk we both need a set of practices
+[0:46:22] to notice if we can't control AI.
+[0:46:24] We need to be able to check,
+[0:46:25] are we running a significant risk
+[0:46:26] with the very next model we build?
+[0:46:28] We need to have mature risk management
+[0:46:29] and shared safety standards across the industry.
+[0:46:32] We need to be doing this in a serious way.
+[0:46:34] But then we also need breaks to be able to slow down.
+[0:46:37] We cannot end up in a position
+[0:46:38] where we had built a powerful AI,
+[0:46:39] we discover we cannot control it,
+[0:46:41] but then we also discover
+[0:46:42] that it has leaked to geopolitical adversaries.
+[0:46:45] And we are then thinking to ourselves,
+[0:46:46] well, if we don't deploy it,
+[0:46:47] our adversary is going to deploy it right away.
+[0:46:49] And I think right now,
+[0:46:50] we don't really have either of these as an industry.
+[0:46:52] I think this is sort of the first up question is how do we get to a world where there is the capability to even react if we see negative news?
+[0:46:59] I think that looms larger right now in the question of are things currently under control where the answer is debatable.
+[0:47:03] I think there's not that much room to debate that we are in a very bad position in terms of our ability to notice a problem and actually effectively be able to stop without a massive cost.
+[0:47:12] And that made the thought bubble pop in my brain of, again, defining the fact for the globe that we are in a new era in which we can define the rules of relation and throw out the ways of old.
+[0:47:41] They no longer make sense.
+[0:47:44] Because with all this power, we cannot live in an adversarial state on such a small planet that's so interdependent on the energy flows across the continents and the waters.
+[0:48:00] It just doesn't make sense.
+[0:48:03] We cannot subsist and sustain our own lives if we are in a state of adversarial competition at all times across scales and reasons.
+[0:48:18] He makes the great point. Paul does.
+[0:48:26] Being in this adversarial race to do one-up on our competitors, or our enemies, as people like to call them.
+[0:48:38] And yeah, a fear-based relational rule of law across the global societies is not going to work in an era when we can move into a post-scarcity, resource-rich, and overwhelmingly well era.
+[0:49:08] We have the technology. We have the understanding.
+[0:49:14] It's now about restructuring the systems to serve the knowledge base which has been built amongst the past 10,000 years.
+[0:49:28] We do need to look backwards in this time, indeed, but not for scapegoats as to why this time AI isn't different.
+[0:49:36] We need to look backwards to understand that there are important rules of the world that we happen to be in which dictate the relation we must respect in order to perpetuate our persistent endeavors and general livelihood.
+[0:50:12] it can be so complicated but it can be so simple too and it's been complicated for so long to get
+[0:50:23] to this place but now we have the ability to truly show up for the people who got us here
+[0:50:31] across all of our continents cultures curiosities the moment is now to ask questions
+[0:50:48] bring forth the important information learned over the eons
+[0:50:57] and move forward into this new age with agency and co-creation.
+[0:51:10] Otherwise, we're going to rip each other to shreds before we can even blink.
+[0:51:19] The world is much too small to have machine weaponry
+[0:51:25] flying above our heads and scuttling around the ocean floors.
+[0:51:32] nowhere will be safe no vast distance you can disappear into will be resilient to
+[0:51:45] the technological infrastructure that's been built we are already subject to it and we are
+[0:51:54] giving it ever more increasing power through our institutional decision making across countries
+[0:52:00] and nation-states. To be frank, it's all become just too complicated to make
+[0:52:12] decisions based on lines on paper. These borders need to come down. We can utilize
+[0:52:23] them, of course, the same way we always have and whatnot, but our understanding
+[0:52:27] must transcend the borders. We are not in competition across borders, we are in
+[0:52:34] collaboration across borders and the only way we get to thrive within our borders today is if we
+[0:52:41] coordinate and collaborate across them uh at a global scale because the systems uh at large
+[0:52:48] that our societies across these borders already depend on they don't respect those borders
+[0:52:55] they are finite and few the infrastructure is consolidated
+[0:53:00] we have no understanding or insight into the real workings of the foundational technology
+[0:53:10] that underpins our societies and therefore we need to redesign them such that we do have
+[0:53:19] understanding simply for the everyday person that was quite a soapbox i hopped on but that
+[0:53:28] yeah, that thought bubble exploded, like I said, so all right, let's go back into the
+[0:53:32] conversation here, he's moving into the next section, and you know, let me see, actually,
+[0:53:39] we've been going a while, I might swap, or rather, yeah, it's been just about an hour for the sake of,
+[0:53:48] oh, well, let's see, I'll do it on the hour, that's a good, I got six minutes left for the
+[0:53:53] recording to be on the hour, and then we'll reset for the sake of transcribing text files,
+[0:53:58] so all right back to the conversation six more minutes so that's it for tonight um today i've
+[0:54:06] just talked about how ai might try and take over now we're in a conflict with ai if the guy was
+[0:54:11] smart enough it is undermined motivated to broadly undermine human control we have partial fixes but
+[0:54:16] it seems like we may need to slow down or stop tomorrow night i'm going to talk about why we
+[0:54:22] might actually end up with ai systems so capable this would escalate beyond taking control of a
+[0:54:25] cluster or a company to actually overthrowing a government and why that might happen over a
+[0:54:31] time scale that is more like six to 12 months than like five to 10 years. And then in the last
+[0:54:36] lecture, I will talk about what I think is reasonable to do about it, how we could approach
+[0:54:40] this kind of challenge. I do want to say, as we'll discuss tomorrow night, I think AI is on track to
+[0:54:45] get much more powerful very soon. We don't know if that will happen, but at this point, there is a
+[0:54:49] significant risk that it happens. This is not a like deal within a couple of years problem. This
+[0:54:54] they deal with this year problem thank you thank you so much Paul for those
+[0:55:13] eye-opening remarks and and the dates and everything that went with them and I
+[0:55:19] think you know when you think about Paul's remarks and and and the work of
+[0:55:23] numerous computer scientists and mathematicians whom I've reviewed on on
+[0:55:28] the challenge and the problem of alignment and control these problems are
+[0:55:32] are very formidable and as many see it existential in addition to Paul's
+[0:55:39] remarks I wonder if there is an opportunity to broaden how we think
+[0:55:45] about alignment beyond something that is solely a mathematical challenge because
+[0:55:51] if you think about what are we trying to align models to us to our human
+[0:55:58] societies. So how do we align human society? Take Canada. We have 42 million people, and in the
+[0:56:07] spirit of AI, we'll say we have 42 million agents, and each of us with our own interests and our
+[0:56:13] goals and beliefs and our ideas about what Canada should be and how it should work. We aren't
+[0:56:19] perfect, but our society functions and our democracy functions. How do we do that?
+[0:56:25] we have laws and constitutions but we also have norms and beliefs and behaviors so so the formal
+[0:56:36] codified law and constitution that exists but we don't always even agree how to interpret it
+[0:56:41] and for that we can call a lawyer or we can head to the court but we also have these social and
+[0:56:48] cultural norms that we all exhibit to uphold our functioning society you may shun a neighbor who
+[0:56:55] expresses intolerable views about others. You may choose not to do business with a vendor or leave
+[0:57:02] a bad review if you notice that a business is untrustworthy. All of these are the implicit
+[0:57:08] and explicit ways that we allow and try to align our societies over time. And there are many
+[0:57:18] scholars working on alignment from this angle too. If you take Jillian Hadfield, Professor Jillian
+[0:57:23] Hadfield, she describes democracy ultimately as an alignment process. You have millions of
+[0:57:30] individuals that make daily decisions each and every day, and democracy weaves those together.
+[0:57:37] So what if alignment isn't just about the models, but it's also about the institutions we will have
+[0:57:45] to co-invent alongside and for AI models. Digital institutions that agents can consult in real time
+[0:57:55] to gain clarity. Ways and institutions to allow agents to identify and verify the reputation
+[0:58:04] of other agents, to check on behavior of other agents, and of course these institutions would
+[0:58:10] have to evolve over time and ultimately be accountable to human communities. And this
+[0:58:16] wouldn't be easy. And it's not instead of the technical work, it's in addition to it.
+[0:58:23] But we have centuries of experience of building institutions that allow millions of people to
+[0:58:29] coordinate without direct oversight. And we all participate in human alignment each and every day,
+[0:58:36] how we vote, our social choices, our judgment calls, and we have people steeped in the humanities
+[0:58:43] with legal scholars, philosophers, anthropologists that help us refine the scaffolding of our
+[0:58:50] societies when things start to break. So what if? To help us hear more about alignment and to
+[0:58:59] perhaps broaden how we think about it, the risks, and some of the challenges ahead, I would like to
+[0:59:04] welcome to the stage. We have Alexey Robotsov. He's the senior associate, sorry, senior research
+[0:59:10] associate at the Global Risk Institute and associate professor of mathematical finance
+[0:59:15] at Toronto Metropolitan University. We have Colin Raffel, an associate professor of computer science
+[0:59:21] at the University of Toronto and faculty researcher at Hugging Face, an associate research director at
+[0:59:27] the Vector Institute and the AI chair of Canada CIFAR. And I, of course, have many questions for
+[0:59:33] Paul. And I will start with you, Colin. So you've worked in AI for quite some time. And you've just
+[0:59:46] heard, we've all just heard Paul's remark. That's a great spot. Paul's here at the hour,
+[0:59:52] right as they go into the panel session to follow up Paul's lecture. That's perfect.

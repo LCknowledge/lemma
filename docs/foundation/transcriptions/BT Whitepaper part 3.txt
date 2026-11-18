@@ -1,0 +1,322 @@
+# BT Whitepaper part 3
+# source: BT Whitepaper part 3.wav | duration 55.6 min | faster-whisper large-v3, machine transcription, unreviewed
+
+[0:00:01] Continuing on with the BitTensor white paper, first time read-through, section 8, knowledge extraction.
+[0:00:08] Dependence between functions ensures that models must stay online and cannot be run in production.
+[0:00:16] Dependence between functions ensures that models must stay online and cannot be run in production.
+[0:00:24] Breaking this dependence can be achieved using distillation from Hinton et al. 2015.
+[0:00:35] which is a compression and knowledge extraction technique in which a smaller model, the student, mimics the behavior of the remaining network.
+[0:00:48] The distillation layer is employed in conjunction with a conditional computation of the style seen in figure 10,
+[0:00:59] which I believe is referring to a sparsely gated layer could also be a
+[0:01:06] product key layer seems like it's a sparsely gated layer is used in
+[0:01:15] conjunction with the conditional computation layers such as seen in
+[0:01:18] figure 10 where the student model with a smaller model learns to mimic the
+[0:01:24] network using the cross entropy shown below as KL cross entropy is the term
+[0:01:34] KL between the logits logits produced by the gating network and the students
+[0:01:46] predicted distribution out of San San H a tall 2020 paper whereby you and where
+[0:02:01] what you see in figure 11 the equation for distillation loss being equal to the
+[0:02:10] Ross entropy of the data set the dist of X which is that the distribution or is
+[0:02:33] that the distillation of X. I assume in this context most likely it's not dist as in a
+[0:02:45] computer dist file, but more of a distillation of X, meaning the smaller model serving as
+[0:02:59] x and gx, where gx is the gated function of x. Because the distilled model acts as a proxy
+[0:03:20] for the network, models can be fully taken offline and evaluated. Because the distilled
+[0:03:31] model acts as a proxy for the overall network, models can be fully taken offline and evaluated.
+[0:03:45] models which are contributing to the overall network can be removed to be evaluated or
+[0:03:56] replaced even potentially it seems like that's where iteration can happen from my my reading
+[0:04:02] here where the bit tensor network and its subnets still function effectively utilizing the distilled
+[0:04:11] model which also helps to reduce the outgoing bandwidth if i'm not mistaken
+[0:04:18] because of the gating logic embedded inside the distillation loss equation it becomes correlated
+[0:04:32] or at least taken in account within the context of what we're looking at in the system
+[0:04:40] if i'm not mistaken recursion through the network is also cut between components allowing for
+[0:04:57] arbitrary network graphs recursion through the network is also cut between components
+[0:05:04] i might be seeing on the figure through the network is also cut between components allowing
+[0:05:11] for arbitrary network graphs if models go offline their peers can use the distilled versions in
+[0:05:17] place. Private data 6 can be validated. I don't know what private data 6 means, but it can be
+[0:05:37] apparently it can be validated over the distilled models instead of querying the network. Private
+[0:05:48] data can be validated over the distilled models instead of querying the network. Eventually
+[0:06:05] components can fully disconnect from the network using the distilled models to do validation and
+[0:06:11] inference offline. Queries propagate to depth one before the distilled model is used. I don't fully
+[0:06:41] understand how to read what I'm seeing in figure seven there but it seems like that we have
+[0:06:50] participants k or peers k j and i f f k f j f f and so f of k is a query to f of j
+[0:07:10] or no that's like the arrows don't have the propagation route so when we see the data set
+[0:07:16] for fj once triggering the call for the distilled model it seems with the fact that it seems a
+[0:07:28] pure fk network participant it's offline then we then we have the data set baked into fj
+[0:07:40] so the distilled model k can be called to because fk is offline i see so data in
+[0:07:55] to fj because it can't reach fk it can call the distilled k model and it continues the function
+[0:08:03] with down back to fj over fi whereby complete and we have the loss for prfi making my query i'm not
+[0:08:21] making total sense of that but solid to know that you can both compress
+[0:08:34] compress intelligence and knowledge extraction from a data set or a model whereby smaller models
+[0:08:55] are exemplifying the behavior of the network as is so things can go offline and be in iteration
+[0:09:11] or under iteration without taking down the whole tau network so that's evidently important okay
+[0:09:24] section nine learning weights our goal is i'm sorry our goal in this work is the production
+[0:09:30] of a ranking r equals r of the peer i in this example over peers so goal in the work is the
+[0:09:46] production of a ranking over peers where the score rank of I sums to the total
+[0:09:56] rank capital R representing a participant's information theoretic
+[0:10:01] significance to the benchmark again going back to earlier and this read
+[0:10:14] through defining information theoretic value and what it means to contribute it
+[0:10:19] create it will be obviously important to understand how it can be ranked within a
+[0:10:28] peer-to-peer network and establish a representation of the participants
+[0:10:37] essentially valid and useful contribution to the network's
+[0:10:44] function. If I'm not misreading that. Following Lacoon and others from Lacoon et al., 1989,
+[0:10:54] Yu et al., 2017, just Yu et al., 2017, it is reasonable to define this significance by
+[0:11:05] equating it with the cost of removing each peer from the network. We can derive this score
+[0:11:14] analytically, where the delta of f of x of any participant i, for example, is a perturbation
+[0:11:26] of the j-th peer's inputs when the i-th peer is removed from the network,
+[0:11:40] which i can follow up more detail on in appendix 12.2 it's telling me so i follow that section
+[0:11:55] about deriving significance of contribution and it's a useful value by equating it to the cost
+[0:12:06] of not having those contributions on the network and what it would mean to
+[0:12:10] do the same amount of work and not have their contribution but i maybe miss how they derive
+[0:12:21] it because that's quite a wild function there in figure 12 i have a lot to understand there but i
+[0:12:32] it finishes after that figure 12 two lines of equations seemingly explaining how they derive a
+[0:12:52] analytical score for that significance value note when the error function q j is the twice
+[0:13:04] differentiable cross entropy then h of q j is its fisher information matrix and
+[0:13:24] And the ranking of the peer, summing to the overall ranking, is suitably measured as each peer's informational significance to the network as a whole.
+[0:13:37] Information theoretic weights require the full haze-ian of the error.
+[0:13:48] I don't know what haze-ians are, so I'll need to learn about that.
+[0:13:52] In practice, it is more reasonable to use a heuristic to propagate a contribution score from the error function through to the inputs out of that YUATOL 2017 paper.
+[0:14:09] For instance, weights from the gating layer, referenceable in section 6 above, provide a useful, differentiable proxy.
+[0:14:19] That was the close of section 9. I'm going to do a little rereading through there quickly.
+[0:14:32] Because I don't really, I don't know the definition or meaning thereof in this context of perturbations, like, it's a, like a ripple, you can model through the different strings you could essentially pull within the form in which the piers are coming into the equation, if I'm reading that properly.
+[0:15:02] and if I'm mistaken then please correct and maybe just defining perturbation will assist in
+[0:15:13] unraveling this meaning here and then also just really unraveling the all the equations there in
+[0:15:24] figure 12 and and like the templates that they're providing in the mathematics I don't know where
+[0:15:33] i see this this twice differentiable cross entropy of q of j and even how to like say it
+[0:15:44] q of to the footnote term or subterm j that's the peer if i'm not mistaken in this context but
+[0:15:53] how do i just turn like what mathematical terminology what's the proper way to phrase
+[0:15:59] that q of j is i know like more of the function type thing f of x so to say q of j seems incorrect
+[0:16:07] q to the subterm j is the most accurate thing i think i've come to so please correct me if i'm
+[0:16:16] wrong and then also where that came from i understand the cross entropy and what the
+[0:16:23] removal of a subnet from the network and thereby the contribution or the significance of the
+[0:16:32] that and value of the contribution being removed like that energy to get it out
+[0:16:39] i might just miss understanding this entirely and then what is h parenthesis qj
+[0:16:53] to a subterm j, rather, of x, close parenthesis, time that delta of f of x to the subterm i,
+[0:17:07] or to the participant i, of the participant i, maybe, not totally sure, sums up to the data sets
+[0:17:14] of j, and this is crazy, okay, so I need to understand this sigma, or is that the sigmoid
+[0:17:23] function that greek e looking thing is that the symbol for the sigmoid function or some other
+[0:17:35] function yeah a lot to understand about learning weights collusion section 10 we consider the
+[0:18:05] scenario where a subset of the peers in the network have formed a quote-unquote cabal a set
+[0:18:16] of colluding peers attempting to maximize their inflation without accurately scoring their
+[0:18:21] neighbors the fight between the honest graph a with stake s of a and the disjoint cabal b with
+[0:18:31] stake s of b so here we're can be determined by the proportion of network stake held by each
+[0:18:39] the honest graph must attain more inflation to maintain its dominance and protect the network
+[0:18:46] at all times so essentially we assume that the proportion of stake in the honest graph
+[0:19:06] is more than that found in the dishonest graph
+[0:19:09] and that the chain has reached consensus
+[0:19:13] being that it has a loss of less than zero
+[0:19:17] since all peers in B are disjoint from A
+[0:19:22] our loss term
+[0:19:24] negative rankings of
+[0:19:29] graph B times the consensus
+[0:19:34] of B minus 0.5 greater than zero is positive. Let's read that once more. Since all the peers
+[0:19:47] in B are disjoint from A, our loss term is positive. They do not have consensus because
+[0:19:58] L is less than zero. And here we have a positive number. Because loss is less than zero, it
+[0:20:09] It must be the case that ranking of A times consensus of A minus 0.5 being 50% stake weight
+[0:20:27] is negative and there are peers in the honest subgraph A who are connected to the majority.
+[0:20:39] As the chain progresses, newly minted stake is being emitted at our inflation rate, T
+[0:20:47] or tau, in proportion, sorry,
+[0:20:59] I made it at our inflation rate T
+[0:21:01] in proportion to inflation equals rankings times T,
+[0:21:08] where T is what?
+[0:21:12] I myself, what T was.
+[0:22:05] I mean, I see a lowercase T in here.
+[0:22:07] I see a capital T,
+[0:22:08] so I see this like Greek looking-ish T,
+[0:22:10] or maybe tau T, like D tau T,
+[0:22:12] I don't totally know.
+[0:22:13] um not seeing exactly okay i'll have to figure out how to find the
+[0:22:39] importantly the great importantly the gradient of the incentive function with respect to the
+[0:22:59] stake is positive and super linear at our inflection point between the honest and dishonest
+[0:23:06] graph once more there importantly the gradient of the incentive function with respect to the stake
+[0:23:12] is positive and super linear at our inflection point between the honest and dishonest graph
+[0:23:25] notably to that funny letter of i and is that the distillation of
+[0:23:34] oh i don't know what that symbol is either next to inflation and stake no no i see that symbol
+[0:24:09] referring referred to in section five of running the network both in step four
+[0:24:16] seemingly talking about the loss gradient like it producing a loss
+[0:24:20] gradient then again in six step six bond distribution so as they're referring to
+[0:24:30] distributions or is it referring to the gradient produced by the two terms it
+[0:24:49] doesn't seem like it is the two terms because i see here without this just a distribution
+[0:24:58] plus gradient gradients are made of distributions plotted potentially are those related content
+[0:25:10] so notably potentially it's the distribution of inflation over the distribution of stake
+[0:25:32] i'm going to read through this section once more in full after bumbling through trying to understand
+[0:25:43] that potential that that symbol but as the chain progresses newly minted stake is being emitted at
+[0:25:52] our inflation rate t in proportion to inflation equals ranking times capital t importantly the
+[0:26:06] gradient of the incentive function with respect to the stake is positive and super linear
+[0:26:12] at our inflection point between the honest and dishonest graph.
+[0:26:18] Notably, distribution of inflation over the distribution of stake equals 5 over 2.
+[0:26:28] This ensures that the amount of stake held by each subgraph reflects a nonlinear change in their inflation at the next iteration.
+[0:26:43] Initially, since stake of graph A, or grouping A, is greater than 0.5, and stake of B is less than 0.5,
+[0:26:55] the proportion of stake emitted in subgraph A exceeds that in subgraph B,
+[0:27:06] and subgraph A's incentive grows superlinearly compared to B.
+[0:27:10] The result is that the ratio of stake, stake of B over the stake of A plus the stake of B, decreases.
+[0:27:26] Thus, the cabal must continually add stake to its subgraph to maintain itself through time.
+[0:27:49] And that's because when you run that equation with the stake of B over the stake of A plus the stake of B,
+[0:27:55] you essentially get 1 over the stake of A.
+[0:28:03] If I'm not mistaken, because the stake of B over the stake of B cancels out
+[0:28:11] to just be 1 over the stake of A, thus decreasing.
+[0:28:25] I don't know if I understood that entirely correct.
+[0:28:38] We consider this proportion between the competing graphs
+[0:28:40] under continuous inflation converting to Python code.
+[0:28:44] So we have a figure here.
+[0:28:49] showing the proportion between the competing graphs
+[0:28:53] under continuous inflation, where TAU is 0.1.
+[0:29:01] Converting it into Python code, the temp is 10,
+[0:29:03] stake of A is 0.51, and the stake of B is 0.49.
+[0:29:08] The history array, four block in range, one stake A,
+[0:29:23] stake B. Trust A, trust B, plus math.exp.
+[0:29:33] Stake of A. Looking through the ranks of A. There are times to trust.
+[0:30:12] Is the TAU the Tau inflation rate?
+[0:30:17] Emission rate?
+[0:30:19] 5 over 2.
+[0:30:41] Reading through this Python snippet from the conversion of the stake,
+[0:31:41] I seem to make a bit of sense of it and crystal clear.
+[0:31:48] I couldn't necessarily fully explain it to someone else,
+[0:31:51] especially because you need to understand a couple of these terms still,
+[0:31:55] as far as the key for the defined terms I've seen within these equations.
+[0:32:03] But that Python snippet section of the math on collusion leads us into the conclusion.
+[0:32:13] Section 11.
+[0:32:18] We have proposed an intelligence market that runs on a peer-to-peer network
+[0:32:23] outside of a trusted environment.
+[0:32:29] Crucially, the benchmark measures performance as representational knowledge production
+[0:32:36] using other intelligence systems to determine its value.
+[0:32:43] The fact that this can be done in a collaborative and high-resolution manner
+[0:32:48] suggests that the benchmark could provide a better reward mechanism for the field in general.
+[0:33:02] To achieve this aim, the paper began with the definition of a peer-to-peer network
+[0:33:06] composed of abstractly defined intelligence models we showed how this framework allowed
+[0:33:13] us to produce a ranking for each peer based on the cost to prune it from the network peers
+[0:33:20] negotiated this score using a set of weights on a digital ledger however the system was incomplete
+[0:33:27] without mechanisms that prevented participants from forming dishonest subgraphs to resolve this
+[0:33:33] we proposed an incentive scheme based on peer connectivity which exponentially rewarded peers
+[0:33:40] for being trusted by a large portion of the network. This ensured that over time dishonest
+[0:33:47] subgraphs decay to irrelevance. Following this we showed one how peers reduced the network bandwidth
+[0:33:57] by learning connectivity using a differential layer and two how they could extract fully
+[0:34:12] network disconnected machine learning models to run in production the result is an intelligence
+[0:34:25] market that rewards participants for producing knowledge and making it available to new learners
+[0:34:31] in the system and that was the conclusion there's a link here at the bottom saying follow this link
+[0:34:53] for the original version which i will and it's good to just know that this was a revised white
+[0:34:59] paper so I should you know doing a quick compare and contrast would be great I
+[0:35:10] won't bog my understanding down at this point with that original version but
+[0:35:17] having kind of a difference understanding of the difference rather
+[0:35:24] between the two versions of the white papers obviously imperative to
+[0:35:29] understand the arc and the trajectory and the the review and iteration process that they've been
+[0:35:35] undertaking because it's obviously of importance to the network and the community otherwise it
+[0:35:44] wouldn't have been done so anyways just to wrap up the conclusion there i do understand this
+[0:35:55] At the core is a redesign of the benchmarking mechanism within knowledge production, like digital knowledge production, otherwise known as intelligence systems or AI, for layman's terms, or everyday terms.
+[0:36:21] But I think the nuance represented is important in the terminology that we use to discuss these things, because that in itself showcases how widely variable intelligence is, particularly when you're talking about messy, real-world, adversarial, competitive environments.
+[0:36:51] I mean, it seems straightforward enough if they really accomplish this with just these mathematical equations to be the proof of trust in the system and de-incentivize dishonesty while incentivizing good doing, otherwise known as trust.
+[0:37:22] Hmm. It's really innovative on the surface, and I can see how a deep understanding of mathematics and being able to deeply understand the contextual relation between the physical actions and data sets or entities, whatever it may be, to the overall...
+[0:38:03] Overall, kind of lost my train of thought there, but the fact that the benchmark testing is a pivotal or imperative aspect of what is failing our current trust in our ability to control these systems or to, you know, coordinate and collaborate effectively to the point where we don't need to control them.
+[0:38:44] but we have trust in the fact that they are not going to take actions
+[0:38:53] that are ill-intended or misaligned from human basic necessities.
+[0:39:03] Because even if you say human desires, that opens up the window to
+[0:39:07] the conversation about there's a lot of human desires out there
+[0:39:11] that we would not necessarily view as trustworthy or ideal in many senses.
+[0:39:17] in many senses we want to avoid a lot of currently displayed human desires so it just calls into
+[0:39:25] question yeah what are we optimizing for i love the distribution the math the underpins
+[0:39:33] a democratization of intelligence in digital systems uh but again it calls into question
+[0:39:42] what are we optimizing this system for because as we see a new benchmark shifting the mechanisms of
+[0:39:50] how we're developing these systems could be a new opportunity or rather you know it is an
+[0:40:00] opportunity they've proven that they can create intelligent distributed systems at this point
+[0:40:05] further deepening the importance we ought to be putting on understanding the trust we have
+[0:40:17] between human societies and the function of digital systems that we are involving in our
+[0:40:25] human societies it's the end of the day there is no end of the day and this thing time called time
+[0:40:39] continues on and what unfolds within it is a mystery and our designs and our intentions
+[0:40:49] create an impact whether we recognize it or desire it or otherwise it does our actions do
+[0:41:00] create impacts on that unfolding of time so how do we define what a collectively positive unfolding
+[0:41:21] of time would look like if we were to be present within it for us humans and the machines
+[0:41:31] operating on you know you could call it biological and mechanical intelligence but
+[0:41:43] regardless their intelligence frameworks operating utilizing different substrates you could view it
+[0:41:49] as us being humans, silicon being, you know, computers, machines, quote-unquote.
+[0:41:56] So, yeah, what is the world that collectively and purposefully defines as a positive experience of time unfolding?
+[0:42:15] Because it seems to me that is hard enough to coordinate a definition that serves unbiased and just purely positive uplifting, empowering, providing agency and longevity, well-being.
+[0:42:34] these types of things are terms concepts that i contribute to my notion of what a positive
+[0:42:42] unfolding of time would look like for all of us all people all living beings all energies
+[0:42:50] all these systems that we are interdependent with and in relation you know interdependent
+[0:42:59] and in relation with but furthermore reliant upon we can't eat mechanics
+[0:43:06] or metals so science and the understanding of energy is great but if we don't have these systems
+[0:43:16] to fuel our bodies like that is what we are made of what we run off of so no matter how good we get
+[0:43:22] with these technological systems of intelligence we still reside within the human substrate of
+[0:43:33] intelligence and to think of it in those terms is you know quite abstract and obtuse
+[0:43:41] and like i'm not really talking about people as people but in other ways i think it
+[0:43:49] It showcases the beauty of the fact that we get to embody these things that we call humans and how finite an opportunity it is in this unfolding of time to experience from this perspective.
+[0:44:07] that is truly wonderful and special we all have that within us because it is us and
+[0:44:25] it gives us the opportunity to you know thinking about these things and i don't want to say it
+[0:44:35] but thinking about these topics and and being in this moment of time unfolding where
+[0:44:41] we do have these opportunities and pressures that ability to sit with the uncomfortability
+[0:44:55] in thinking of these topics especially with their pressing timelines to take action
+[0:45:05] in response to those are these are things that both excite me to be alive during but also
+[0:45:18] creates a a bit of you know uncertainty which can create fear I've just always chosen to
+[0:45:25] utilize fear and build knowledge in response to fear such that I'm more resilient and more ready
+[0:45:36] to act face of fear rather than recluse, reclude. That's not the right way to say it. How do
+[0:45:51] I say that? But to, you know, retract from fear. I step into it. Learn things it presents
+[0:46:09] me with uncertainty of. Learn about them. And then, yeah, I'm just kind of babbling
+[0:46:18] on about the notions of what it is to even define what positive impact is because that is driven by
+[0:46:27] perspective and if we are struggling to define things for the benefit of global existence
+[0:46:37] we're not going to be able to take action on benefit of or on behalf of the benefit of
+[0:46:44] our shared planet and our shared resources and our shared energy systems like these things are
+[0:46:51] globally interconnected and although we operate in such little bubbles across the globe and across
+[0:46:59] our borders and nation states communities even on the local scale this moment in time
+[0:47:08] And seems to me to call us to find our ability again to be a unified front, a unified entity that is humanity.
+[0:47:24] All of our perspectives are valid. All of our experiences bring wisdom and a new lens of understanding to make these pivotal decisions where we are enabling, through our own designs, a new substrate for intelligence to part from us as humans and function on top of.
+[0:47:57] And that removes our direct interaction with intelligence on this planet in ways that we might not be prepared for.
+[0:48:14] So just calling into question how we collaboratively define what is and is not desirable, I suppose, or as opposed to less than desirable.
+[0:48:35] impacts that these choices may have yeah this is a great notion of understanding how we can
+[0:48:45] define a data set that is somehow measurable in terms of creating these trust mechanisms between
+[0:49:01] intelligent systems on the planet regardless of the substrate they operate on
+[0:49:05] Whether machine, human, other living species, none of that, that creates an opportunity for us to really open our understanding and interactions to redesign what intelligent systems are able to incept and create or give space to flourish.
+[0:49:39] Through our efforts and intentions.
+[0:49:45] Can that be baked into a BitTensor subnet through this math that was just presented in the white paper?
+[0:49:52] I mean, they have trust matrices already baked into the model of decaying the bad actors into irrelevance.
+[0:50:02] that is a excellent theory of how to keep bad actors at bay in openly adversarial global
+[0:50:13] networks uh yeah and incentivizing mindset shifts is truly the nature of the game i'm in
+[0:50:24] seems like that is ideally when i think of what i'm doing i hope through action to inspire
+[0:50:31] intentional and and mindful integrations and movements in life so yeah it seems that
+[0:50:41] by incentivizing the good actors through the bit tensor mechanisms and decaying the bad actors
+[0:50:49] through de-incentivation and de-incentivization mechanisms just the same on that bit tensor
+[0:50:57] network i mean these are all very digital interactions but i wonder how i can bring them
+[0:51:03] the basis of the scale at which digital net digital distributed networks can operate
+[0:51:13] truly at this global scale can we then bring it down to all the physical where it actually
+[0:51:21] hits the ground for all of these billions of people interacting with the networks around the
+[0:51:26] world as well as the machines interacting increasing the capabilities of shared common
+[0:51:33] wealth and and goodness on the planet for us all i think those intelligent systems will add value
+[0:51:40] to the lives that we're living just the same if we allow ourselves to operate in a place where
+[0:51:48] where our incentives are such that all entities on the planet regardless of the substrate they
+[0:51:54] operate on top of are incentivized to compete in in in honest truthful and and good ways
+[0:52:06] for lack of a better term and how do we define these things that it is we want out of these
+[0:52:11] systems and then we optimize our subnet for trust hitting the ground and impacting
+[0:52:18] the betterment of our livelihoods and our day-to-day systems that would be my question of
+[0:52:30] is there a path to blend my interests efforts showcased thus far in my last five years of work
+[0:52:40] and yeah i mean really my whole 34 33 years of work it doesn't just start with when i started
+[0:52:48] doing digital stuff clearly because i'm looking to bridge the physical and digital worlds
+[0:52:52] and all these substrates that intelligence operates on top of so
+[0:52:55] bridging these things bridging these worlds and that is my nature i am of the balsamic moon they
+[0:53:05] call it in astrology and that is the the makings of the bridge builders with feet in all worlds
+[0:53:17] connections in all worlds and a desire to empower the mindful and meaningful
+[0:53:36] existence of being in relation with all things around us and that is more complex than ever
+[0:53:46] today
+[0:53:48] with the sheer scope of
+[0:53:51] the scale at which
+[0:53:53] we have the opportunity to
+[0:53:55] recognize our interconnected
+[0:53:57] relations but that
+[0:53:59] overwhelming complexity
+[0:54:01] is often enough to
+[0:54:03] make
+[0:54:05] most shine a
+[0:54:07] dim light in that area
+[0:54:11] and often
+[0:54:12] turn away so
+[0:54:14] yeah okay I think
+[0:54:17] that's the end of my little babble there through my thoughts after reading the white paper
+[0:54:22] a lot to come through back through though really excited about having finally read this
+[0:54:29] i think that tensor has a great capability to allow for the embodiment of the principles i've
+[0:54:39] been working to build into indelible and its endeavors as well as just my life generally
+[0:54:46] can't wait to go through iterating on this thanks for being here everyone
+[0:54:55] which is no one except me and my doggies and these computers here in front of me listening
+[0:55:02] and working with me see the interconnections wild we live in a weird world i'm thinking
+[0:55:11] computers and dogs listening to me and who knows one day maybe millions of other creatures will
+[0:55:20] tune in to the data coming out
+[0:55:22] of this session
+[0:55:23] as the inception of
+[0:55:25] the indelible subnet
+[0:55:27] alright
+[0:55:29] dinner time, thanks y'all

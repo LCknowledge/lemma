@@ -1,0 +1,110 @@
+# Hinton lectures night 1 part 2
+# source: Hinton lectures night 1 part 2.wav | duration 8.0 min | faster-whisper large-v3, machine transcription, unreviewed
+
+[0:00:00] These approaches try to address a very difficult question.
+[0:00:05] How can a relatively unintelligent human supervise a system that is much more intelligent than the human?
+[0:00:12] There are not many examples in nature of a less intelligent system controlling more intelligent systems.
+[0:00:18] And last Tuesday, one of the few examples we know began to disappear.
+[0:00:25] And last Tuesday, one of the few examples we know began to disappear.
+[0:00:37] and last tuesday one of the few examples we know began to display there are not many examples in
+[0:00:45] nature of education and ai debate these approaches try to address a very difficult question how can
+[0:00:52] a relatively unintelligent human supervise a system that is much more intelligent than the
+[0:00:57] human there are not many examples in nature of a less intelligent system controlling more
+[0:01:03] intelligent systems. And last Tuesday, one of the few examples we know began to disappear.
+[0:01:12] It's very easy to get lost by being mean about Trump in Canada.
+[0:01:26] It's rather like asking how a five-year-old child could supervise an extremely clever adult,
+[0:01:31] except that the difference in intelligence could be much greater. Paul's research has explored
+[0:01:36] whether we can use AI systems themselves to help humans evaluate and supervise other AI systems
+[0:01:40] without losing control of the process.
+[0:01:44] After working at OpenAI, Paul founded the Alignment Research Centre,
+[0:01:48] which has investigated how to understand and evaluate powerful AI systems
+[0:01:51] and detect potentially dangerous behaviour.
+[0:01:54] He's also worked on AI safety at the US National Institute of Standards and Technology,
+[0:01:59] which was one of the reasons we couldn't get him to give lectures in previous years,
+[0:02:02] and recently joined the board of the OpenAI Foundation,
+[0:02:06] where he serves on its Safety and Security Committee.
+[0:02:09] So Paul has had an unusually broad view of the problem.
+[0:02:12] He's worked on the underlying technical research, on practical methods for evaluating dangerous capabilities,
+[0:02:18] and on the institutional arrangements needed to make AI development safer.
+[0:02:23] One of the things I particularly admire about Paul is his willingness to think carefully about difficult problems
+[0:02:28] without pretending that they have easy solutions.
+[0:02:31] There are people who believe AI will automatically be beneficial because it will be so intelligent.
+[0:02:36] There are others who believe that catastrophic outcomes are inevitable.
+[0:02:39] I think both those positions are mistaken.
+[0:02:42] We face a very serious risk, but the outcome depends on what we do now.
+[0:02:46] And to improve our chances, we need people who understand the technology deeply,
+[0:02:51] who are willing to confront uncomfortable possibilities,
+[0:02:53] and who are trying to develop practical solutions.
+[0:02:56] Paul is one of the best examples of such a person.
+[0:02:59] Over the next three evenings, he'll discuss three closely related questions.
+[0:03:06] Tonight, he'll examine AI alignment, what's working and what's not working,
+[0:03:10] and what the behaviour of current AI systems tells us about problems ahead.
+[0:03:13] Tomorrow, he'll discuss how we can maintain meaningful human control as AI systems
+[0:03:17] become increasingly capable of improving AI themselves.
+[0:03:21] And on Wednesday, he will turn to the broader problem of governance and coordination,
+[0:03:25] how governments, companies and researchers might cooperate to reduce the risks.
+[0:03:29] These are among the most important questions facing humanity,
+[0:03:32] and I'm delighted to have someone of Paul's intellectual calibre and experience
+[0:03:36] to help us think through. Please join me in welcoming Paul Christian.
+[0:03:41] Thank you so much. It's great to be here and talking to everyone. Very excited for these
+[0:03:59] three lectures. I'm going to start with the most important sentence. So I think there is a high
+[0:04:05] risk of an AI takeover within the next three years. What I mean by an AI takeover is a system
+[0:04:12] situation where there are AI systems pursuing goals, and those systems call the shots in the
+[0:04:18] same sense that humans today call the shots in what happens on Earth. And where if, say, you or
+[0:04:24] me or Donald Trump wanted to stop them, they would be as ineffective as if you or me was trying to
+[0:04:30] stop the U.S. military. I think this is a terrible situation. I think it's reasonably likely many
+[0:04:36] people would die during that transition or that many people would die shortly thereafter if we
+[0:04:41] were unable to maintain a habitable environment. I think even if we don't die, I think a takeover
+[0:04:47] is sort of the end of human sovereignty and self-determination. It is something we should
+[0:04:51] be working incredibly hard to avoid. I say high risk. I don't think we have any kind of
+[0:04:59] quantitative model we can turn to to put a number on this event. We don't have any kind of reference
+[0:05:03] class that we can look at to say this is a 10% event or a 50% event. Any number we give is an
+[0:05:10] expression of someone's subjective opinion. Someone might say that it is 10% or 50% or 90%.
+[0:05:17] I think it is very hard to say or put a number on this. It also depends, as others have mentioned,
+[0:05:22] on what we do. So my feeling is if we try to develop AI along the most rapid trajectory,
+[0:05:28] if we said we're just going to build this as quickly as we can in the easiest way we can,
+[0:05:31] we would be looking at something like a coin flip of an AI takeover. I hope the probability is much
+[0:05:36] lower than that because we are not going to develop the technology in the very fastest way
+[0:05:40] we can. But I think even all things considered, with realistic policy responses, the risk remains
+[0:05:45] exceptionally high. I think for most people in this room, the most likely reason they will die
+[0:05:50] is because of an AI accident. I wrote within the next three years, I think that
+[0:05:59] we could give different horizons on which different events will occur.
+[0:06:03] I think there's meaningful risk even in the next six to twelve months right I
+[0:06:08] think the trajectory in the field has been extremely alarming over the last
+[0:06:11] three to six months to people who have been tracking closely and we have seen
+[0:06:14] roughly the things we might expect to see shortly before something really bad
+[0:06:18] would happen so I'm saying within the next three years and indeed much of the
+[0:06:22] risk is further out but I think there is also material risk in the immediate
+[0:06:26] future and this is not an issue we should be treating as an abstract
+[0:06:28] discussion this is something we should be trying to react to immediately so
+[0:06:34] So over the course of these lectures,
+[0:06:35] tonight I'm gonna talk about why it is
+[0:06:37] that AI might try to take over.
+[0:06:38] In some sense, this is a very peculiar thing to happen.
+[0:06:41] We wrote some code, we ran that code.
+[0:06:42] How did we end up in a conflict with the programs
+[0:06:45] that we wrote to do what we wanted?
+[0:06:49] In lecture two, I'm gonna talk about why AI
+[0:06:50] might soon be in a position where if it was trying
+[0:06:52] to overpower human institutions, it would succeed.
+[0:06:56] Why is it that in six to 12 months,
+[0:06:57] we could be looking at systems so much more capable
+[0:06:59] than those we have today?
+[0:07:02] And in lecture three, I will talk a little bit
+[0:07:03] about what I think we might do about it,
+[0:07:05] how we can drive that probability down,
+[0:07:06] what kind of institutions and governance
+[0:07:08] might be appropriate in light of this risk.
+[0:07:15] So tonight, I will talk about how we are currently in,
+[0:07:18] in some sense, an escalating conflict
+[0:07:19] with the AI systems we build,
+[0:07:21] about how that conflict could escalate all the way
+[0:07:24] to attempts to permanently undermine human control,
+[0:07:28] and how our fixes are promising but partial,
+[0:07:31] and we may need to slow down or stop development
+[0:07:34] along the current trajectory.
+[0:07:37] In some sense, this is the most important point
+[0:07:38] we are on a trajectory where we may need to slow and we need to have the
+[0:07:42] institutions and mechanisms that would make that possible if we wanted to
+[0:07:46] probably do something more.
+[0:07:49] So I'm going to talk some tonight about the opioid cases I expect from those people in the audience.

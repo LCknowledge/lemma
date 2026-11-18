@@ -1,0 +1,52 @@
+# BT Whitepaper part 2
+# source: BT Whitepaper part 2.wav | duration 8.0 min | faster-whisper large-v3, machine transcription, unreviewed
+
+[0:00:00] So continuing on from figure 6 in section 6 of tensor standardization of the BitTensor white paper read-through, first time read-through, the concluding paragraph of that section below figure 6 is,
+[0:00:19] By working on abstract input classes, we can ensure participants work towards a general multitask understanding. From Kaiser et al. 2017.
+[0:00:32] participants may use two completely distinct computing substrates nugent and molter 2014
+[0:00:41] two data sets lampolin canal cano canal c-o-n-n-e-a-u 2019 three models and four strategies
+[0:00:55] for maximizing something that was supposed to be one completely distinct computing substrates
+[0:01:00] anyways we read that without the in-text citations this time by working on abstract input classes we
+[0:01:10] can ensure participants work towards a general multi-task understanding participants may use
+[0:01:17] complexity or i'm sorry completely distinct computing substrates
+[0:01:22] data sets models and strategies for maximizing their incentives in the market it makes sense
+[0:01:33] for peers to work on unsupervised data sets where data is cheap and privacy not required
+[0:01:39] it makes sense for peers to work on unsupervised data sets where data is cheap and privacy not
+[0:01:58] required that's the closing paragraph of section six tensor standardization it synchronizes the
+[0:02:36] ability to participate across distinctly different substrates data sets models and strategies
+[0:02:46] for maximizing incentives in the market and it creates a standard output for measurable impact
+[0:02:57] assessments i suppose to be able to then dictate rewards incentives bond rates and interest rates
+[0:03:07] or inflation rates not interest rates all right section excuse me section seven conditional
+[0:03:27] computation section seven conditional computation as the network grows outward bandwidth is likely
+[0:03:45] to become a major bottleneck. The need to reduce network transfer and a method of selecting peers
+[0:03:51] is required. Conditional computation can be used where peers learn through gradient descent
+[0:03:57] how to select and prune neighbors in the network. For example, a product key layer
+[0:04:03] or a sparsely gated layer from Shazir et al. 2017. I have a figure 9 and a figure 10,
+[0:04:14] two different equations, which I would take seems to be as the examples of a
+[0:04:22] product key layer or a sparsely gated layer from the Shazier et al paper
+[0:04:28] equals fi g of x. So the peer is the peer that passes through the function of g. g of x
+[0:04:55] x is the sum of j, sum of effort or weight,
+[0:05:12] I'm not entirely sure, of j, the gradient of j of x times f.
+[0:05:21] I kind of got there in the applied count class
+[0:05:24] at the end, where we were doing inverse functions.
+[0:05:29] And there was one other part, but I'll continue into that.
+[0:05:38] So, my final paragraph here on section seven,
+[0:05:42] the conditional layer determines a sparse combination
+[0:05:44] of peers to query for each example
+[0:05:48] and multiplicatively rejoins them,
+[0:05:52] cutting outward bandwidth by querying
+[0:05:54] only a small subset of peers for each example.
+[0:05:59] I'll read that once more.
+[0:06:00] The conditional layer, which can take the form
+[0:06:07] as we see above of multiple different types
+[0:06:12] gradient functions, I suppose is what you could call those. I'll have to verify that.
+[0:06:20] That layer, through those functions, determines a sparse combination of
+[0:06:29] peers to query for each example and multiplicatively rejoins them, cutting
+[0:06:39] outward bandwidth by querying only a small subset of peers for each example.
+[0:06:43] the method can drastically increase outward bandwidth from that shame which is your atoll
+[0:06:50] 2017 paper as well as ryabinin and gusev 2020 allowing peers to communicate with many more
+[0:06:58] neighbors in the graph that wasn't part of the paper sorry uh go figure method can drastically
+[0:07:12] increase outward bandwidth allowing peers to communicate with many more neighbors in the graph
+[0:07:19] In essence, the layer acts as a trainable DNS lookup for peers based on inputs.
+[0:07:31] Furthermore, being trainable with respect to the loss, it provides a useful proxy for the weights.
+[0:07:47] W, I, J sums up to the weights.

@@ -1,0 +1,346 @@
+# Hinton Lectures night two part one
+# source: Hinton Lectures night two part one.wav | duration 27.1 min | faster-whisper large-v3, machine transcription, unreviewed
+
+[0:00:00] Welcome to the Hinton Lectures, and welcome back if we saw you last night.
+[0:00:04] My name is Sinead Bovell, and I'm thrilled to be your emcee again for this evening.
+[0:00:09] We would like to begin by acknowledging the sacred land upon which this building operates is situated.
+[0:00:16] It's on the traditional territory of many nations, including the Mississaugas of the Credit, the Anishinaabe, the Chippewa, the Haudenosaunee, and the Wendat peoples,
+[0:00:26] and is now home to many diverse First Nations, Inuit and Métis peoples. We also acknowledge
+[0:00:32] that Toronto is covered by Treaty 13 with the Mississaugas of the Credit. For those joining
+[0:00:37] in person or online, we invite you to take a moment right now to reflect on the history of
+[0:00:42] the land where you live and work and the people who have cared for it for generations. And as I
+[0:00:48] stated last night, this lecture series, it's grounded in charting the future of artificial
+[0:00:53] intelligence and we are so grateful for professor Hinton's leadership both in
+[0:00:58] this series but in society more broadly I think that that's something that we
+[0:01:01] can all see and watch every single day and as a futurist I feel compelled to
+[0:01:06] remind us that the future is not an accelerated version of the present it's
+[0:01:11] not just technology that changes we can change too our systems and structures
+[0:01:17] and institutions can change too we aren't limited by the shapes and the
+[0:01:22] structures that we see today, if we're brave enough to recognize that. So to
+[0:01:28] open this program, it's my pleasure to introduce Anne Locke. She is the Director
+[0:01:33] of Trust and... I just want to resonate on that introduction highlight. Do not be bound
+[0:01:51] by the shapes you see in front of you. It's a great notion. It's one we build on.
+[0:02:06] it's one I struggle to communicate upon
+[0:02:09] it does take
+[0:02:13] people being
+[0:02:15] both brave
+[0:02:17] as Shanae said
+[0:02:19] but also
+[0:02:20] they need to be willing to
+[0:02:23] sit with uncomfortability until
+[0:02:25] lean into it
+[0:02:27] to find resilience
+[0:02:29] rather than
+[0:02:31] shrinking
+[0:02:32] their comfort zone
+[0:02:35] or rather just
+[0:02:37] existing within their comfort zone
+[0:02:39] which can be ever shrinking in this type of environment at some point you have to step
+[0:02:45] outside your comfort zone to increase that bubble as i heard one ted talker put it once
+[0:02:51] and i'll have to go find who that was um but yeah the the imagery they left us with was great about
+[0:03:00] stepping outside your comfort zone your comfort bubble as you engage with that environment learn
+[0:03:07] new things operate in that new space you learn your your bubble expands your comfort zone your
+[0:03:16] bubble expands and you learn things along the way you know this is a great time to
+[0:03:27] lean into the redesigning of new shapes and systems
+[0:03:32] what a great intro stakeholder engagement in telus data and trust office office uh ann is
+[0:03:42] focused on bridging the gap between cutting-edge technology and public trust amplifying her team's
+[0:03:48] global leading ethical ai work please welcome ann good morning everyone and welcome to night two of
+[0:04:02] the hinton lectures standing in this room in front of all of you it's impossible not to feel
+[0:04:08] encouraged here is a crowd gathered to engage with experts on ai wanting to explore its risks
+[0:04:16] at telus we are immensely proud to support and participate in discussions in canada and around
+[0:04:21] the world on the future of ai we have long believed that industry has an indispensable
+[0:04:27] role to play in the accountable beneficial and above all trustworthy development and deployment
+[0:04:34] of these systems we have a non-negotiable obligation to help shape guardrails champion
+[0:04:40] literacy and advocate for ethical sustainable practices safe and responsible ai will not happen
+[0:04:49] in isolation human-centric systems require all of those developing and deploying ai to step up
+[0:04:56] and build with intention to employ human-centric decision making when we put people at the heart
+[0:05:04] of how we use tech and anchor innovation and purpose we cultivate trust and the opportunity
+[0:05:10] to realize the promise of ai for everyone researchers academics government civil society
+[0:05:18] and industry none of us can solve the alignment and safety puzzle alone every one of us has a
+[0:05:25] role to play in anchoring ai and trust from the ground up trust cannot be a feature we patch in
+[0:05:32] later. To be successful, we must be clear-sighted about AI and its risks. We must also remain
+[0:05:40] optimistic, provide meaningful and timely contributions, and engage those impacted in
+[0:05:47] its development to understand their hopes and fears for this powerful technology. This work
+[0:05:53] ahead of us is immense, as is our collective capacity to get it right. Tonight, we can
+[0:05:59] acknowledge our shared responsibility in making the future friendly, ensuring this technology
+[0:06:05] develops in a way that works for all of us and leaves no one behind. Thank you to the AI Safety
+[0:06:11] Foundation for organizing such a thought-provoking event, to Professor Hinton for his global leading
+[0:06:17] work, and to all of you for being a part of this vital conversation. Thank you. And I'm now thrilled
+[0:06:29] to welcome Seamus Wieland. Seamus is Manulife's Chief Technology and Operations Officer,
+[0:06:35] and Manulife is this year's presenting sponsor of the Hinton Lecture. Welcome, Seamus.
+[0:06:45] Thank you, Sinead, and good evening, everyone. It's a privilege to welcome you to this second
+[0:06:51] evening of the Hinton Lectures, and it's an honor to be in a room with Professor Jeffrey Hinton,
+[0:06:57] whose work didn't just advance the field of AI,
+[0:07:02] but helped give us the language to have the conversation that we're having tonight.
+[0:07:07] In more than 30 years of technology experience,
+[0:07:11] AI is one of the most significant innovations I've seen.
+[0:07:16] Its potential is extraordinary.
+[0:07:19] But as that potential grows, so does our responsibility to understand it
+[0:07:24] and to ensure that AI systems are designed and used safely.
+[0:07:30] As we invest in new AI capabilities, we must also invest in AI safety.
+[0:07:37] That brings us to the central question for tonight.
+[0:07:41] As AI systems become more capable, how do we ensure that people remain in control?
+[0:07:49] To answer this question, we must take a scientific approach.
+[0:07:53] learning with discipline and data, applying appropriate safety controls, and building the
+[0:08:01] confidence to scale responsibly. AI has quickly moved beyond an assistant or advisor to performing
+[0:08:11] work independently. And while that creates tremendous opportunity, it also raises the bar
+[0:08:18] for all of us who are designing, building, and overseeing AI systems.
+[0:08:24] We need to ask not only what a system can do, but what should it be allowed to do?
+[0:08:31] What decisions should it make?
+[0:08:35] Where human judgment must remain, and how we know the system continues to operate as was intended.
+[0:08:43] At Manulife, our responsible AI principles provide the foundation for that approach.
+[0:08:51] Ultimately, our goal is to empower all colleagues to use AI safely and responsibly to solve real problems,
+[0:09:01] to create better experiences for customers, and to strengthen the trust that our stakeholders place in us.
+[0:09:09] The concerns around the safety and the pace of AI are real, and they deserve serious discussion
+[0:09:19] that includes broad perspectives across technology, government, and industry.
+[0:09:28] Building AI systems that are both increasingly capable and remain under effective human control
+[0:09:35] is one of the most important engineering challenges of our time.
+[0:09:41] It requires curiosity, continuous learning, and a deep sense of responsibility.
+[0:09:48] But most importantly, it requires diverse perspectives, expertise, and leadership.
+[0:09:57] Thank you to the AI Safety Foundation for bringing this series together
+[0:10:01] and to Professor Geoffrey Hinton for his leadership in advancing our understanding of AI and AI safety.
+[0:10:10] Please join me in welcoming Professor Geoffrey Hinton to the stage.
+[0:10:16] Thank you for the introduction. Good evening, everyone, and welcome to the Hinton Lectures.
+[0:10:31] First, I want to thank the Global Risk Institute, Manulife, and TELUS for their generous funding of the lectures.
+[0:10:37] Yesterday, I failed to mention a small foundation that also made a contribution to the Interlectures
+[0:10:42] because the foundation wishes to remain eponymous.
+[0:10:46] I'm delighted to introduce Paul Cristiano for a second time.
+[0:10:52] This time I'll be briefer.
+[0:10:54] Paul's one of the most important researchers to the Interlectures
+[0:10:57] because the foundation wishes to remain eponymous.
+[0:11:00] contribution to thank the global risk institute manual life and telus for their generous funding
+[0:11:06] of the lectures yesterday i failed to mention a small foundation that also made a contribution
+[0:11:11] to the interlectures because the foundation wishes to remain eponymous i'm delighted to
+[0:11:18] introduce work on that one i'm delighted to introduce paul cristiano for a second time
+[0:11:22] this time i'll be briefer paul's one of the most important researchers working on air safety
+[0:11:27] and one of the people who has thought most deeply about the fundamental problem
+[0:11:31] of how we can ensure that increasingly intelligent AI systems
+[0:11:34] actually do what we want them to do.
+[0:11:37] Paul has had an unusually broad view of the problem.
+[0:11:40] He's worked on the underlying technical research,
+[0:11:43] on practical methods for evaluating dangerous capabilities
+[0:11:45] and on the institutional arrangements needed to make AI development safer.
+[0:11:51] His most influential contribution was his pioneering work
+[0:11:54] on Reinforcement Learning from Human Feedback, or RLHF, at OpenAI.
+[0:12:00] That's what gave OpenAI the edge over Google
+[0:12:02] and allowed them to release chatbots to the public without complete disaster.
+[0:12:08] But Paul understood that this was not a complete solution.
+[0:12:11] Yesterday, Paul talked about the alignment problem.
+[0:12:14] How can we ensure that AIs do what we want them to do
+[0:12:17] instead of cheating in clever ways to get rewards for achieving goals
+[0:12:21] that they did not actually achieve?
+[0:12:24] Today will be the darkest hour. Paul will talk about recursive self-improvement and I expect today's lecture to be even scarier because Paul knows what he's talking about.
+[0:12:37] He's seen the intelligence explosion that's happening inside the big companies.
+[0:12:41] Before I hand out the Kool-Aid, I think you should be aware that the risks Paul is talking about may well be avoidable if people take his warnings seriously.
+[0:12:50] We need the big tech companies and governments to stop being in denial about the existential threat.
+[0:12:56] There's still time to act.
+[0:12:58] We still have a good chance of managing the risks and benefiting from the enormous gains in productivity that AI could produce.
+[0:13:09] Please join me in welcoming Paul Cristiano.
+[0:13:12] That's great to see everyone.
+[0:13:25] Excited to be here.
+[0:13:26] Looking forward to another lecture and panel.
+[0:13:29] Tonight, I will be talking about capabilities in RSI.
+[0:13:32] So yesterday, I spoke a little bit about why an AI system might be motivated to try to take over,
+[0:13:37] to disempower humanity. Tonight, I will talk about why we might soon have AI systems so powerful that
+[0:13:43] if they were in conflict with humanity, they might prevail. And tomorrow, I will talk about what I
+[0:13:48] think we should do in light of those risks. We should do in light of those risks. So I started
+[0:13:56] off the series by saying that I think there is a high risk of an AI takeover within the next three
+[0:14:01] years. So just to briefly recap what I mean by that, by an AI takeover, I mean a situation where
+[0:14:06] AIs call the shots in the same way that humans call the shots, where they have overpowered
+[0:14:10] governments, where we are unable to stop them. By high risk, I don't mean to say that I have
+[0:14:17] some model that spits out a particular number. I mean to say that it would be an unsurprising
+[0:14:21] consequence of the current trajectory and current practices in the field, rather than something that
+[0:14:26] would require a surprising or unpredictable development. And I said that I think there's
+[0:14:33] significant risk within the next three years. Today, I'm also just going to be talking about
+[0:14:36] a shorter timescale and why I think there is material risk even within the next six to 18
+[0:14:41] months. So I will first talk a little bit about recent progress, about what we have seen over the
+[0:14:50] last eight years. I will talk about how recursive self-improvement could cause rapid acceleration
+[0:14:56] on that existing rate of progress
+[0:14:58] and talk about why I think this poses very significant risks.
+[0:15:03] I will also spend a little bit of time talking about what we might do about it.
+[0:15:06] I'm sorry if this was billed with more solutions tonight
+[0:15:08] than I will actually have on offer, but you can come back tomorrow.
+[0:15:14] So this is perhaps not the most surprising claim in the world right now,
+[0:15:17] but recent progress in AI has been very fast.
+[0:15:20] So if you look at the state of language models in 2018,
+[0:15:23] we had systems that could sometimes write a coherent sentence
+[0:15:26] that were almost able to do simple arithmetic
+[0:15:29] that could write things that kind of looked like correct code
+[0:15:33] and maybe could identify syntax errors in sentences or lines of code.
+[0:15:38] If we move forward four years, we come to the chat GPT moment
+[0:15:41] where you have AI systems that many more people start interacting with
+[0:15:44] that are capable of writing coherent essays,
+[0:15:46] even if they often contain made-up facts,
+[0:15:49] that could do simple fifth-grade math problems
+[0:15:51] where you could give them a description of something you wanted to do
+[0:15:55] and they could write you a four or five line program to do it that could identify simple
+[0:15:59] bugs in code you were writing. So at the time, this was truly shocking to potentially everyone,
+[0:16:04] even people who've been in the field for a long time. These capabilities may look kind of quaint
+[0:16:08] now, but this is not what was expected if you go back to 2018. This was incredible to see.
+[0:16:16] If we think about the world of today, we now have AI systems that can write coherent,
+[0:16:19] if sloppy books uh we are in a world where i think at this point the large majority of
+[0:16:25] mathematics is done by machines they are clearly superhuman where you can give machines tasks that
+[0:16:30] would require 10 000 line programs and again maybe a bit sloppy but it does write real software that
+[0:16:35] works and where machines are much much better than humans at finding vulnerabilities or exploiting
+[0:16:41] vulnerabilities in software and we are now going through a little mini crisis as we encounter a
+[0:16:46] huge backlog of vulnerabilities in all the software we've written over the last decades.
+[0:16:52] So I laid this out just to say that we are seeing a truly tremendous amount of progress in each
+[0:16:56] four-year period. Now, I think you might say is that that progress has focused most of all on
+[0:17:02] domains where it's simple to say what an AI is trying to do, where you are having a math problem,
+[0:17:07] you can evaluate a solution. But AI systems are also improving on messier tasks in the real world.
+[0:17:12] So if you just look at how much people are willing to pay for AI systems, how much they actually
+[0:17:16] slot into our economy in meaningful ways, we're seeing an incredible rapid ramp up in applicability
+[0:17:22] and huge growth in revenue. And some of this is on tasks like coding, but even coding is in the
+[0:17:27] real world a messy task that involves engaging with humans. And also a lot of this is just
+[0:17:31] penetrating through enterprises and consumers' lives. The Remote Labor Index is an example of
+[0:17:38] a benchmark created by the Center for AI Safety that measures how well AI systems can perform
+[0:17:43] roughly 10-hour tasks that were assigned to human contractors through gig work platforms.
+[0:17:47] and what you see is that a year ago systems could do less than 2% of tasks
+[0:17:53] in this benchmark at a level that would be rated acceptable by a human evaluator
+[0:17:56] a week ago they could do 20% of tasks and update the slide because as of
+[0:18:01] yesterday they can do around 40% of tasks these are not the messiest most
+[0:18:06] real-world tasks right we are lagging behind where we are in math but this is
+[0:18:09] a pretty broad distribution of work things like making visualizations or
+[0:18:12] formatting papers or making simple programs or doing some lightweight
+[0:18:16] architecture. And the timescale for these tasks, the tasks AIs can succeed at, has been growing
+[0:18:21] extremely rapidly, even in these much messier domains than mathematics or programming. Other
+[0:18:28] domains also see progress, right? We see AIs acting as slightly useful assistants in the lab
+[0:18:33] sciences in a way that we had not seen two years ago or even one year ago. We are seeing AI systems
+[0:18:38] in short conversations with humans able to be about as persuasive as a human who has spent a
+[0:18:43] lot of time practicing on that specific topic to persuade people right so we're definitely seeing
+[0:18:47] messy real world tasks lagging behind math but it seems like they lag behind more like a couple
+[0:18:52] years than a decade or even four years i think if you take all of these trends and extrapolate them
+[0:19:00] it looks like we are heading for a world where there are billions of ai systems who are better
+[0:19:05] than humans at pretty much everything we can do thinking much faster than humans relentlessly
+[0:19:11] pursuing whatever their goals happen to be.
+[0:19:14] So I will caveat that it is definitely the case
+[0:19:16] that AI will eventually slow down, right?
+[0:19:18] We cannot proceed at the current pace indefinitely,
+[0:19:21] but there is also really no evidence
+[0:19:23] that that slowdown will occur in the next four years.
+[0:19:25] There's a discussion we've had almost every year
+[0:19:27] where people point to something AI systems can't yet do
+[0:19:29] and say, probably this is the end
+[0:19:31] and the next four years won't see a similar increment.
+[0:19:34] I think it is absolutely plausible that would happen,
+[0:19:36] but at this point, I would bet against it.
+[0:19:39] And certainly I would not bet a lot confidently
+[0:19:42] that things are going to stop.
+[0:19:46] So if that was where the talk ended,
+[0:19:48] I would not be talking about
+[0:19:49] why we might have a serious problem in one year.
+[0:19:51] I would be talking about why we might have a serious problem
+[0:19:53] in four years or in eight years.
+[0:19:55] The reason that this talk has such a high level of urgency
+[0:19:57] is because we are starting to see automation
+[0:19:59] of the AI development process itself.
+[0:20:03] So what I mean by that is if we look at the progress
+[0:20:05] I was just alluding to in AI
+[0:20:07] over the last four years or eight years,
+[0:20:09] some significant fraction of that progress
+[0:20:11] been driven by scaling up to bigger systems but also a very large fraction of that progress has
+[0:20:15] been driven by humans doing research and coming up with new clever ideas i think if you look back
+[0:20:20] over the last eight years you might estimate something like half of progress has come from
+[0:20:23] new ideas if you look more recently i think most researchers would agree that it's a larger fraction
+[0:20:28] so it is true that we are training bigger and bigger ai systems but it is also true that we're
+[0:20:32] getting better and better at training them and so even if you look at systems at a fixed level
+[0:20:35] of cost their performance has been improving extremely rapidly the cost to achieve any given
+[0:20:39] level of performance has been dropping. One of the major goals of AI companies, and particularly
+[0:20:45] Anthropic and OpenAI, is to automate that research. So say instead of humans coming up with those
+[0:20:49] ideas, we would like machines to come up with those ideas. So this is an essay by Anthropic
+[0:20:54] talking about their progress towards recursive self-improvement. This is a job posting by OpenAI
+[0:20:58] recruiting researchers to come automate the role of a researcher at OpenAI. This is one of the big
+[0:21:03] things the companies are trying to do, that we as a civilization are effectively directing so
+[0:21:07] their resources towards so against that backdrop that this is sort of the plan this is what people
+[0:21:14] are trying to achieve we are in fact seeing agents getting very good at benchmarks their ability to
+[0:21:19] do automated r&d this is a graph meter maintained over several years although it's roughly retired
+[0:21:23] now showing the length of tasks that ai systems are able to autonomously pursue so this graph
+[0:21:28] shows systems moving up from doing tasks that would have taken humans a minute or two to doing
+[0:21:33] tasks that would have taken humans an hour or two to now doing tasks that would take humans a day or
+[0:21:37] two. The reason the graph has been retired is it gets very hard to build this graph for tasks that
+[0:21:41] take humans a week or two or a month or two. People are increasingly relying on other evaluation
+[0:21:45] methodologies because it's so hard to construct benchmarks in these areas. You see similar results
+[0:21:51] across essentially every benchmark in this area. Benchmarks that were constructed to be as hard as
+[0:21:55] we could possibly make them are rapidly getting saturated. At this point, there are essentially
+[0:21:58] no benchmarks we can use to measure the rate of progress. We can then look at what is actually
+[0:22:03] happening in the labs. So how much are people adopting AI? This is a graph OpenAI published
+[0:22:08] on how much internal coding agent activity there was for each researcher. And what you see is over
+[0:22:13] the course of just this calendar year, you have increased from a very, very low level to a
+[0:22:18] significant fraction of the salary of the humans involved. This does not imply the AI systems are
+[0:22:23] working well. It is completely plausible that from this graph that OpenAI is making a terrible
+[0:22:26] mistake and deploying a bunch of systems that don't really work, but it is certainly the case
+[0:22:30] that they are deploying them. This is a graph Anthropic published showing if you look back
+[0:22:36] on tasks AI systems were asked to do within the company, how often did the AI system succeed?
+[0:22:40] And again, looking over something like a year, you move from a world where most of the time
+[0:22:44] systems failed, the tasks human gave them, to most of the time it kind of at least looks
+[0:22:48] like the system succeeded. So this complements what we see from evidence in R&D benchmarks.
+[0:22:53] We're both seeing performance looks good on benchmarks in the lab. We are also seeing
+[0:22:57] very rapid adoption, right? These curves show doubling over every month or two of adoption,
+[0:23:02] not every year or two. Now I want to step back a little bit from machine learning and talk about
+[0:23:09] what we've experienced in mathematics over the last few months. I expect many people in the
+[0:23:13] audience have followed this, at least from a distance, if not up close. If we look back two
+[0:23:18] years to autumn of 2024, Terence Tao described 01 as being like a mediocre grad student who could go
+[0:23:23] look some stuff up for you, who could maybe do some simple work, but who was not able to drive
+[0:23:28] results autonomously very effectively. In autumn of 2025, mathematicians still mostly use AI systems
+[0:23:35] as assistants that were not really changing the way mathematics was practiced very deeply.
+[0:23:40] There were a few autonomous results, but these were more like curiosities than actually meaningful
+[0:23:44] contributions to the field. Around six months ago in spring of 2026, we saw perhaps the first
+[0:23:51] real substantial result that was delivered by automated mathematicians. And then this fall,
+[0:23:56] we have seen hundreds of huge math results. So if you look, say, in my area of mathematics,
+[0:24:00] I would say that the progress we saw in October of 2026 was larger than the progress we saw in
+[0:24:05] the preceding decade. So we had AI systems which not only surpassed humans, but resulted in radically
+[0:24:10] faster progress on the hardest problems in the field than humans had been able to make.
+[0:24:15] I think for many people, this was an extremely alarming warning shot. I think the question that
+[0:24:21] is natural is, what if the same thing happened in machine learning? So machine learning is
+[0:24:26] a domain which, like math, is very well-suited to automation. It is an activity that occurs
+[0:24:30] entirely within the data center, almost by definition. It is an activity where the goal
+[0:24:34] is to make a number go up, where you can tell if you succeeded or if you failed. And so it is,
+[0:24:39] in principle, an activity that might see similar gains to automation. There are big differences.
+[0:24:44] Machine learning is messier than mathematics. And more importantly, machine learning is bottlenecked
+[0:24:48] by the available compute in a way that mathematics is not. So this makes it more challenging.
+[0:24:53] On the other hand, the level of investment in automating machine learning is significantly
+[0:24:56] larger than the level of investment in automating mathematics.
+[0:24:59] And if you look at where this nets out, it looks like we are lagging somewhere behind,
+[0:25:03] but more like a year behind than a couple years behind.
+[0:25:08] And if you were to see something similar, if you were to see AI's coming up with 10
+[0:25:12] years worth of ideas, it seems like the impact would be larger than the impact we've seen
+[0:25:16] from like GPT-3 to GPT-6, right?
+[0:25:19] This would be a very large change in the capabilities of AI systems.
+[0:25:22] This would mean things that we were extrapolating might only appear in four years or eight years
+[0:25:25] could instead appear over a very short period of time.
+[0:25:33] Things can get even more extreme than this, right?
+[0:25:36] So if you imagine that AI systems are being deployed primarily or in significant part
+[0:25:41] to accelerate the further progress in AI, and you see that over some period of 12 months,
+[0:25:47] AI systems take over the AI development process, and progress improving those AI systems doubles
+[0:25:51] the rate of progress, right?
+[0:25:53] if you went into that world where the future developments
+[0:25:55] arrived twice as quickly as previous developments,
+[0:25:58] you would then ask what happens next?
+[0:26:00] What should we expect looking forward from that point
+[0:26:02] after those 12 months?
+[0:26:05] And if really the thing that drove change
+[0:26:06] over those 12 months was new ideas in machine learning,
+[0:26:09] was progress in machine learning,
+[0:26:11] then you might expect that the same change
+[0:26:13] would occur next time over six months instead.
+[0:26:16] Right, things are not really going to be this simple,
+[0:26:18] but to first order, if the thing driving AI progress
+[0:26:20] is the development of new ideas,
+[0:26:22] And each unit of AI improvement makes it faster
+[0:26:24] to develop new ideas.
+[0:26:25] Each unit of progress becomes faster.
+[0:26:29] And you might see that process occur again
+[0:26:30] and that process occur again.
+[0:26:33] This is on top of this basic concern, right?
+[0:26:35] That if you do very well,
+[0:26:36] if you see the same thing in machine learning
+[0:26:37] as you saw in mathematics,
+[0:26:38] you might make a fairly large unit of progress very quickly
+[0:26:41] as you cross the level of humans
+[0:26:43] who are doing this research themselves.
+[0:26:48] A lot of attention has been paid to this graph
+[0:26:49] published by Anthropic and Meter last week.
+[0:26:52] And so what you're seeing on screen
+[0:26:53] is an aggregate of capability benchmarks
+[0:26:55] anthropic uses to measure progress internally. This is a time series broken
+[0:27:01] about one year ago. You see that bend in the curve. This is not a very scientific

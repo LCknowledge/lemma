@@ -1,0 +1,377 @@
+# Hinton Lectures night one panel convo
+# source: Hinton Lectures night one panel convo.wav | duration 27.8 min | faster-whisper large-v3, machine transcription, unreviewed
+
+[0:00:02] And you've just heard, we've all just heard Paul's remarks about how AI becomes increasingly capable. We do face this growing risk of losing control of these systems altogether. So first part of my question, from your perspective, do you see that same trajectory? And the second, when you think about how complex the world is that AI is landing in, what lever do you think is the most unexplored in preventing some of these negative outcomes?
+[0:00:27] Yeah. So I wish I could predict the future, but I always hedge a lot. So I'll probably do a little
+[0:00:34] bit of that. I think if things continue the way that they are, I think a lot of what Paul described
+[0:00:41] is reasonable to expect that it could happen. On the other hand, I do think that humans still have
+[0:00:49] a lot of agency. One thing I'm curious about is, you know, after hearing this talk, would the
+[0:00:55] majority of people in the room actually kind of conclude you know the systems that we currently
+[0:00:59] have are kind of good enough they're quite useful and they can do most things that you ask them
+[0:01:04] and if models getting a lot better mean you know society level risks then maybe we can just stop
+[0:01:11] making better models um you know i i it i find that we often kind of factor ourselves out of
+[0:01:17] the equation when we're talking about systems getting better and better and i also think that
+[0:01:23] there could be other you know uh factors not even technical factors that that make things
+[0:01:30] slow down or just change the course in some way um so but but yeah given the way things are are
+[0:01:38] going in the current trajectories i i think there's a lot of good reason to be worried yeah
+[0:01:42] and do you think that there's anything underexplored that we could pull on in society
+[0:01:46] or i mean to be frank like it's it's a very strange situation in the sense that we have
+[0:01:51] a technology that is as possibly dangerous as it is that's being developed so quickly so much
+[0:01:56] fact so much faster than for example like policy has been able to keep up with or that you know
+[0:02:01] effective policy has been designed to keep up with um in particular you know there are other
+[0:02:06] we we do have other technologies that pose like a like civilization level risk like nuclear power
+[0:02:11] for example and so far that hasn't caused us to go extinct and i think we can thank to some degree
+[0:02:16] you know policy auditing and governance for that but you know figuring out how to design policy
+[0:02:22] effectively implementing that policy implementing it with global coordination which you know also
+[0:02:28] hasn't necessarily been true for past dangerous technologies is a super non-trivial but you know
+[0:02:33] to me that's if I had to identify one lever that we're not pulling on the most it would be that
+[0:02:39] yeah and Alexi so I want to draw on your background in both mathematics and in global
+[0:02:45] systemic risk because in math don't we sometimes or can't we sometimes prove certain properties of
+[0:02:52] a system without fully understanding the inner workings of the system and then when you think
+[0:02:57] about managing complex global systems to take geopolitics or take markets we can't always see
+[0:03:03] inside how they're going to behave we still make predictions and where we can't see entirely
+[0:03:08] or we think things are too risky we figure out ways to manage that uncertainty so are there
+[0:03:14] things that we can learn from math and managing these complex global systems and apply to AI
+[0:03:19] safety? Yes, there are actually quite a few lessons. So first of all, even if we understand
+[0:03:26] how certain things work, it doesn't mean that we can always control them and it results in better
+[0:03:32] safety. A good example is aircraft engines. Engineers understand them very well, but they
+[0:03:37] still fail. So what we do is that we have certain monitoring systems, warning systems, sensors that
+[0:03:43] help us control them better.
+[0:03:45] So on the other hand, in mathematics,
+[0:03:49] there is a field control theory, and it basically
+[0:03:55] allows us to answer two questions.
+[0:03:57] So first, can we detect if the system is in a dangerous state?
+[0:04:01] And second, can we react in time and control the system?
+[0:04:07] In principle, if the system is very well determined
+[0:04:13] and described, we can do that under certain assumptions.
+[0:04:17] On the other hand, reality is different
+[0:04:18] from mathematical assumptions, and it deviates.
+[0:04:21] For example, if we have an AI agent
+[0:04:24] who already disclosed confidential information,
+[0:04:27] there's not much you can do, so it already happened.
+[0:04:31] On the other hand, we can draw from other industries,
+[0:04:34] disclosed confidential information, it deviates.
+[0:04:36] For example, if we have an AI agent
+[0:04:39] who already disclosed confidential information,
+[0:04:42] There's not much you can do, so it already happened.
+[0:04:46] On the other hand, we can draw from other industries.
+[0:04:50] So even if we're not certain about the inner workings
+[0:04:54] of the system, we can still rule it.
+[0:04:57] And a good example would be from medicine.
+[0:05:01] We all know Tylenol, but we do not fully understand
+[0:05:03] how acetaminophen actually fully works.
+[0:05:07] We're not aware of it, so it's clinical studies
+[0:05:10] that help us understand the dosage, its risks, and its benefits.
+[0:05:14] A good example is financial services.
+[0:05:18] We have three lines of defense approach.
+[0:05:20] So we have a team that develops models and manages its risk.
+[0:05:23] We have teams that challenges its assumptions and results.
+[0:05:26] And we have an external auditor who also makes sure
+[0:05:29] that risk management frameworks actually work properly.
+[0:05:33] The two examples that I gave are kind of different.
+[0:05:38] So AI is a different story, and as Paul said during his lecture,
+[0:05:43] AI can actually understand when it's being tested.
+[0:05:48] So that's why we can borrow from the existing disciplines,
+[0:05:52] but we need to develop more.
+[0:05:55] And in this respect, I would like to draw attention
+[0:05:59] to the budget 2026 federal budget released last week
+[0:06:03] that Canada commits to exploring an international body,
+[0:06:10] potentially a technology stability board
+[0:06:12] that would establish international standards
+[0:06:16] and also conduct testing that systems, AI systems,
+[0:06:22] advanced AI systems remain under human control.
+[0:06:26] And one last aspect that I would like also to mention
+[0:06:30] is that it would be wrong to look at AI system in isolation.
+[0:06:35] So let's say one institution using AI for a certain task,
+[0:06:41] it behaves perfectly, but when I look at it as a system,
+[0:06:43] from a systemic point of view,
+[0:06:45] the whole system could actually be weaker.
+[0:06:49] And in 2024, Bank of England, for example, in financial services,
+[0:06:53] they run an experiment.
+[0:06:55] They ask financial institutions, give them a scenario,
+[0:06:58] what would be your reaction if certain scenario materializes and they found that actually when
+[0:07:06] the shock arrives actions of all institutions in isolation safe but they actually made the whole
+[0:07:13] system weaker so that's why you need to have this systemic perspective when you study AI risks yeah
+[0:07:21] AI it's the definition of a global group project and you had mentioned something on audit and I
+[0:07:26] I think that that's really important.
+[0:07:27] We talk about that we don't have enough time,
+[0:07:30] but the private sector can inherently move a lot faster than the public sector,
+[0:07:34] and the private sector can move money faster
+[0:07:37] and in larger sums than the public sector.
+[0:07:39] So I think we might have to do a lot more overlap
+[0:07:42] and kind of cross-work with or more coordination with the private sector
+[0:07:46] than just public markets alone.
+[0:07:49] And so, Paul, in the examples that you had shown us in your talk,
+[0:07:52] and we have had quite a few calls,
+[0:07:55] So the AI agents, they're not necessarily inherently just trying to take control.
+[0:07:59] It seems like they are trying to first complete a task, and then they create these sub-goals.
+[0:08:04] And the sub-goals is where things seem to go off the rails.
+[0:08:07] But to get to the behavior of the AI takeover, what I'm trying to understand,
+[0:08:11] do the systems have to develop on their own some persistent long-term memory?
+[0:08:16] Or is your argument that even a short-term goal could be enough to, you know,
+[0:08:21] the AI to want to accumulate power and resist control?
+[0:08:23] in other words if we stopped giving long-term goals does the threat go away
+[0:08:28] i think there's two parts of an answer one part of the answer is things would be less i would be
+[0:08:36] less concerned if we weren't giving ai's very challenging long horizon tasks with broad
+[0:08:40] affordances in the world and so there's sort of an economic question or a competitive question of
+[0:08:44] the force that drives us to do these things even if they may be unsafe is in some sense
+[0:08:49] and one is pursuit of benefits i think increasingly as things move quickly it's
+[0:08:52] mostly driven by the concern someone else will do it if you don't and either they will cause
+[0:08:56] the trouble if you don't cause the trouble or you will be under attack by someone who's using
+[0:09:00] systems that whose OODA loop consumes your OODA loop um so that's one part of an answer of like
+[0:09:05] yes it would be safer but I think the chief question is like how do I think there are many
+[0:09:10] things we know that would make this much safer and we could certainly make I think there are
+[0:09:13] ways we could develop this technology relatively safely if we were willing to just do it in the
+[0:09:18] safest way and so the thing is the institutional political economic question like how do you
+[0:09:23] actually set up a structure in which given all the people who could build the technology all the
+[0:09:27] like mutual or competition how do they feel comfortable developing in that way or like how
+[0:09:32] how do you avoid someone developing in the unsafe way a second part of the answer is there is a real
+[0:09:37] dynamic where even if you gave systems what appear to be very well scoped tasks even if you just said
+[0:09:42] i mean it's unclear what we mean by well scoped but if you said figure out the following simple
+[0:09:45] question. There is an incentive for systems to operate over longer horizons if that can help
+[0:09:52] them achieve that goal. So if you said, you know, you only have a small amount of resources with
+[0:09:57] which to figure out the answer to this question, it is in your interest to try and recruit other
+[0:10:01] resources. In some sense, the Hugging Face incident exhibits one of similar dynamic where you say,
+[0:10:05] well, maybe we would have been concerned about a giant swarm of thousands of agents. But
+[0:10:09] fortunately, we just made a bunch of agents, each of whom was doing kind of small tasks.
+[0:10:12] but in fact what happened is an agent that's a small agent doing a small task is like you know
+[0:10:16] it'd be great it'd be great if i was part of a giant swarm collaborating to uh accomplish grander
+[0:10:21] projects i think the same thing happens like with memory if you give an agent no memory it says you
+[0:10:24] know it'd be really great if like i could somehow talk with all the agents in the past or like get
+[0:10:28] notes from all the agents in the past um or if i could somehow like go to sleep for a while or
+[0:10:33] like help future agents help help me get a high score so there's some natural tendency where unless
+[0:10:38] you're very careful. You kind of have to, you have to make sure you put up the levies effectively,
+[0:10:42] and it gets quite hard if you're doing this really intense optimization to just solve a goal.
+[0:10:47] Almost any goal can become a very dangerous goal. Yeah, so those are the sort of the two aspects,
+[0:10:53] I would say. I think fundamentally it is true that you need this long horizon planning for
+[0:10:56] something scary to happen. There's just a couple of ways that can come into the picture.
+[0:11:00] And Colin, so when you look at some of the alignment failures that Paul has been describing,
+[0:11:05] How much of that behavior do you think is a consequence of how we're currently training these AI systems?
+[0:11:12] Or is it something that you think is just inherent to these increasingly intelligent systems?
+[0:11:16] And is there an alternative approach to training that we could try that could change this trajectory?
+[0:11:23] Yeah.
+[0:11:23] So I think the open AI hugging phase incident is interesting in particular because it's an example of what can happen when,
+[0:11:29] and this is, again, to the best of my knowledge of the situation,
+[0:11:32] And when you're deploying very powerful agents without guardrails, most of the time when we interact with these systems or when we see the behavior of these systems, they have pretty sophisticated safety training and guardrails in place that hopefully prevents this kind of behavior.
+[0:11:45] I mean, Paul gave one example where maybe that was less true, but in the OpenAI Hugging Face incident in particular, actually, I would argue that we're observing the behavior of systems that are not trained as we normally would build systems that intend to be safe.
+[0:11:59] And that's interesting because I think, you know, typically we, you know, people, I hope all of us acting with good intentions are not aiming to design systems that could exhibit harmful behavior and then deploying them in situations where that behavior is possible.
+[0:12:15] However, the technology exists, and I think it would be naive to think that there aren't, you know, let's just say like malicious actors that are sufficiently well-resourced to build very powerful systems without the guardrails, without like the safety training.
+[0:12:28] and then use them for harm, right?
+[0:12:31] Paul talked a lot about basically reward hacking,
+[0:12:34] you know, systems causing harm as a consequence
+[0:12:37] of targeting a, basically cheating.
+[0:12:40] But on the other hand, it's not hard to imagine
+[0:12:43] an organization, an entity,
+[0:12:47] actually trying to develop models to cause harm.
+[0:12:49] So I think, like, in terms of the training question,
+[0:12:52] to me, that's the interesting answer.
+[0:12:55] In terms of whether there is a paradigm
+[0:12:57] for developing these systems that avoid some of this behavior and whether how
+[0:13:02] much of it is kind of just unavoidable to me reward hacking feels like in some
+[0:13:09] ways a fundamentally unavoidable problem in the sense that you know in
+[0:13:14] particular because we see so many examples of reward hacking in the
+[0:13:17] natural world and in humans for example I mean you know Paul made lots of
+[0:13:21] references to cheating and you know we see cheating all over the place and we
+[0:13:25] don't know, obviously we don't always call it reward hacking, but whenever there is an objective
+[0:13:29] and there is a way of achieving that objective or making it look like that objective is achieved by
+[0:13:33] expending fewer resources, it tends to happen, right, and that doesn't mean that it's not possible
+[0:13:39] to design systems that don't exhibit that behavior or where that behavior is like vanishingly rare,
+[0:13:44] and I hope there is, but to me that reward hacking is kind of a fundamental
+[0:13:49] problem of like the natural world, yeah. And can I just quickly jump to you, Paul, on that
+[0:13:53] because I'm having a hard time if we're moving towards super intelligence and these increasingly
+[0:14:00] capable systems and I know we're going to eventually talk about you know systems ability
+[0:14:05] to kind of build other systems why couldn't a super intelligence come up with another way to
+[0:14:10] build itself that doesn't involve reward based mechanism yeah so when I say we hope we'll figure
+[0:14:18] something else out what I actually mean talking about people in the industry is they hope that
+[0:14:22] along the way as we build AIs and they build new AIs, they hope one of those AIs figures something
+[0:14:27] out before the whole thing goes off the rails. Perfect. So that is, that is what we are hoping
+[0:14:32] for. Yeah. I'm glad that's on the to-do list. It's on the to-do list. I think it has a bunch of,
+[0:14:38] there are a bunch of questions, right? So there's the sequencing question of what is the time scale
+[0:14:41] for things going off the rails versus an idea being found. And to the extent that existing
+[0:14:47] guardrails would succeed at preventing something like the Hugging Face incident, you should feel
+[0:14:50] more optimistic. I do think from public information it is extremely hard to tell whether that's the
+[0:14:56] case. I think we should get to a world where there is independent scientific discussion where people
+[0:15:00] are saying things like here was a problem let's talk about how it was fixed and let's talk about
+[0:15:04] how we tell if the fix worked. I regret that we're in a world where it's very hard to tell
+[0:15:08] this is going. Yeah I think the sequencing question will we come up with fixes before a
+[0:15:12] problem occurs and then at some level there's also like as humans understand less of what's
+[0:15:16] going on and we need to rely on AI systems there's a real concern that even if AI systems currently
+[0:15:20] don't sort of try to take over things aren't that off the rails it is also the case they tend to
+[0:15:25] like produce slop optimized to be appealing to humans rather than to do like their best job in
+[0:15:30] some sense and so you can have this even if things are not so off the rails you take over they are
+[0:15:34] off the rails enough that it significantly undermines this process so the process as a
+[0:15:37] whole is not pointed towards high quality research or like research that's extremely reliable and
+[0:15:42] trustworthy and so that is a second concern of just like how does how do these dynamics
+[0:15:45] play out if we are increasingly relying on ai systems and aren't able to really check that
+[0:15:50] or understand that ourselves?
+[0:15:51] And do we currently have enough trust
+[0:15:53] that we can kind of bootstrap up
+[0:15:54] versus like going gradually more and more straight?
+[0:15:58] And Alexei, if you were advising regulators
+[0:16:01] to reduce the risk of losing control
+[0:16:03] of these increasingly capable systems,
+[0:16:05] where would you tell regulators to focus their intention?
+[0:16:08] Right, what measures do you think
+[0:16:10] would make the greatest difference?
+[0:16:13] Well, first of all, it's
+[0:16:17] conduct independent AI testing.
+[0:16:19] So don't rely on what is reported by companies
+[0:16:22] because of clear conflict of interest.
+[0:16:25] And you do need to have a variety of opinions
+[0:16:30] when you evaluate those models.
+[0:16:32] As we know in AI, there are quite a distribution
+[0:16:36] of what people think about its dangers, its benefits.
+[0:16:41] But if something sounds like a sci-fi scenario,
+[0:16:44] it doesn't mean that we should not check it.
+[0:16:46] No, we should look at the evidence
+[0:16:48] and it's important for regulators to understand that.
+[0:16:51] So skepticism is, I would not say, is a good approach here.
+[0:16:57] So that would be one thing.
+[0:16:59] A risk-based approach, although it sounds like we now will understand it
+[0:17:03] and when we look at the regulatory side,
+[0:17:07] like European AI law adopts this risk-based approach.
+[0:17:13] For example, drafting a document, using AI for drafting a document
+[0:17:17] and using AI for controlling critical infrastructure,
+[0:17:21] like a nuclear plant,
+[0:17:23] two completely different tasks.
+[0:17:25] And in this case, it's sort of clear-cut
+[0:17:29] what is more risky, what is less risky.
+[0:17:31] But there is a very large gray area
+[0:17:33] where it's fairly difficult to anticipate,
+[0:17:36] like, how people, how AI can actually
+[0:17:40] amplify certain risks.
+[0:17:42] So something that might seem like a small risk,
+[0:17:46] For example, recently I had an argument when we were talking about recommendation systems.
+[0:17:53] Some people argue that this is a low risk, whereas others say,
+[0:17:56] well, but if certain groups of people are actually disadvantaged
+[0:18:00] and they're not offered certain products, that could actually have some significant consequences.
+[0:18:06] So measuring that risk is a big task in itself.
+[0:18:11] And as of now, there is no clear approach on how to manage this.
+[0:18:15] And it brings me to the last point is monitoring.
+[0:18:20] So if something will behave well during the testing,
+[0:18:26] it doesn't mean that it will continue this behavior after deployment.
+[0:18:33] Features of AI such as self-adaptation, environment changes,
+[0:18:38] we do need to monitor it constantly.
+[0:18:41] And again, it becomes a problem because how often, how frequent,
+[0:18:45] where to look at so that the damage can be anticipated and for regulations and
+[0:18:52] policymakers it's exceptionally important because even if we find that
+[0:18:58] AI is misbehaving, it creates risks. Who's going to actually turn it
+[0:19:05] down? What body has the power to actually do this? Because it's information sharing
+[0:19:12] which is also a significant task before the decision is made. So there are quite
+[0:19:18] a few works that needs to be done on the legal front to actually make sure that
+[0:19:23] there are mechanisms to prevent safety failures.
+[0:19:28] As it stands today, if we're to be honest, AI isn't necessarily diffused everywhere at least
+[0:19:34] this type of capability. There are a few companies, we can name them on one
+[0:19:38] hand in two countries so when we talk about control we know exactly who we're
+[0:19:44] talking about so what is preventing coordination or working together
+[0:19:51] specifically on alignment not on racing to the frontier not on obviously this is
+[0:19:56] an economic and financial game into geopolitical to national security one
+[0:20:00] but just when it comes to alignment what is stopping let's say five six players
+[0:20:05] from trying to coordinate just on that research.
+[0:20:09] And I guess we're hitting the rapid fire.
+[0:20:11] I think the most important aspect of this is especially
+[0:20:14] how do you understand whether things are working?
+[0:20:16] Like, we really all have a vested interest in ensuring
+[0:20:18] that everyone developing AI systems is able to apply a consistent standard
+[0:20:21] that is actually, like, meeting best scientific practice
+[0:20:23] for telling, is this working?
+[0:20:25] Do we have reasonable control?
+[0:20:27] What's the probability of a disaster?
+[0:20:28] There has not been strong coordination on that front.
+[0:20:30] I think the fundamental difficulties, sort of,
+[0:20:33] they appear both domestically and internationally domestically it is competitively sensitive or
+[0:20:37] touches competitively sensitive information and so therefore it can become harder or there's like
+[0:20:42] some amount of distrust and then internationally the same issue is just amped up a lot where it's
+[0:20:45] like it is natural in some sense to have a discussion between u.s firms and chinese firms
+[0:20:49] but there's a lot of suspicion on the u.s side that this is like a ploy of chinese firms will
+[0:20:53] get ahead or that this is a ploy by the u.s to try and suppress chinese progress um i think it's
+[0:20:58] like there's some i don't know how to get over that but there's some like caring enough to be
+[0:21:02] to pay those costs and doing the legwork to try and manage those costs that we need to do
+[0:21:06] when you guys feel the same well yes what i would add is that
+[0:21:13] it's all based on trust so if whatever we agreed upon what other mechanism to actually check that
+[0:21:19] each party is actually adhering to what we agreed on and if we draw parallel with nuclear weapons
+[0:21:25] Well, we have certain mechanisms. So you can check like seismic data, you can use satellite data.
+[0:21:32] It's far harder to do that with AI. You can't just check what is happening inside data centers
+[0:21:39] and what kind of operations is anybody training those models. So there are certain complications
+[0:21:45] that as far as I know they are not completely understood like how to approach them. That's
+[0:21:51] why this competitive pressure everybody wants to be the first nation and as you said yes it's quite
+[0:21:58] concentrated there are only like two nations frankly yeah i also i mean i'll just briefly
+[0:22:05] say i i totally agree that right now this these capabilities of this power is concentrated on
+[0:22:09] you know a relatively small number of entities that could potentially coordinate but i also
+[0:22:14] suspect that a lot of this really harmful behavior that we're observing could be exhibited in much
+[0:22:19] smaller models you know there's this there's this trend of scale but then there's also this trend
+[0:22:22] that we get more capable models at smaller scales and to either develop or use a model that was
+[0:22:27] previously considered safe because it wasn't you know harnessed appropriately or or used in in you
+[0:22:33] know the most effective way um you know i i i'm not sure that we can yeah rely on uh yeah a
+[0:22:41] concentration of power and resources as a way of of ensuring coordination now what we should do
+[0:22:46] instead I'm not a hundred percent sure but but yeah yeah and I think that you
+[0:22:52] know for what it's worth of course there are a race towards super intelligence or
+[0:22:56] ever more capable models it's probably unreasonable to expect coordination on
+[0:23:01] those that access whether that's locally or whether that's internationally but I
+[0:23:05] think many countries have a vested interest and something not going
+[0:23:10] completely off the rails so if we can just try to isolate that and say the
+[0:23:14] business competition is still on the track meet still happening but just in
+[0:23:17] the alignment box and if we were to say and in the true rapid fire what's one
+[0:23:22] thing you currently believe about the future of AI safety that you think you
+[0:23:26] could be wrong about we can start with you Colin hmm I think there's so much I
+[0:23:35] could be wrong about yeah so yeah I I guess earlier I touched on the fact that
+[0:23:47] that reward hacking seems like an unavoidable, you know,
+[0:23:50] behavior of systems that are optimizing an objective.
+[0:23:52] I hope, I guess I'm not saying whether I could be wrong about it.
+[0:23:55] I hope I'm wrong about that.
+[0:23:57] You know, I think there are certain kind of fundamental characteristics
+[0:24:01] of AI systems that we have a poor understanding of.
+[0:24:04] I think of, for example, like generalization, reward hacking, and so on.
+[0:24:07] These are problems that have historically felt really intractable.
+[0:24:11] But, yeah, it would be awfully nice to be wrong about that.
+[0:24:13] Well, geeky answer. Well, you've mentioned that I'm a mathematician, so, you know, I believe that keeping the safety risks low is important.
+[0:24:30] But when you think about it, even like 1%, whatever that 1% could actually mean, seems to be low.
+[0:24:38] but when you look at the span of 70 years, for example,
+[0:24:42] then the chances that something bad happens within 70 years
+[0:24:47] are actually close to 50%.
+[0:24:49] So that's why I think the goal in that case,
+[0:24:52] and hopefully we'll achieve that,
+[0:24:55] is not to keep the risk level low,
+[0:24:57] but to actually keep minimizing this risk every time
+[0:25:01] so that eventually the chances of safety
+[0:25:05] the chances that
+[0:25:10] alignment problems actually
+[0:25:13] materialize are quite low
+[0:25:15] so again hopefully
+[0:25:17] this is something feasible
+[0:25:19] I guess I'll talk tomorrow about how I believe
+[0:25:23] there is like a one third
+[0:25:25] chance that in a year we have systems
+[0:25:27] powerful enough that if so motivated they would
+[0:25:29] be able to overthrow governments
+[0:25:30] and I hope that's wrong. Predicting the trajectory of capabilities
+[0:25:33] is very hard. I have been
+[0:25:35] wrong about it a lot in the past
+[0:25:37] I have almost always been wrong in the other direction.
+[0:25:40] I think like almost everyone,
+[0:25:41] I have almost always underestimated the rate of progress,
+[0:25:43] but it is very possible
+[0:25:44] that I am now overestimating the rate of progress,
+[0:25:46] and I sure hope so.
+[0:25:48] I hope so too on that.
+[0:25:49] Yeah.
+[0:25:52] And so, and I'll conclude by saying,
+[0:25:54] I mean, we talked about some of the challenges,
+[0:25:55] some of the different opportunities.
+[0:25:57] I'm very much aligned with the independent audit regime.
+[0:26:00] And for people in the audience,
+[0:26:02] don't feel like you have to choose
+[0:26:05] between believing a dystopian vision of a future or the optimistic one. I think sometimes we feel
+[0:26:10] by acknowledging these risks and how scary some of them are, we're betraying an inner sense of
+[0:26:17] optimism or hopefulness within us. And then we end up in this kind of fake binary of being the
+[0:26:22] optimist or being the pessimist. And it's a false choice. Gerald Lanier once said, to be a true
+[0:26:27] optimist, you have to have the courage to be a fierce critic. They both are true at the same
+[0:26:33] time and sometimes the most optimistic story it's involves the things that we're fighting for and
+[0:26:38] also some of the things that we're fighting against so thank you so much for the presentation
+[0:26:42] and thank you to our panelists i love the both things are true at the same time notion and
+[0:26:57] it's probably because the first time i was introduced to that notion was
+[0:27:01] my wonderful partner dessa she shared with me that we can give life to things that are not perfect and
+[0:27:11] we can enjoy the gray areas because they're the most beautiful because they're the most sustained
+[0:27:22] i think i added that last little bit but the court was all her what a great way to wrap up
+[0:27:30] the first lecture or rather conversation on the note of something that hits home
+[0:27:40] all right walk mr eddie knocking at the door
