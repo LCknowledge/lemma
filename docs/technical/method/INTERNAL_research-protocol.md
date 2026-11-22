@@ -88,3 +88,23 @@ When a set of sources are **supporting citations** that reinforce one already-es
 ---
 
 *v0. This protocol is itself in the corpus's spirit: capture the how so the knowledge survives the person. Rework as the corpus and the team evolve.*
+
+---
+
+## Working method for the research register
+
+*Moved here on 21 November 2026 from the corpus tracker, retired that day. The register itself is now in `docs/coordination/SPRINT_STATUS.md`.*
+
+**One item at a time, and each one ends in a terminal state.** A node filed in its cluster, an answer recorded, a named blocker, or a killed row with its reason.
+
+**No stone of relevance left unturned (C.I.C., 9 September 2026).** An item is not closed because it looked unpromising, and "we did not get to it" is not a reason.
+
+**A contradiction is not resolved by picking.** If two sources disagree and no primary settles it, the item stays open and the node records the contradiction.
+
+**Rules earned the hard way:**
+
+*   **Count the rows after every batch edit.** It has caught every tracker defect so far.
+*   **Build lines directly; do not generate batch edits from regex templates.** Twice, a template wrote control characters or misplaced quotes into many files.
+*   **Check attribution against the paper, not the search result that found it**, and check the version.
+*   **Two failed searches are not evidence of absence.**
+*   **A live item must never live in prose.** Give it a line in the sprint file's Research register, or it disappears.

@@ -46,7 +46,7 @@
 `INTERNAL_research-protocol.md` and `METHOD_design-informing-inquiry.md`. 
 ### `corpus/`
 
-**The research corpus, held here for the whole family.** It has its own protocol in `corpus/README.md`, **which is read before anything is added**, its generators in `corpus/tools/`, and its work queue in `corpus/TRACKER_competitive-landscape.md`.
+**The research corpus, held here for the whole family.** It has its own protocol in `corpus/README.md`, **which is read before anything is added**, its generators in `corpus/tools/`, and its work queue in the sprint file's Research register (`../coordination/SPRINT_STATUS.md`; the corpus tracker was retired 21 November 2026).
 
 ### Also in `canon/`
 

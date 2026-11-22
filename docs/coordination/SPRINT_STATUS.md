@@ -33,16 +33,90 @@
 
 ## Priorities
 
-1.  ▶ **The trustworthy-record walk, in phases** (Steward, 17 November), opened by **Proposal I from `indelible.Infrastructure`, trustworthy spatial reconstruction** (its ledger, `2026-11-17_lemma-research-proposal_trustworthy-spatial-reconstruction.md`; tracker 3c).
-    *   ⭐ **Design scope (Steward, 17 November), binding on every node and synthesis of the walk.** **The exploration designs toward a whole system, and the mechanisms that make it up, that build all three facets of a trustworthy record into how the system functions: authenticity, reliability and accuracy.** Authentication is where the prototypes have solutions so far, not the boundary. **The exploration goes into the sensors themselves**, image sensors and field and environmental sensors: a record made outside the sensor always leaves a handoff, an interpretation of the measurement into a data file, and that gap is to be collapsed. **No agent is to delineate the work as "authenticity only" or "we don't do sensors".** Claim law is unchanged: design scope is not a claim.
-    *   **The phases:** (1) **thread 1, which reconstruction code and weights may lawfully ship** (PC-61): **complete on the files read, 17 November**: seventeen nodes in three batches and a synthesis table for `indelible.Infrastructure`, `corpus/syntheses/THREAD_1_RECONSTRUCTION_LICENSES.md` (R1). ⚠ **For the Steward:** whether to apply for Meta's gated VGGT-1B-Commercial checkpoint (applying discloses the applicant; its use policy bars operation of critical infrastructure); and the questions the table hands to counsel; (2) **the foundations**: archival science and diplomatics, measurement and uncertainty, the law of evidence; (3) **threads 2, 3, 5, 4 and 6**: was this model built from these captures; observed or filled; toward authentic, accurate and reliable; checkable rendered views; a signer on a drone; **with sensors throughout** and post-quantum durability (Proposal G) in the time dimension. Proposals C and H fold into I.
-    *   ⭐ **Bittensor, explored in full, making no assumptions** (Steward, 17 November; PC-62, reshaping Proposal F). Every active subnet; which hold a place on the network rather than being out-competed (the Steward's frame: the top 128); what each does; how each could support the design objectives across the `indelible.` endeavors. Development may shift substantially onto Bittensor; `indelible.Systems` is likely the endeavor for AI coordination and constraint methods and a measurement mechanism there; **which endeavor builds a subnet is not decided.** **Its order is (b), next (Steward, 17 November); reshaped the same day from the Steward's listening sessions** (`docs/foundation/transcriptions/2026-11-17_listening-sessions-analysis.md`; tracker PC-62). **PC-63**, the AI-governance primaries named in the 2026 Hinton Lectures, sits in the foundations phase. ⚠ **For the Steward:** a disclosure decider before outreach describes the ideas the recordings conceived (C1, C2, C5; Blocker 9).
-    *   ⭐ **The walk comes first (Steward, 17 November): it is to be done comprehensively before any further threat modeling, design hardening, or prototyping in code and function.** It is the foundational exploration the family designs from. **Order (Steward, 17 November, on R1's proposal):** (a) thread 1 to completion (done 17 November); ▶ next, (b); (b) Bittensor (PC-62); (c) the foundations, then threads 2 to 6; (d) the CRC case-study walk when the cooperative's legal steps need it. **Thread 1 focuses on modern and emerging 3D and 4D methods; NeRF and superseded methods are not walked** (Steward, 17 November). **Commits:** the walk's work is committed and pushed once per full work session. **Sessions wind down at about 80% of the context window**, to restart fresh rather than compacted (Steward, 17 November). Lemma does not edit sibling repositories: **the hold on threat modeling, hardening and prototyping reaches the ventures through the Steward.**
-    *   ⚠ **Thread 5 invites conception:** R1 walks the art; reasoning toward a mechanism happens with the Steward, off the corpus, recorded under a named person. **A license reading is not freedom to operate:** patents are counsel's.
+1.  ▶ **The trustworthy-record walk** (Steward, 17 November; reshaped 21 November). **This block is the planning queue. Every research request lands here before work starts.**
+    *   ⭐ **The one purpose.** **Trust that reaches the ground:** records, and the decisions and value built on them, that can be shown to be authentic, reliable and accurate, and whose worth is measured by what changes for people and living systems, not by digital scores. Every strand below is one link of that chain:
+        *   **capture** (sensors to sealed records; threads 1 to 6);
+        *   **consent and contribution** (who owns the data, under what terms; CoBuild request, PC-64);
+        *   **judgment** (how networks and models reach verdicts and act; Bittensor, PC-62; AI governance, PC-63; CoBuild's small, consent-bounded assistant, PC-64 area K);
+        *   **value and return** (outcomes on the ground, shared back by contribution; PC-64, and the CRC's own design).
+        *   **Design scope, binding:** authenticity, reliability and accuracy built into function, reaching into the sensors themselves. Never "authenticity only" or "we don't do sensors". Design scope is not a claim.
+    *   **The queue, in order** (proposed by R1, 21 November; ⚠ **the Steward confirms**):
+
+        | # | Strand | Serves which link | State |
+        |---|---|---|---|
+        | a | Thread 1: which reconstruction code and weights may lawfully ship (PC-61) | capture | ✅ Done 17 November |
+        | b | Bittensor in full (PC-62) | judgment | ✅ **Steps 1 to 5 done, 17 and 21 November**: ten nodes; the register of all 128 subnets; `corpus/syntheses/PC62_BITTENSOR_TRUST_TEST.md` (the belief holds); `corpus/syntheses/PC62_BITTENSOR_WHITEPAPER_COMPANION.md`. **Owed, small:** who holds root; bonds, liquid alpha and commit-reveal as implemented |
+        | c | ▶ **CoBuild's request (PC-64): consent, contribution and shared value, with its CRM addendum.** Areas A to K, nine deliverables; filed in `docs/technical/ledger/2026-11-21_cobuild-research-request_consent-contribution-value.md`. Merged with the CRC case-study walk (priority 2), which shares its sources (CARE, MIDATA, patronage, data cooperatives, Interledger). **Order within it:** A consent and G protection; B contribution and D value; J existing CRMs and K the conversational assistant; C decision, E return and H money flows; F engagement and I build or adopt | consent, value, return; **K is judgment** | ☐ New, 21 November |
+        | d | Foundations: archival science and diplomatics; measurement and uncertainty; the law of evidence; **AI-governance primaries (PC-63)** | all links | ☐ |
+        | e | Threads 2, 3, 5, 4 and 6 of Proposal I, with sensors throughout and post-quantum durability (Proposal G) | capture | ☐ |
+
+    *   **Where the pieces go when done:**
+        *   source nodes → `corpus/sources/<cluster>/`;
+        *   each strand's answer → one synthesis in `corpus/syntheses/`;
+        *   progress → this file (the queue above and the Research register below) and the week log.
+        *   Deliverables go to whoever asked: `indelible.Infrastructure` (thread 1), the Steward (PC-62, PC-63), CoBuild (PC-64). **Only ratified nodes may be cited outside Lemma.**
+    *   **Rules that hold across the queue:**
+        *   **The walk comes first** (Steward, 17 November): no threat modeling, hardening or prototyping before it; this reaches the ventures through the Steward, since Lemma does not edit sibling repositories.
+        *   NeRF and superseded methods are not walked.
+        *   **Ideas are conceived with the Steward, off the corpus,** recorded under a named person; a license reading is not freedom to operate.
+        *   Commit and push once per work session; wind down by about 75% of context, asking the Steward for the meter (Steward, 21 November: chats are exported whole as part of the archive, so none may compact).
+    *   ⚠ **Open for the Steward:**
+        *   the queue order above;
+        *   whether to apply for Meta's gated VGGT-1B-Commercial checkpoint;
+        *   the name on the conception records;
+        *   the questions for counsel in `corpus/syntheses/THREAD_1_RECONSTRUCTION_LICENSES.md`.
 2.  **Lemma becomes the CoBuild Research Cooperative (CRC)** (Steward, 29 October; full direction in the archived week of 26 October). At least four founding individuals; three to five organizations hoped for, such as University of Montana labs and `indelible.`; all 16 MUS campuses to be approached; no university partnership is official yet. `indelible.`'s patentable work is to go to the CRC's patent commons on identical terms. **The foundation redesign starts from a case-study walk** (leads in the archived week of 26 October). **Its order against priority 1 is the Steward's to set; one research seat cannot run both at once.** ⚠ **Legal questions for counsel before any IP transfer or offering:** prior public disclosure (R-CON was public), nonprofit private benefit, securities rules for membership offerings, including fractional ownership of revenue as drafted for Solve.
 3.  **MIT Solve 2027 Global Climate Challenge: submitted, awaiting the response.** CoBuild Montana and `indelible.`, jointly, in the climate resilience track (Steward, recorded 17 November; the date and the as-submitted text are not held here). ⚠ **Seven nodes the drafts cited are unratified** (R1's task file; **SRC-010** against one): **ratify them before the Solution Profile can go public** at the semifinal stage.
 4.  **Part 2 of the technical narrative awaits the Steward's review**; G9 to G14 and the R-CON walk's nodes are unratified, and none may appear in an external artifact until ratified. **Standing rulings (Steward, 3 and 4 October):** spoofing material as findings, limits and implications; unreachable sources dropped; the Wayback rule and the live-URL refinement (corpus README); inside-source misinformation in the SRC series; **narratives carry findings and sources only**.
-5.  **Lemma's own agent organization: S0 and R1.** Further seats are the Steward's to decide. **The corpus work queue** lives in `docs/technical/corpus/TRACKER_competitive-landscape.md`.
+5.  **Lemma's own agent organization: S0 and R1.** Further seats are the Steward's to decide. **The research queue and register** live in this file (priority 1 and the Research register); the corpus tracker was retired 21 November 2026.
+
+---
+
+## Research register
+
+**Every piece of held research work, by ID, in one place.** Full detail for each ID is in the retired tracker, `docs/archive/TRACKER_competitive-landscape_retired-2026-11-21.md`. ⭐ **Every item is walked, in full and with the Steward, until none is left** (Steward, 21 November): this is the last research push before prototype development across the stakeholder groups. **An item closes as ● done (filed in the corpus) or ✖ dismissed (with the reason); its row is then deleted from the retired tracker and from this register, and the week log records it. When the tracker is empty, it is deleted.** ⛔ blocked and ◐ partial are states along the way, never endings. IDs are permanent. Method: `docs/technical/method/INTERNAL_research-protocol.md`, last section.
+
+**1. Active: the queue under priority 1.** PC-64 (▶), PC-63. (PC-61 and PC-62 closed 17 and 21 November; their rows are deleted from the retired tracker.) **Proposals folded into it:**
+*   **F**: its Bittensor part closed with PC-62; **F3** (Akash, ICP, Render) and **F4** (The Graph, the Data Foundation) remain, to be walked with the foundations (d).
+*   **I** (trustworthy spatial reconstruction) → (a) and (e).
+*   **CoBuild's request** (filed 21 November as Proposal J; now called PC-64 only, since its areas run A to K and include an area J) → (c).
+*   **C** (the first-principles turn on reconstruction provenance), **G** (post-quantum durability of the anchor) and **H** (verifiable computation; zero-knowledge edit proofs) → (e).
+
+**2. Partial, from the R-CON walk** (◐; reopened when a queue strand needs them):
+*   `remote-sensing-integrity`: PC-43 (LiDAR spoofing), PC-44 (camera and photogrammetric attacks), PC-45 (GNSS spoofing), PC-46 (adversarial patches), PC-47 (fabricated satellite imagery).
+*   PC-48 (environmental MRV); PC-49 (vendor claims); PC-50 (BT6); PC-51 (forensic photogrammetry).
+*   `wildfire-resilience`: PC-54 to PC-56, PC-58.
+*   `mineral-resources`: PC-57, PC-59, PC-60.
+*   PC-52 and PC-53 are done.
+
+**3. Partial, owed by a seat:** PC-39 (covert adversary for an insurance claimant); PTM-11 (PUF robustness and stageability); FP-11 (sensor fabrication).
+
+**4. Blocked** (⛔), by what unblocks them:
+*   **journal access:** PTM-2, PTM-3, PTM-10, PTM-12, FP-1.
+*   **a device or field test:** PC-7 (Sony depth check), PC-8 (recovered C2PA credentials), Items 2, 32, 77, PTM-13.
+*   **business or vendor access:** Items 7, 53 (Verisk), 66 (Attestiv), 69 (Gartner), 87 and 91 (Krawetz).
+*   **documentation:** Items 28 and 29 (Solana TEEPIN, Guardian Network), Item 40 (evidence law in Japan, South Korea and India), the standards sources (JPEG Trust, AMAS, SWGDE), the Systems sources (Black Hat 2026, BT6, Gemini Robotics-ER).
+*   **tooling:** PC-30 (unread SensoPUF tables).
+*   **PC-14:** kill recommended since 13 September; the Steward decides.
+
+**5. Ideas held from the 23 September review:**
+*   PUF multidimensionality (Gao et al.).
+*   Reading lists for the Phase 1 PRNU and C2PA-optionality conclusions.
+*   What a public blog is for.
+*   Lexicon candidates.
+*   Merkle batching; Midnight as a privacy ledger; process provenance for creative work; Pappu.
+
+**6. Open questions:**
+*   China's authenticity framework.
+*   A sector-specific standards profile for insurance.
+*   The method gap across PUF, embodied-AI and 3D watermarking.
+*   Whether the anchor serves a real-time control loop (`indelible.Systems`).
+*   Governance precedent from Interledger's foundation (**bears on PC-64**).
+*   Leads not to use until traced.
+
+**7. Owed to the narrative:** fifteen findings from the D13 incorporation audit, not yet carried by `corpus/syntheses/NARRATIVE.md` (rows 1 to 15 in the retired tracker, section 1).
+
+**8. Citation and sourcing defects:** D2, D11, D12, D14 to D20, D23. **D14** (seventeen nodes ratified but held at `agent-verified`) and **D19** (FAB-012 re-checks) gate ratification.
 
 ---
 
@@ -84,3 +158,15 @@
 | **End of each week and month thereafter** | Weekly roll; month-end consolidation and the §4b review |
 
 ⚠ **A roll needs a session.** Twice in two months a roll was missed because no Lemma session ran on its day. **When the Steward next opens a session after a missed roll, the roll comes first.**
+
+---
+
+## Surfaced for the next research proposal
+
+*Not queued. One line each; added as the walk turns them up.*
+
+*   **Mozilla's Human-Scale AI reading list** (Hooker, "On the Slow Death of Scaling"; Gebru, "Frugal AI"; the Small AI papers): the case for small, fit-for-purpose models (20 November).
+*   **Subnets that declare alignment, verified execution or physical sensing** (SN23, SN37, SN53, SN72, SN87 and others): if PC-62 step 2 finds real mechanisms, which could `indelible.` build with or on (17 November).
+*   **Anchored inputs plus verified inference:** every "verified" subnet proves which model or code ran, none proves its inputs true of the world (C1). Whether `indelible.` pairs with SN92, SN96 or SN70 rather than rebuilding that half (21 November).
+*   **A forecast subnet scored against authenticated field measurements:** SN18 scores against ERA5, an institutional reanalysis; `indelible.`-sealed sensor records could replace or audit that ground truth. The clearest meeting point found for C2 (21 November).
+*   **Robot trial video sealed at the camera:** SN80 publishes every scored real-robot trial on video and lets anyone challenge a reward; capture sealed at the sensor would make that challenge rest on proof. Physical robot data is now bought on SN58 and SN80 with no provenance or consent shown, which joins capture to PC-64 (21 November).

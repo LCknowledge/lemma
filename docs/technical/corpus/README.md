@@ -206,10 +206,9 @@ New themes are added here **deliberately** (keeps tags from rotting into synonym
 
 ---
 
-## The tracker
+## The research register
 
-**[`TRACKER_competitive-landscape.md`](TRACKER_competitive-landscape.md)** is the corpus work register, and it holds live work only: findings owed to the narrative, citation and sourcing defects, and the research queue. **Always current, revised in place.** It keeps its original file name because corpus nodes and task files link to it. Read it before adding a node, so work is not duplicated. It was rebuilt on 24 September 2026, when the live parts of the synthesis-coverage audit moved into it; the finished audit is a record at [`../ledger/2026-09-20_synthesis-coverage-audit.md`](../ledger/2026-09-20_synthesis-coverage-audit.md).
-
+**Retired 21 November 2026, at the Steward's direction: the corpus no longer keeps its own tracker.** All held research work (the queue, partial and blocked items, citation and sourcing defects, findings owed to the narrative) is in **one place, the sprint file's Research register**, [`../../coordination/SPRINT_STATUS.md`](../../coordination/SPRINT_STATUS.md). **Read it before adding a node**, so work is not duplicated. The tracker is kept whole and read-only at [`../../archive/TRACKER_competitive-landscape_retired-2026-11-21.md`](../../archive/TRACKER_competitive-landscape_retired-2026-11-21.md), so every ID resolves; its working method is in [`../method/INTERNAL_research-protocol.md`](../method/INTERNAL_research-protocol.md).
 ---
 
 ## Citations. Binding, C.I.C., 9 September 2026.
@@ -343,7 +342,7 @@ The `agent-verified` state still records only that an agent opened one source an
 1. **For "what do we hold on X":** [`INDEX.md`](INDEX.md), which lists every node by cluster with themes and titles, and is regenerated on every run.
 2. **For "what may I cite":** [`CITATIONS.md`](CITATIONS.md), generated, and **only a `ratified` entry may appear in an external artifact.**
 3. **For "what did we conclude":** the **Synthesis registry** below.
-4. **For "what is still owed":** [`TRACKER_competitive-landscape.md`](TRACKER_competitive-landscape.md).
+4. **For "what is still owed":** the Research register in [`../../coordination/SPRINT_STATUS.md`](../../coordination/SPRINT_STATUS.md).
 5. **For "is this current":** run both generators. **Never report a count from memory.**
 
 ```bash
@@ -360,13 +359,16 @@ cd docs/technical/corpus/tools && python3 reindex.py && python3 gen_citations.py
 | [`syntheses/NARRATIVE.md`](syntheses/NARRATIVE.md) | The builder's narrative: the whole corpus as one argument in four movements (rails, infrastructure, applications, form), closing on an instrument another domain can use. Read once in order, then used as a design reference. Its citation set is the ratification priority list |
 | [`syntheses/NARRATIVE_PART_2.md`](syntheses/NARRATIVE_PART_2.md) | Part 2 of the narrative: the lifecycle of a 3D or 4D spatial record (capture, processing, storage and custody, the capture platform, sharing and use), and where digital manipulation or generation can get in at each step. Points to part 1 rather than restating it |
 | [`syntheses/THREAD_1_RECONSTRUCTION_LICENSES.md`](syntheses/THREAD_1_RECONSTRUCTION_LICENSES.md) | Proposal I, thread 1: which reconstruction code and weights may lawfully ship, as one table over the seventeen `reconstruction-methods` nodes (static splatting and photogrammetry, feed-forward, 4D), with the findings that cut across them and the questions left for counsel |
+| [`syntheses/PC62_BITTENSOR_SUBNET_REGISTER.md`](syntheses/PC62_BITTENSOR_SUBNET_REGISTER.md) | PC-62, step 2 working register: every Bittensor subnet from mainnet chain state on 17 November 2026, with its self-declared identity, consensus mode, emission share and owner-held miner emission; what each measures and whether its verdict is an anchor or a reach are filled only as each subnet's own code is read |
+| [`syntheses/PC62_BITTENSOR_TRUST_TEST.md`](syntheses/PC62_BITTENSOR_TRUST_TEST.md) | PC-62, step 3: whether any Bittensor subnet measures trust that reaches the ground. All 128 subnets by what their scores rest on; the commit-then-score loop (SN6, SN18, SN89) as the skeleton of C2, lacking an authenticated ground truth; verified inference and anchored inputs as two halves; operator-held judgment |
+| [`syntheses/PC62_BITTENSOR_WHITEPAPER_COMPANION.md`](syntheses/PC62_BITTENSOR_WHITEPAPER_COMPANION.md) | PC-62, step 5: a plain-language companion to the bittensor.com whitepaper, section by section, keyed to the gaps the Steward named on the recordings, saying for each section whether it still runs on mainnet |
 | [`syntheses/Phase1CorpusSyntheses/SYNTHESIS-05-escalation-20-attestation.md`](syntheses/Phase1CorpusSyntheses/SYNTHESIS-05-escalation-20-attestation.md) | The working brief for escalation 20, what device attestation can and cannot carry, for EE, 1A and 1D. The narrative does not carry its evidence. It moves to `superseded/` once escalation 20 is ruled |
 
 Its companion is the Translation Lexicon, which carries the claims that may be said in a room, with the receipt behind each. The narrative carries the reasoning. Neither restates the other.
 
 [`syntheses/Phase1CorpusSyntheses/`](syntheses/Phase1CorpusSyntheses/README.md) holds the nine numbered syntheses the narrative replaced as the maintained document, frozen and unmaintained. They were checked section by section against the narrative on 24 September 2026; the fifteen findings it does not yet carry are in the tracker, section 1, for the C.I.C. to place. Its README records what is known to be wrong in them and the numbered slate's own history, moved there from this README on 24 September 2026.
 
-The numbered series is closed. Sourcing and citation defects go to the [tracker](TRACKER_competitive-landscape.md), section 2, and no claim in the narrative may rest on a node carrying `cite_status: unverified`.
+The numbered series is closed. Sourcing and citation defects go to the Research register in [`../../coordination/SPRINT_STATUS.md`](../../coordination/SPRINT_STATUS.md), item 8, and no claim in the narrative may rest on a node carrying `cite_status: unverified`.
 
 ---
 
