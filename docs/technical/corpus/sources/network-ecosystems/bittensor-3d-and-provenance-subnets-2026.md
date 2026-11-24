@@ -62,6 +62,22 @@ cite_provenance: external
 2. **Whether SN119 publishes its validator** and the provenance record format it describes.
 3. **Who consents for the faces SN54 starts from.** Its base images come from validators; their source is not in the files read.
 
+## Sources read, with links
+
+*Every file this node quotes or relies on, pinned to the commit or page as read, so a reader can return to it.*
+
+**SN17:**
+*   https://github.com/404-Repo/404-gen-subnet/blob/9fd95d9616/README.md
+**SN111:**
+*   https://github.com/DeSciClaims/Claims/blob/e1b0abcc64/README.md
+**SN119:**
+*   https://github.com/capabilityforge-next/capabilityforge/blob/33e2ade40c/README.md
+**SN32:**
+*   https://github.com/It-s-AI/llm-detection/blob/f1848743c4/README.md
+**SN54:**
+*   https://github.com/yanez-compliance/MIID-subnet/blob/3b2c0045d0/README.md
+**`indelible.Imagery`'s README**, quoted once: the family's own repository, `indelible.Imagery/README.md` (private; held locally).
+
 ```refs
 - key: 404-gen-subnet-9fd95d9616
   authors: "404"

@@ -15,6 +15,8 @@
 
 **Keep that in mind throughout: much of the paper is history, and the parts that survive are named below.**
 
+**Yuma Consensus itself is live, not history.** It is the chain's default reward calculation today, run every epoch on 123 of the 128 subnets read on 17 November; five owners have switched theirs to `Null` (the largest-stake validator's weights alone). **What changed is its inside:** the paper's sigmoid became a stake-weighted median with clipping, and its bonds became moving-average bonds. **The paper sets the frame; current operation is in [[bittensor-mainnet-rules-2026-11]] and [[bittensor-root-reborn-etao-governance-2026]]** (Root Reborn, Etao, and who governs).
+
 ---
 
 ## 00 Abstract and 0.1 Introduction
@@ -50,7 +52,7 @@
 - **ρ (rho), the "temperature", sets how steep the switch is; κ (kappa), the "shift", sets where it flips.** The paper uses ρ = 10 and κ = 0.5, so the switch flips at half the stake.
 - **The Greek letter the Steward asked about in part 3** is the sigmoid σ, written in the formula **C = σ(ρ(TᵀS − κ))**.
 
-**Still runs?** **No: replaced.** Mainnet computes consensus as a **stake-weighted median** of validators' weights and **clips** any weight above it. There is no sigmoid in the consensus code read.
+**Still runs?** **The sigmoid: no, replaced. Yuma Consensus: yes, as the default.** Mainnet computes consensus as a **stake-weighted median** of validators' weights and **clips** any weight above it. There is no sigmoid in the consensus code read.
 
 ## 03 Bonds
 
@@ -115,6 +117,7 @@
 - **Pruning by price.** A full network removes the lowest-priced subnet past its immunity.
 - **The emission gate.** Payout is concentrated on about 32 subnets.
 - **The consensus switch.** A subnet owner may replace consensus with the largest-stake validator's weights.
-- **A governing root.** Network parameters are set by a root origin; who holds it is not yet read.
+- **A governing root.** A sudo key sets network parameters, and runtime upgrades need a 2-of-3 triumvirate ([[bittensor-root-reborn-etao-governance-2026]]).
+- **Root Reborn and Etao.** Root validators run funds of subnet tokens, and each subnet owner sets its own emission split, with root stakers paid first.
 
 **Sources:** [[bittensor-whitepaper-versions-2026]], [[bittensor-paradigm-article]], [[bittensor-mainnet-rules-2026-11]]. Quotations from the whitepaper are from the web edition fetched 21 November 2026 (page sha256 prefix `3625b4c5c54da22b`; the 17 November fetch's prefix differed, as web pages do).

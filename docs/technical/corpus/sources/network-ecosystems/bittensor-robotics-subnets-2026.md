@@ -61,6 +61,18 @@ cite_provenance: external
 1. **SN80's `REAL_TRACK.md`**: who operates the robots, and whether a challenger can obtain the raw sensor logs as well as the video.
 2. **What consent and provenance checks** SN58's Horizon and SN80's egocentric track apply to the people and places recorded.
 
+## Sources read, with links
+
+*Every file this node quotes or relies on, pinned to the commit or page as read, so a reader can return to it.*
+
+**SN80:**
+*   https://github.com/openroboto-ai/openroboto-subnet/blob/822e3b668c/README.md
+**SN49:**
+*   https://github.com/nepher-ai/nepher-subnet/blob/c4c3f11dac/README.md
+**SN58:**
+*   https://github.com/robotensor/attune-subnet/blob/40a45756da/README.md
+**SN112:** no repository declared.
+
 ```refs
 - key: openroboto-subnet-822e3b668c
   authors: "OpenRoboto"

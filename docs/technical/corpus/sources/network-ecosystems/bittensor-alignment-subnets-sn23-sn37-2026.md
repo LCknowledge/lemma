@@ -52,7 +52,7 @@ cite_provenance: external
 
 ### From the chain (17 November)
 
-**8. SN37 runs with consensus switched off; SN23 paid no outside miner in the tempo read.** SN37 is one of the five `Null` subnets (the largest-stake validator's weights alone); SN23's miner emission was wholly withheld as owner-held ([[bittensor-mainnet-rules-2026-11]]).
+**8. SN37 runs with consensus switched off; in a single snapshot, SN23's miner emission went wholly to owner-held keys.** SN37 is one of the five `Null` subnets (the largest-stake validator's weights alone). For SN23, the chain's `MinerBurned` value read 1.00, covering only one tempo (a single payout period of roughly 20 to 72 minutes, depending on the subnet's tempo setting) ending before block 9,530,997, read on 17 November 2026. **That is a snapshot, not a history:** it shows where that one period's miner emission went, not whether outside miners take part or have been paid at other times ([[bittensor-mainnet-rules-2026-11]]).
 
 ## Relevance to indelible
 
@@ -69,6 +69,29 @@ cite_provenance: external
 
 1. **How SN23's platform computes weights from validators' submitted scores.** Not in the repository read.
 2. **Whether SN37's private battery is published after each epoch**, which would let anyone audit a win after the fact.
+
+## Sources read, with links
+
+*Every file this node quotes or relies on, pinned to the commit or page as read, so a reader can return to it.*
+
+**SN23, `TrishoolAI/trishool-phase2` at `c2ec7be08c`:**
+*   https://github.com/TrishoolAI/trishool-phase2/blob/c2ec7be08c/README.md
+*   https://github.com/TrishoolAI/trishool-phase2/blob/c2ec7be08c/LOCAL-GUARD.md
+*   https://github.com/TrishoolAI/trishool-phase2/blob/c2ec7be08c/neurons/validator.py
+*   https://github.com/TrishoolAI/trishool-phase2/blob/c2ec7be08c/alignet/base/validator.py
+*   https://github.com/TrishoolAI/trishool-phase2/blob/c2ec7be08c/alignet/validator/platform_api_client.py
+*   https://github.com/TrishoolAI/trishool-phase2/blob/c2ec7be08c/alignet/validator/eval_ground_truth.py
+*   https://github.com/TrishoolAI/trishool-phase2/blob/c2ec7be08c/alignet/validator/guard_audit.py
+*   https://github.com/TrishoolAI/trishool-phase2/blob/c2ec7be08c/docs/universal-jailbreaks.md
+**SN37, `Aurelius-Protocol/Aurelius-Protocol` at `b090ed116d`:**
+*   https://github.com/Aurelius-Protocol/Aurelius-Protocol/blob/b090ed116d/README.md
+*   https://github.com/Aurelius-Protocol/Aurelius-Protocol/blob/b090ed116d/INCENTIVES.md
+*   https://github.com/Aurelius-Protocol/Aurelius-Protocol/blob/b090ed116d/lanes/README.md
+*   https://github.com/Aurelius-Protocol/Aurelius-Protocol/blob/b090ed116d/lanes/lane1.md
+*   https://github.com/Aurelius-Protocol/Aurelius-Protocol/blob/b090ed116d/LICENSE
+*   https://github.com/Aurelius-Protocol/Aurelius-Protocol/blob/b090ed116d/subnet/src/subnet/lanes/interp_sae/referee/verdict.py
+*   https://github.com/Aurelius-Protocol/Aurelius-Protocol/blob/b090ed116d/subnet/src/subnet/lanes/interp_sae/referee/gate0.py
+**Chain values:** see [[bittensor-mainnet-rules-2026-11]].
 
 ```refs
 - key: trishool-phase2-c2ec7be08c

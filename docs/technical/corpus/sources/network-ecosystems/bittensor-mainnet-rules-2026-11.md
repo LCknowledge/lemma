@@ -40,7 +40,7 @@ cite_provenance: external
 
 **4. Emission across subnets follows price, then passes a gate.** `get_shares` takes EMA-price shares, scales each by one minus `MinerBurned`, then applies the gate. The gate's own documentation: *"Rank mode (`EmissionBarRank` N > 0): theta is the Nth-largest demand"* share. It is a Hill function; its comment, split at a line break: *"passes exactly 1/2 at the bar, ~1 well above it, and ~0 well"* … *"below it."* The code's comment on the default, split at a line break: *"Near the pre-upgrade q=0.75 crossing (~rank 28 on current demand) so the"* … *"upgrade does not shift the emission curve; rank mode then tracks N=32."* On chain: `EmissionBarRank` 32, gate exponent 3. **At block 9,530,997, ninety-nine subnets received TAO-side emission; the top 10 took 49.4% and the top 32 took 89.5%.**
 
-**5. Miner emission is withheld when the subnet's owner holds the receiving key.** `MinerBurned`: *"Proportion (0..1) of this tempo's miner"* emission *"that was withheld from miners during emission distribution"* because the recipient hotkey *"is owned by the subnet owner (immune key)."* **At that block, 25 subnets had all their miner emission withheld this way, and 47 at least half.** That reads as no open competition paying miners on those subnets in that tempo; it is one tempo's figure.
+**5. Miner emission is withheld when the subnet's owner holds the receiving key.** `MinerBurned`: *"Proportion (0..1) of this tempo's miner"* emission *"that was withheld from miners during emission distribution"* because the recipient hotkey *"is owned by the subnet owner (immune key)."* **At that block, 25 subnets had all their miner emission withheld this way, and 47 at least half.** **It is one period's figure:** one tempo (a single payout period of roughly 20 to 72 minutes, depending on the subnet's tempo setting) ending before block 9,530,997, read on 17 November 2026. It shows where that period's miner emission went, not whether outside miners take part or have been paid at other times; a claim about a subnet's history needs readings across many tempos.
 
 **6. Consensus inside a subnet is a stake-weighted median, with clipping.** `run_epoch.rs`: *"// Calculate consensus as stake-weighted median of weights."* then *"// Clip weights at majority consensus."* Validator permits go to the top stakeholders up to the subnet's maximum. This matches the corpus's 16 September reading ([[network-ecosystems-map-2026]]) and replaces the whitepaper's sigmoid ([[bittensor-whitepaper-versions-2026]]).
 
@@ -62,6 +62,25 @@ cite_provenance: external
 2. **The root network and the alpha-to-TAO conversion**: unread.
 3. **Whether the 432,000-block immunity, the rank-32 gate and the `Null` mode were adopted by on-chain governance or set by root**, and who holds root: unread.
 4. **The total block emission and the share not captured by `SubnetTaoInEmission`**: the per-block sum read, about 0.142 TAO, is TAO injected into subnet pools only, and is not the whole issuance.
+
+## Sources read, with links
+
+*Every file this node quotes or relies on, pinned to the commit or page as read, so a reader can return to it.*
+
+**Protocol source, `RaoFoundation/subtensor` at `be3a11b1a5`:**
+*   https://github.com/RaoFoundation/subtensor/blob/be3a11b1a5/pallets/subtensor/src/lib.rs
+*   https://github.com/RaoFoundation/subtensor/blob/be3a11b1a5/pallets/subtensor/src/coinbase/root.rs
+*   https://github.com/RaoFoundation/subtensor/blob/be3a11b1a5/pallets/subtensor/src/coinbase/subnet_emissions.rs
+*   https://github.com/RaoFoundation/subtensor/blob/be3a11b1a5/pallets/subtensor/src/coinbase/block_step.rs
+*   https://github.com/RaoFoundation/subtensor/blob/be3a11b1a5/pallets/subtensor/src/epoch/run_epoch.rs
+*   https://github.com/RaoFoundation/subtensor/blob/be3a11b1a5/pallets/subtensor/src/subnets/subnet.rs
+*   https://github.com/RaoFoundation/subtensor/blob/be3a11b1a5/pallets/subtensor/src/subnets/dissolution.rs
+*   https://github.com/RaoFoundation/subtensor/blob/be3a11b1a5/pallets/subtensor/src/staking/stake_utils.rs
+*   https://github.com/RaoFoundation/subtensor/blob/be3a11b1a5/pallets/subtensor/src/utils/misc.rs
+*   https://github.com/RaoFoundation/subtensor/blob/be3a11b1a5/pallets/subtensor/src/macros/config.rs
+*   https://github.com/RaoFoundation/subtensor/blob/be3a11b1a5/pallets/admin-utils/src/lib.rs
+*   https://github.com/RaoFoundation/subtensor/blob/be3a11b1a5/runtime/src/lib.rs
+**Chain state:** the public endpoint https://entrypoint-finney.opentensor.ai, read with the `bittensor` SDK 11.3.2 (https://pypi.org/project/bittensor/11.3.2/).
 
 ```refs
 - key: subtensor-be3a11b1a5

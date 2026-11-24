@@ -62,6 +62,25 @@ cite_provenance: external
 2. **SN44's ground truth**: human annotation, a reference model, or something else.
 3. **Where SN72's live validator code is**, given a repository unchanged since May.
 
+## Sources read, with links
+
+*Every file this node quotes or relies on, pinned to the commit or page as read, so a reader can return to it.*
+
+**SN18:**
+*   https://github.com/Orpheus-AI/Zeus/blob/76a79ddee4/README.md
+*   https://github.com/Orpheus-AI/Zeus/blob/76a79ddee4/docs/Validating.md
+**SN48:**
+*   https://github.com/qbittensor-labs/quantum-compute/blob/62bf9cfe03/README.md
+**SN63:**
+*   https://github.com/qbittensor-labs/enigma/blob/c12772ce6d/README.md
+**SN72:**
+*   https://github.com/natixnetwork/streetvision-subnet/blob/5d0756bfb5/README.md
+*   https://github.com/natixnetwork/streetvision-subnet/blob/5d0756bfb5/docs/incentive.md
+*   https://github.com/natixnetwork/streetvision-subnet/blob/5d0756bfb5/natix/validator/config.py
+**SN44:**
+*   https://github.com/score-technologies/turbovision/blob/5aeba2d67c/README.md
+*   https://github.com/score-technologies/turbovision/blob/5aeba2d67c/VALIDATOR.md
+
 ```refs
 - key: zeus-76a79ddee4
   authors: "Ørpheus AI"

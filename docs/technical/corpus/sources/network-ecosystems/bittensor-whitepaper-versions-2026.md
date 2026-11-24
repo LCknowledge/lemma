@@ -54,6 +54,14 @@ cite_provenance: external
 2. **When the bittensor.com edition was written.** The page carries no date; the PDF's creation date (18 April 2022) is a file property, not a publication date.
 3. **Whether the project maintains a current specification of Yuma Consensus** separate from the code. The developer documentation repository failed to clone on 17 November; read it next session.
 
+## Sources read, with links
+
+*Every file this node quotes or relies on, pinned to the commit or page as read, so a reader can return to it.*
+
+*   The bittensor.com edition: https://bittensor.com/whitepaper
+*   Its linked PDF: https://drive.google.com/file/d/1VnsobL6lIAAqcA1_Tbm8AYIQscfJV4KU/view
+*   arXiv version history: https://arxiv.org/abs/2003.03917v1 · https://arxiv.org/abs/2003.03917v2 · https://arxiv.org/abs/2003.03917v3
+
 ```refs
 - key: arxiv-2003.03917-v1
   authors: "Steeves, J., Shaabana, A., & McAteer, M."

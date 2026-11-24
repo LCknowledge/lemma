@@ -8,7 +8,7 @@
 *   **State:** `started` means emitting; `registered` means not yet started.
 *   **Consensus:** `Yuma`, a stake-weighted median of validators' weights; or `Null`, the largest-stake validator's weights alone.
 *   **Emission rank and share:** TAO-side emission into the subnet's pool at block 9,530,997, ranked over all 128. This is one block's figure.
-*   **Miner emission withheld:** the share of that tempo's miner emission withheld because the receiving key is the owner's. Near 1.00 means no outside miner was paid in that tempo.
+*   **Miner emission withheld:** the share of that tempo's miner emission withheld because the receiving key is the owner's. Near 1.00 means that period's miner emission went to owner-held keys. **It covers one tempo (a single payout period of roughly 20 to 72 minutes, depending on the subnet's tempo setting) ending before block 9,530,997, read on 17 November 2026, not the subnet's history.**
 *   **Immune:** the subnet is within its 432,000-block immunity, so it cannot be pruned.
 *   **What it measures** and **anchor or reach:** step 2, filled only from the subnet's own code. *Anchor* means a score is tied to an observation of the physical world that can be re-checked; *reach* means a score is a judgment by models or people.
 

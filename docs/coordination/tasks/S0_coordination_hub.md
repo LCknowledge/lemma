@@ -10,7 +10,7 @@
 
 **Opened 30 September 2026** from template 1.0, by S0 of `indelible.Imagery` at the Steward's direction. **No Lemma agent has yet held this seat.** ⚠ **S0 of `indelible.Imagery` did this as a structural act, on the Steward's direct instruction, and wrote no Lemma content**: every statement about Lemma here is a Steward ruling already on record.
 
-> **NEXT (after the late roll of 17 November 2026).** (1) **Roll `WEEK_OF_NOVEMBER_16.md` at the end of Sunday 22 November** and open `WEEK_OF_NOVEMBER_23.md`. (2) **November's consolidation at the end of Sunday 29 November** (the week of 30 November is December's): `MONTH_OF_NOVEMBER_2026.md` from the weeks of 16 and 23 November, both filed in `archive/weekly/2026-11/` with a provenance README naming the unrecorded weeks of 2 and 9 November; then the §4b review. (3) **§4b findings of 17 November awaiting the Steward** (session below): the Constitution and the root README against the CRC direction; the Constitution's Part 3 roster line; canon's dead references and absent seats; whether the Steward's design scope belongs in the Constitution's Part 1. **Rule kept:** a week document that misses its roll is rolled at the next session, never back-filled; **when a session opens after a missed roll, the roll comes first.** **Seats:** S0 and R1. **Remote:** `LCknowledge/lemma`.
+> **NEXT (after the roll of 23 November 2026).** (1) **November's consolidation at the end of Sunday 29 November** (the week of 30 November is December's): roll `WEEK_OF_NOVEMBER_23.md`; write `MONTH_OF_NOVEMBER_2026.md` from the weeks of 16 and 23 November; file both in `archive/weekly/2026-11/` (the week of 16 November already sits loose in `archive/weekly/`) with a provenance README naming the unrecorded weeks of 2 and 9 November; then the §4b review. (2) **§4b findings of 17 November still awaiting the Steward** (session of 17 November below): the Constitution and the root README against the CRC direction; the Constitution's Part 3 roster line; canon's dead references and absent seats; whether the Steward's design scope belongs in the Constitution's Part 1. (3) **The work session of 22 November onward, the roll included, is uncommitted** on the Steward's direction; it is committed once, on approval. **Rule kept:** a week document that misses its roll is rolled at the next session, never back-filled; **when a session opens after a missed roll, the roll comes first.** **Seats:** S0 and R1. **Remote:** `LCknowledge/lemma`.
 
 ---
 
@@ -32,6 +32,16 @@
 ## Sessions
 
 *(Newest first. Each session records what was asked, what was done, and what was deliberately not done.)*
+
+### 23 November 2026, the roll of the week of 16 November, one day late
+
+**Asked:** the Steward checked in as S0 between R1's sessions, to bring the records current before R1 continues with PC-63.
+
+**Done:** `WEEK_OF_NOVEMBER_16.md` closed (week-in-brief, roll entry); **R1's Monday 23 November entries, recorded there under a heading marked for S0, moved word for word** into `WEEK_OF_NOVEMBER_23.md`, checked by diff; the closed week copied to `archive/weekly/`, compared byte for byte (sha256 prefix `fdd7f59d57eb`), the original removed; `WEEK_OF_NOVEMBER_23.md` opened; `SPRINT_STATUS.md` reviewed (R1's edits since the 17 November stamp adopted unchanged), brought current (active week, Research register item 1, git state, archival state and cadence) and stamped; inheritance checked against template 1.3 (METHOD, the archive README, `CLAUDE.md`, `.gitattributes` byte-identical; `AGENTS.md` differs only in its owned line; the template unchanged since 3 October).
+
+⚠ **One departure from process rule 5:** the original was removed before a commit at the destination, because the Steward holds the work session to one commit. The closed text exists only in the working tree until that commit; the pre-roll text is in `2ecc9aa`.
+
+**Deliberately not done:** no commit; no edit to the Constitution, canon or the corpus; the §4b findings carried, not acted on.
 
 ### 17 November 2026, the October roll, consolidation and the first §4b review
 

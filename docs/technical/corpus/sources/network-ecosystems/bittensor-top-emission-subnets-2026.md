@@ -86,6 +86,35 @@ cite_provenance: external
 1. **SN64's validator (`rayonlabs/chutes-api`) and SN4's attestation flow**: read if a compute partner is ever chosen.
 2. **Who holds SN107's and SN15's sealed answers**, and whether they are published after each round.
 
+## Sources read, with links
+
+*Every file this node quotes or relies on, pinned to the commit or page as read, so a reader can return to it.*
+
+*   **SN51 lium.io:** repository https://github.com/Datura-ai/lium-io · README as read: https://github.com/Datura-ai/lium-io/blob/58ddd81b8a/README.md
+*   **SN64 Chutes:** repository https://github.com/chutesai/chutes · README as read: https://github.com/chutesai/chutes/blob/08d7987285/README.md
+*   **SN107 Minos:** repository https://github.com/minos-protocol/minos_subnet · README as read: https://github.com/minos-protocol/minos_subnet/blob/745e33be2c/README.md
+*   **SN4 Targon:** repository https://github.com/manifold-inc/targon · README as read: https://github.com/manifold-inc/targon/blob/5752bfa50e/README.md
+*   **SN120 Affine:** repository https://github.com/AffineFoundation/affine · README as read: https://github.com/AffineFoundation/affine/blob/e1e787a8a5/README.md
+*   **SN110 Green Compute:** no repository declared in its on-chain identity; nothing to link.
+*   **SN8 Vanta:** repository https://github.com/taoshidev/vanta-network · README as read: https://github.com/taoshidev/vanta-network/blob/055b1f2087/README.md
+*   **SN36 Weir:** repository https://github.com/weircompute/weir-subnet · README as read: https://github.com/weircompute/weir-subnet/blob/b3823a1bdf/README.md
+*   **SN15 ORO:** repository https://github.com/ORO-AI/oro · README as read: https://github.com/ORO-AI/oro/blob/9eba92661e/README.md
+*   **SN114 SOMA:** repository https://github.com/DendriteHQ/SOMA · README as read: https://github.com/DendriteHQ/SOMA/blob/611a7b2908/README.md
+*   **SN28 SayGM:** repository https://github.com/taostat/gm-miner · README as read: https://github.com/taostat/gm-miner/blob/f8b35dbe4a/README.md
+*   **SN97 Ingot:** repository https://github.com/DendriteLabs/ingot · README as read: https://github.com/DendriteLabs/ingot/blob/28e16f3b3d/README.md
+*   **SN9 iota:** repository https://github.com/macrocosm-os/iota · README as read: https://github.com/macrocosm-os/iota/blob/7c33c02e65/README.md
+*   **SN75 Hippius:** repository https://github.com/thenervelab/thebrain · README as read: https://github.com/thenervelab/thebrain/blob/2eb6561163/README.md
+*   **SN3 Teutonic:** repository https://github.com/unarbos/teutonic · README as read: https://github.com/unarbos/teutonic/blob/31924e3fd2/README.md
+*   **SN68 NOVA:** repository https://github.com/metanova-labs/nova · README as read: https://github.com/metanova-labs/nova/blob/888e7e4618/README.md
+*   **SN93 Bitcast:** repository https://github.com/bitcast-network/bitcast · README as read: https://github.com/bitcast-network/bitcast/blob/b8af43566a/README.md
+*   **SN56 Gradients:** repository https://github.com/gradients-ai/G.O.D · README as read: https://github.com/gradients-ai/G.O.D/blob/5bf3ea0289/README.md
+*   **SN34 Yugos:** repository https://github.com/BitMind-AI/yugos · README as read: https://github.com/BitMind-AI/yugos/blob/1644773cc7/README.md
+*   **SN5 Hone:** repository https://github.com/hone-subnet-org/hone-subnet · README as read: https://github.com/hone-subnet-org/hone-subnet/blob/db5b106c53/README.md
+*   **SN24 ms.computer:** repository https://github.com/misscomputer/mscomputer-miner · README as read: https://github.com/misscomputer/mscomputer-miner/blob/eb1b8631d1/README.md
+*   **SN124 Swarm:** repository https://github.com/swarm-subnet/swarm · README as read: https://github.com/swarm-subnet/swarm/blob/b0cc5dd3ff/README.md
+*   **SN83 CliqueAI:** repository https://github.com/toptensor/CliqueAI · README as read: https://github.com/toptensor/CliqueAI/blob/0d3488ab80/README.md
+*   **SN14 Cacheon:** repository https://github.com/latent-to/cacheon · README as read: https://github.com/latent-to/cacheon/blob/9d44335075/README.md
+
 ```refs
 - key: bittensor-top-emission-subnet-repos-2026-11-21
   authors: "Bittensor subnet owners"

@@ -48,7 +48,7 @@ cite_provenance: external
 
 **5. SN90 (KubeTEE) advertises attestation that its live scoring does not yet use.** Live scoring (v1) is a *"binary infrastructure-readiness gate"* plus USD pricing from outside feeds. *"fresh TEE attestation"* is listed under work designed but not yet built. **The referee is the owner's:** the validator runs *"as a container on the operator's machine"*.
 
-**6. SN87 (Provenonce) cannot be read.** Its identity claims *"verified execution of agentic workflows for enterprise, delivering Proof of Assurance"*, but it declares no repository. On 17 November it received no TAO-side emission, and its miner emission was wholly owner-held.
+**6. SN87 (Provenonce) cannot be read.** Its identity claims *"verified execution of agentic workflows for enterprise, delivering Proof of Assurance"*, but it declares no repository. In a single snapshot (one tempo (a single payout period of roughly 20 to 72 minutes, depending on the subnet's tempo setting) ending before block 9,530,997, read on 17 November 2026) it received no TAO-side emission, and that period's miner emission went wholly to owner-held keys; one period is not a history.
 
 ## Relevance to indelible
 
@@ -66,6 +66,24 @@ cite_provenance: external
 1. **How many SN96 validators run in full mode.** Independence is only as real as the number who use it.
 2. **When SN53's audit verifier goes live**, and whether anyone besides the operator can run it.
 3. **What SN70's approved images contain**, and who approves them.
+
+## Sources read, with links
+
+*Every file this node quotes or relies on, pinned to the commit or page as read, so a reader can return to it.*
+
+**SN53:**
+*   https://github.com/hanlinai/engy/blob/7b50c900e1/README.md
+**SN92:**
+*   https://github.com/reaxlabs/reax-subnet/blob/b790c39a52/README.md
+**SN96** (declared repository, then the one it moved to):
+*   https://github.com/verathos-ai/verathos/blob/0230a1a835/README.md
+*   https://github.com/verathos-ai/verathos-decide/blob/0c0e8ece91/README.md
+**SN70:**
+*   https://github.com/fugal-ai/fugal-subnet/blob/a9f0aba71c/README.md
+*   https://github.com/fugal-ai/fugal-subnet/blob/a9f0aba71c/docs/VALIDATOR_GUIDE.md
+**SN90:**
+*   https://github.com/KubeTEE-AI/kubetee-subnet/blob/ce851f8684/README.md
+**SN87:** no repository declared; its identity text is in the register, read from chain state.
 
 ```refs
 - key: engy-7b50c900e1

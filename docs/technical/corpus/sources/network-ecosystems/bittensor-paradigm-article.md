@@ -57,6 +57,12 @@ cite_provenance: external
 1. **Who "Const" is, and when the article was written.** Neither is on the page.
 2. **Whether "agnostic to what is being measured" holds for subnets that switch consensus off**, where there is no agreement among validators to enforce.
 
+## Sources read, with links
+
+*Every file this node quotes or relies on, pinned to the commit or page as read, so a reader can return to it.*
+
+*   The article: https://bittensor.com/about
+
 ```refs
 - key: bittensor-about-page
   authors: "Const"

@@ -105,7 +105,7 @@ The Steward's working belief, stated in the 2026 listening sessions: **no Bitten
 - **No single party can switch the network off.** That is the paradigm article's virtue, and it is the Steward's risk: a system that cannot be stopped can shelter a harmful subnet as readily as a useful one.
 - **The protocol is governed, though.** The code carries a root origin that sets network parameters (`ensure_root` in the admin calls read). Live values already differ from the code's defaults; network immunity, for example, is 432,000 blocks against a default of 1,296,000.
 - **Subnet owners can change their own rules**, including switching consensus off.
-- **Still open:** who holds root, and how it is exercised, is unread. That is the question that decides how stoppable Bittensor really is.
+- **Answered 24 November, as far as the documentation goes:** a sudo key sets parameters and can enable or freeze mechanisms, and runtime upgrades need a 2-of-3 "triumvirate" to approve out-of-band ([[bittensor-root-reborn-etao-governance-2026]]). **No outsider can switch Bittensor off; a few unnamed keyholders can change it.** The triumvirate's members are not named in anything read.
 
 **Weighed together:**
 - **Bittensor is a capable market for computation that can be checked, and a weak instrument for trust in the world.**
