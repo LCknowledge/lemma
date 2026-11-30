@@ -12,7 +12,7 @@ date_captured: 2026-11-24
 epistemic_status: "**Primary for Sui's stated plans: the Sui Foundation's own post, fetched 24 November 2026 (sha256 prefix 715b16c371534c6e), read in full as rendered text, including its FAQ.** **Claims it makes about others** (Google Quantum AI's March 2026 estimate, Executive Order 14412's deadlines, the HAWK incident, Android 17 and AWS KMS) **are recorded as Sui's statements, not verified at their sources.** **Mysten Labs' paper behind the migration, *Post-Quantum Readiness in EdDSA Chains* (IACR ePrint 2025/1368), returned HTTP 403 and was not read**; it is listed for the Steward. The post's timelines are targets, which it says remain open. Quotations machine-checked against the extracted text."
 relevance: "Proposal G (post-quantum durability of the anchor), within strand (e): the substrate's own plan for the quantum transition, answering part of the open question left by post-quantum-transition-anchor-durability, and leaving the rest open."
 parents: [post-quantum-transition-anchor-durability]
-children: []
+children: [baldimtsi-post-quantum-readiness-eddsa-chains-2026]
 cite_authors: "Sui Foundation"
 cite_year: 2026
 cite_title: "Making Sui quantum ready"
@@ -59,6 +59,6 @@ cite_provenance: external
 
 ## Open questions
 
-- **Mysten Labs, *Post-Quantum Readiness in EdDSA Chains*** (IACR ePrint 2025/1368): HTTP 403 at eprint.iacr.org; also published in Financial Cryptography 2026 pre-proceedings (fc26.ifca.ai), not tried.
+- **Mysten Labs, *Post-Quantum Readiness in EdDSA Chains*** (IACR ePrint 2025/1368): HTTP 403 at eprint.iacr.org; also published in Financial Cryptography 2026 pre-proceedings (fc26.ifca.ai), not tried. **Read 25 November 2026 from a copy the Steward supplied: [[baldimtsi-post-quantum-readiness-eddsa-chains-2026]].** It is the research under the account migration and, like this post, says nothing about the validator signatures behind the chain's history.
 - Sui's validator and checkpoint signatures (BLS) and their post-quantum plan; not found in this post.
 - NIST IR 8547's final timeline and FIPS 204 and 205, read at source.

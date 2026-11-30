@@ -101,7 +101,7 @@ The walk added **sensors throughout** and **Proposal G**, the post-quantum durab
 
 **Sui's plan** (August 2026) brings ML-DSA-65 to accounts and SLH-DSA to vaults, with migration that keeps addresses. It notes that on chain *"the key is already published, exposed permanently the moment an account transacts."* **It does not address the validator signatures behind the chain's history** ([[sui-quantum-ready-post-quantum-accounts-2026]]).
 
-**R1's reading:** whether a 2026 anchor remains verifiable after a post-quantum migration is still unanswered, and it is the question that decides durability. Mysten's migration paper is blocked (403), listed for the Steward.
+**R1's reading:** whether a 2026 anchor remains verifiable after a post-quantum migration is still unanswered, and it is the question that decides durability. **Mysten's migration paper, read 25 November from the Steward's copy, covers future account signatures and is silent on the validator half too** ([[baldimtsi-post-quantum-readiness-eddsa-chains-2026]]). The full walk of the transition is synthesized in [`POST_QUANTUM_DURABLE_RECORD.md`](POST_QUANTUM_DURABLE_RECORD.md).
 
 ---
 
