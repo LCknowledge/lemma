@@ -4,7 +4,7 @@
 >
 > **This file is always current, like `technical/canon/`: it says what is happening, what is blocked and what is next, and it is revised in place.** The week documents are the append-only record of what happened. **History does not accumulate here.** A closed item leaves this file and is recorded in the week document of the day it closed.
 
-**Last updated:** 30 November 2026 by **R1 Research Lead** (session 19 wind-down): PC-65 answered in full; the sources table brought into the research register, item 9 (9a to 9e); the git state brought current. **Not stamped: awaits S0's review.** ⚠ **The roll due at the end of 29 November has not run.**
+**Last updated:** 1 December 2026 by `indelible.`'s 1E at the Steward's direction: **Blocker 9 removed** (Steward, 1 December 2026: *"Building in public is the path for indelible and CoBuild"*), recorded in `WEEK_OF_NOVEMBER_23.md`. Before it: 30 November by **R1 Research Lead** (session 19 wind-down). **Not stamped: awaits S0's review.** ⚠ **The roll due at the end of 29 November has not run.**
 
 **Active week:** [`WEEK_OF_NOVEMBER_23.md`](WEEK_OF_NOVEMBER_23.md).
 
@@ -50,7 +50,7 @@
         | b | Bittensor in full (PC-62) | `corpus/syntheses/PC62_BITTENSOR_TRUST_TEST.md` and `PC62_BITTENSOR_WHITEPAPER_COMPANION.md` (closed 24 November) | Only if a Bittensor build is chosen: the triumvirate's members; bonds, liquid alpha and commit-reveal as implemented |
         | c | CoBuild's consent, contribution and shared value request (PC-64) | `corpus/syntheses/PC64_RESPONSE_TO_COBUILD.md` (all nine deliverables, 23 November) | **Ratification of the nodes CoBuild would cite (none is ratified)**; the questions for counsel at the end of deliverables 1, 4 and 5. Gaps walked only if CoBuild asks: county 30% housing burden (Census API key, the Steward's call); Montana DPHHS BRFSS; Apertus's card (gated); Targon's attestation flow; time-bank software; community land trusts; what small nonprofits use; independent tool-calling scores |
         | d | Foundations: diplomatics, measurement, evidence law, AI governance (PC-63) | `corpus/syntheses/TRUSTWORTHY_RECORD_FOUNDATIONS.md` (23 November; revised 24 November) | SensorML, when a capture thread needs it |
-        | e | Threads 2 to 6, sensors throughout, and post-quantum durability (Proposals C, G, H, I) | `corpus/syntheses/TRUSTWORTHY_SPATIAL_RECONSTRUCTION.md` (24 November; non-public under Blocker 9) and `corpus/syntheses/POST_QUANTUM_DURABLE_RECORD.md` (25 November; 14 nodes with NATO's RFP of 27 November) | A GPU run test (seeded COLMAP, seeded 3DGS, re-rendering a view), the Steward's call; Sui's validator and checkpoint signatures; RFC 4998 evidence records and SP 800-131A's revision (how a signature made before its algorithm is retired stays checkable); C2PA's signature format |
+        | e | Threads 2 to 6, sensors throughout, and post-quantum durability (Proposals C, G, H, I) | `corpus/syntheses/TRUSTWORTHY_SPATIAL_RECONSTRUCTION.md` (24 November) and `corpus/syntheses/POST_QUANTUM_DURABLE_RECORD.md` (25 November; 14 nodes with NATO's RFP of 27 November) | A GPU run test (seeded COLMAP, seeded 3DGS, re-rendering a view), the Steward's call; Sui's validator and checkpoint signatures; RFC 4998 evidence records and SP 800-131A's revision (how a signature made before its algorithm is retired stays checkable); C2PA's signature format |
 
     *   **Where the pieces go:** source nodes → `corpus/sources/<cluster>/`; each strand's answer → one synthesis in `corpus/syntheses/`; progress → this block and the week log. Deliverables go to whoever asked: `indelible.Infrastructure` (thread 1), the Steward (PC-62, PC-63), CoBuild (PC-64, PC-65). **Only ratified nodes may be cited outside Lemma.**
     *   **Rules that hold across the queue:**
@@ -60,7 +60,7 @@
         *   Commit and push once per work session; wind down by about 75% of context, asking the Steward for the meter (Steward, 21 November: chats are exported whole as part of the archive, so none may compact).
         *   **No agent drafts bid or proposal material for solicitations that reject AI-prepared proposals**, as NATO's RFP-ACT-SACT-26-90 does.
     *   ⚠ **Open for the Steward:**
-        *   the name on the conception records, and a disclosure decider (Blocker 9);
+        *   the name on the conception records (each idea's originator and date are recorded before it is published, under the building-in-public ruling of 1 December);
         *   the provenance of NATO's RFP (marked NATO UNCLASSIFIED; ACT's page refused R1), before its node `nato-hq-sact-quantum-zero-beacon-rfp-2026` may be quoted;
         *   a form defect in the ratified node `post-quantum-transition-anchor-durability`: its quotation of the IR 8547 draft changes the source's em dashes to commas (not edited; re-ratification is the Steward's);
         *   the questions for counsel in `corpus/syntheses/THREAD_1_RECONSTRUCTION_LICENSES.md`.
@@ -237,7 +237,6 @@ PC-7 (Sony's 3D depth check: a Sony technical paper or a teardown, and a test ri
 
 **7. FAB-014** (R1, 3 October): a second corpus quotation found to be a search summary's paraphrase rather than the source's words (`forensic-photogrammetry-admissibility`, now re-grounded). Together with FAB-012 it supports tracker D19: **check every quotation of any node an external artifact will cite against its source before use.**
 
-**9. Disclosure has no decider** (R1, 17 November). The corpus routes disclosure of candidate mechanisms to L1 and L0, which Lemma has not opened, and public disclosure can bar a patent (most jurisdictions outside the United States apply absolute novelty). **Until the Steward names a decider, nothing from Proposal I's threads 2 to 6 goes into any public artifact.**
 
 ---
 
